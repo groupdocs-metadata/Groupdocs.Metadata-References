@@ -13,10 +13,6 @@ weight: 2010
 
 The ZIP metadata package.
 
-Learn more
-
-- Working with ZIP archives: https://docs.groupdocs.com/display/metadatanet/Working+with+ZIP+archives
-
 ### Definition:
 ```python
 @property

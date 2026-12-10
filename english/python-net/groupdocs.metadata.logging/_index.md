@@ -5,7 +5,7 @@ description: "Logging hooks and listener interfaces."
 type: docs
 url: /python-net/groupdocs.metadata.logging/
 is_root: false
-weight: 230
+weight: 220
 ---
 
 

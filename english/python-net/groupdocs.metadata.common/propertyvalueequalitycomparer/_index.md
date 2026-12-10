@@ -24,9 +24,7 @@ The PropertyValueEqualityComparer type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/equals/#x-y) | Determines whether the specified objects are equal. |
-| [equals_property_value](/metadata/python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/equals_property_value/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/get_hash_code/#obj) | Returns a hash code for the specified object. |
-| [get_hash_code_property_value](/metadata/python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/get_hash_code_property_value/) |  |
 
 ### See Also
 * module [`groupdocs.metadata.common`](/metadata/python-net/groupdocs.metadata.common/)

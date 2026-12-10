@@ -1,7 +1,7 @@
 ---
 title: part_of_compilation property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The partofcompilation property indicates whether the resource is part of a compilation."
+description: "The part_of_compilation property indicates whether the resource is part of a compilation."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp.schemes/xmpdynamicmediapackage/part_of_compilation/
 is_root: false

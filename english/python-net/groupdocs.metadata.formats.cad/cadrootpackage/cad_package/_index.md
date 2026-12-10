@@ -13,10 +13,6 @@ weight: 2010
 
 The CAD metadata package.
 
-Learn more
-
-- Working with CAD metadata (https://docs.groupdocs.com/display/metadatanet/Working+with+CAD+metadata)
-
 ### Definition:
 ```python
 @property

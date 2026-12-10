@@ -1,11 +1,11 @@
 ---
 title: groupdocs.metadata.formats.three_d
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Types under groupdocs.metadata.formats.threed."
+description: "Types under groupdocs.metadata.formats.three_d."
 type: docs
 url: /python-net/groupdocs.metadata.formats.three_d/
 is_root: false
-weight: 200
+weight: 190
 ---
 
 

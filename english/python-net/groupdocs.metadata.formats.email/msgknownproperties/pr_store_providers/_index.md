@@ -1,7 +1,7 @@
 ---
 title: PR_STORE_PROVIDERS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_STORE_PROVIDERS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_STORE_PROVIDERS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_providers/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7770
 
 
 ## PR_STORE_PROVIDERS field
+
+The PR_STORE_PROVIDERS MAPI property.
 
 ### Value
 `1023410434`

@@ -13,10 +13,6 @@ weight: 20
 
 Represents an ASF base metadata descriptor object.
 
-Learn more
-
-- Working with Metadata in ASF Files (https://docs.groupdocs.com/display/metadatanet/Working+with+Metadata+in+ASF+Files)
-
 The AsfBaseDescriptor type exposes the following members:
 
 ### Properties

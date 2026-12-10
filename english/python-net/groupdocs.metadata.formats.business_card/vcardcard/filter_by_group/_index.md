@@ -26,5 +26,14 @@ def filter_by_group(self, group_name):
 
 **Returns:** VCardCard: The filtered vCard instance.
 
+### Aliases
+
+These names call `filter_by_group` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `filter_by_group_file` | `filter_by_group_file(group_name)` |
+| `filter_by_group_string` | `filter_by_group_string(group_name)` |
+
 ### See Also
 * class [`VCardCard`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardcard/)

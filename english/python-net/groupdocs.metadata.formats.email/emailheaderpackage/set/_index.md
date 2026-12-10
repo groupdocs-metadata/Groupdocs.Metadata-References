@@ -5,7 +5,7 @@ description: "Set the value of the specified header."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/emailheaderpackage/set/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 
@@ -22,6 +22,15 @@ def set(self, header, value):
 | :- | :- | :- |
 | header | `str` | An email header. |
 | value | `PropertyValue` | An email header value. |
+
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(header, value)` |
+| `set_string` | `set_string(header, value)` |
 
 ### See Also
 * class [`EmailHeaderPackage`](/metadata/python-net/groupdocs.metadata.formats.email/emailheaderpackage/)

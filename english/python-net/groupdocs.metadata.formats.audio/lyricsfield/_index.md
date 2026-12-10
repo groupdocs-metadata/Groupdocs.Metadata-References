@@ -13,10 +13,6 @@ weight: 190
 
 Represents a [`LyricsTag`](/metadata/python-net/groupdocs.metadata.formats.audio/lyricstag/) field.
 
-Learn more
-
-- [Handling the Lyrics tag](https://docs.groupdocs.com/display/metadatanet/Handling+the+Lyrics+tag)
-
 The LyricsField type exposes the following members:
 
 ### Constructors

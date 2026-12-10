@@ -13,10 +13,6 @@ weight: 2010
 
 The DICOM native metadata package.
 
-Learn more
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+DICOM+metadata
-
 ### Definition:
 ```python
 @property

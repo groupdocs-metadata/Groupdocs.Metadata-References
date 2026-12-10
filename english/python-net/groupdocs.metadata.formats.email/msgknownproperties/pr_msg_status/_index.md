@@ -1,7 +1,7 @@
 ---
 title: PR_MSG_STATUS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_MSG_STATUS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_MSG_STATUS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_status/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4820
 
 
 ## PR_MSG_STATUS field
+
+The PR_MSG_STATUS MAPI property.
 
 ### Value
 `236388355`

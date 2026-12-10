@@ -20,8 +20,6 @@ The ID3V2TagFrameFlags type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/equals/#other) | Indicates whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/equals/#obj) | Determines whether the specified object is equal to this instance. |
-| [equals_id3v2_tag_frame_flags](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/equals_id3v2_tag_frame_flags/) |  |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/get_hash_code/) | Returns a hash code for this instance. |
 
 ### Properties

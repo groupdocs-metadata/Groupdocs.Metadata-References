@@ -1,7 +1,7 @@
 ---
 title: PR_CONTENT_IDENTIFIER field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_CONTENT_IDENTIFIER — GroupDocs.Metadata for Python via .NET."
+description: "The PR_CONTENT_IDENTIFIER MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_identifier/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3090
 
 
 ## PR_CONTENT_IDENTIFIER field
+
+The PR_CONTENT_IDENTIFIER MAPI property.
 
 ### Value
 `524318`

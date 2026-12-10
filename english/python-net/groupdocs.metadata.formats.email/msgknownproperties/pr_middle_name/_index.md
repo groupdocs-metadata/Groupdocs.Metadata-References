@@ -1,7 +1,7 @@
 ---
 title: PR_MIDDLE_NAME field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_MIDDLE_NAME — GroupDocs.Metadata for Python via .NET."
+description: "The PR_MIDDLE_NAME MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_middle_name/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7420
 
 
 ## PR_MIDDLE_NAME field
+
+The PR_MIDDLE_NAME MAPI property.
 
 ### Value
 `977535007`

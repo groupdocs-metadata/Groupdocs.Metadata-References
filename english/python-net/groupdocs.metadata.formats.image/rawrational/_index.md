@@ -5,7 +5,7 @@ description: "Represents a rational number."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/rawrational/
 is_root: false
-weight: 320
+weight: 330
 ---
 
 
@@ -25,8 +25,6 @@ The RawRational type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/equals/#other) | Indicates whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/equals/#obj) | Indicates whether the current object is equal to another object of the same type. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/equals_object/) |  |
-| [equals_raw_rational](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/equals_raw_rational/) |  |
 | [equals_static](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/equals_static/#rational-other) | Compares a pair of [`RawRational`](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/) numbers. |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/get_hash_code/) | Returns a hash code for this instance. |
 | [to_string](/metadata/python-net/groupdocs.metadata.formats.image/rawrational/to_string/) | Returns a string that represents this instance. |

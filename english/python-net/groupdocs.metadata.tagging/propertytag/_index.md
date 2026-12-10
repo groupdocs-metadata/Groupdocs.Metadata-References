@@ -20,8 +20,6 @@ The PropertyTag type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.tagging/propertytag/equals/#other) | Indicates whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.tagging/propertytag/equals/#obj) | Determines whether the specified object is equal to the current object. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.tagging/propertytag/equals_object/) |  |
-| [equals_property_tag](/metadata/python-net/groupdocs.metadata.tagging/propertytag/equals_property_tag/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.tagging/propertytag/get_hash_code/) | Serves as the default hash function. |
 | [to_string](/metadata/python-net/groupdocs.metadata.tagging/propertytag/to_string/) | Returns a string that represents the current object. |
 

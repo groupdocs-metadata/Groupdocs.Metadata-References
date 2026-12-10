@@ -5,7 +5,7 @@ description: "Represents a byte-based TIFF tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawbytetag/
 is_root: false
-weight: 650
+weight: 670
 ---
 
 
@@ -24,7 +24,6 @@ The RawByteTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawbytetag/equals/#obj) | Equals method. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawbytetag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawbytetag/get_hash_code/) | Gets the hash code for the RawByteTag. |
 
 ### Properties

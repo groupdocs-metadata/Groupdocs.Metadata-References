@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_DXA_TEMPLATE_OPTIONS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_DXA_TEMPLATE_OPTIONS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_DXA_TEMPLATE_OPTIONS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_template_options/
 is_root: false
@@ -10,6 +10,8 @@ weight: 13220
 
 
 ## PR_EMS_AB_DXA_TEMPLATE_OPTIONS field
+
+The PR_EMS_AB_DXA_TEMPLATE_OPTIONS MAPI property.
 
 ### Value
 `2157838339`

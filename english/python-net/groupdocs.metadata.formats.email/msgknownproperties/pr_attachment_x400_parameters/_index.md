@@ -1,7 +1,7 @@
 ---
 title: PR_ATTACHMENT_X400_PARAMETERS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ATTACHMENT_X400_PARAMETERS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ATTACHMENT_X400_PARAMETERS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_x400_parameters/
 is_root: false
@@ -10,6 +10,8 @@ weight: 6600
 
 
 ## PR_ATTACHMENT_X400_PARAMETERS field
+
+The PR_ATTACHMENT_X400_PARAMETERS MAPI property.
 
 ### Value
 `922747138`

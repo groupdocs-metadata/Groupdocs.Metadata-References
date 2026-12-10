@@ -30,12 +30,23 @@ def remove_properties(self, predicate):
 from groupdocs.metadata import Metadata
 
 with Metadata("input.xlsx") as metadata:
-    removed = metadata.remove_properties(
-        lambda p: p.name is not None and ("Revision" in p.name or "LastPrinted" in p.name)
+    # Remove all properties whose name contains "Revision" or "LastPrinted"
+    affected = metadata.remove_properties(
+        lambda p: p.name is not None and (
+            "Revision" in p.name or "LastPrinted" in p.name
+        )
     )
-    print(f"Properties removed: {removed}")
+    print(f"Properties removed: {affected}")
     metadata.save("output.xlsx")
 ```
+
+### Aliases
+
+These names call `remove_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_properties_func` | `remove_properties_func(predicate)` |
 
 ### See Also
 * class [`SpreadsheetInspectionPackage`](/metadata/python-net/groupdocs.metadata.formats.document/spreadsheetinspectionpackage/)

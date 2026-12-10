@@ -1,7 +1,7 @@
 ---
 title: wb_grbg_levels_fluorescent property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The WBGRBGLevelsFluorescent."
+description: "The WB_GRBGLevelsFluorescent."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfopackage/wb_grbg_levels_fluorescent/
 is_root: false

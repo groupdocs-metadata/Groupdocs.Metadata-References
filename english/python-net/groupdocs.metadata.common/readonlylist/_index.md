@@ -18,10 +18,8 @@ The ReadOnlyList type exposes the following members:
 | :- | :- |
 | [contains](/metadata/python-net/groupdocs.metadata.common/readonlylist/contains/#item) |  |
 | [contains](/metadata/python-net/groupdocs.metadata.common/readonlylist/contains/#item) |  |
-| [contains_tag_category](/metadata/python-net/groupdocs.metadata.common/readonlylist/contains_tag_category/) |  |
 | [get](/metadata/python-net/groupdocs.metadata.common/readonlylist/get/) |  |
 | [get_enumerator](/metadata/python-net/groupdocs.metadata.common/readonlylist/get_enumerator/) |  |
-| [get_int32](/metadata/python-net/groupdocs.metadata.common/readonlylist/get_int32/) |  |
 | [index_of](/metadata/python-net/groupdocs.metadata.common/readonlylist/index_of/#item) |  |
 
 ### Properties

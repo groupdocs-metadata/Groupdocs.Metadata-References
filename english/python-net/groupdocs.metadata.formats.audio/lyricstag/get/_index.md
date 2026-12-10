@@ -24,5 +24,14 @@ def get(self, id):
 
 **Returns:** The value if the tag contains a field with the specified id; otherwise, None.
 
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_file` | `get_file(id)` |
+| `get_string` | `get_string(id)` |
+
 ### See Also
 * class [`LyricsTag`](/metadata/python-net/groupdocs.metadata.formats.audio/lyricstag/)

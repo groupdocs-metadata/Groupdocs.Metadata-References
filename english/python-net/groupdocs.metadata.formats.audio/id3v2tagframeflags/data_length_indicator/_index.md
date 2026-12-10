@@ -1,7 +1,7 @@
 ---
 title: data_length_indicator property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The datalengthindicator property indicates whether a data length indicator has been added to the frame."
+description: "The data_length_indicator property indicates whether a data length indicator has been added to the frame."
 type: docs
 url: /python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/data_length_indicator/
 is_root: false

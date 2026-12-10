@@ -26,5 +26,13 @@ def add(self, frame):
 | :- | :- |
 | `ValueError` | The provided frame is incompatible with the existing frames of the same kind. |
 
+### Aliases
+
+These names call `add` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_id3v2_tag_frame` | `add_id3v2_tag_frame(frame)` |
+
 ### See Also
 * class [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/)

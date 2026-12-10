@@ -5,7 +5,7 @@ description: "Represents an ExifTag property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/exiftag/
 is_root: false
-weight: 570
+weight: 590
 ---
 
 

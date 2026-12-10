@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.archive."
 type: docs
 url: /python-net/groupdocs.metadata.formats.archive/
 is_root: false
-weight: 40
+weight: 50
 ---
 
 

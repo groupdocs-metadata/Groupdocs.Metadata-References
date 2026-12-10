@@ -5,7 +5,7 @@ description: "Saves all changes made in the loaded document."
 type: docs
 url: /python-net/groupdocs.metadata/metadata/save/
 is_root: false
-weight: 1150
+weight: 1100
 ---
 
 
@@ -13,30 +13,15 @@ weight: 1150
 
 Saves all changes made in the loaded document.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+the+original+source
-- https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+specified+location
-- https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+stream
+Learn more
+
+- [Save a modified file to the original source](https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-the-original-source/)
+- [Save a modified file to a specified location](https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-specified-location/)
+- [Save a modified file to a stream](https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-stream/)
 
 ```python
 def save(self):
     ...
-```
-
-### Example
-
-```python
-from groupdocs.metadata import Metadata
-
-
-def save_modified():
-    with Metadata("input.jpg") as metadata:
-        # Edit or remove metadata here
-        metadata.save("output.jpg")
-
-
-if __name__ == "__main__":
-    save_modified()
 ```
 
 ## save {#document}
@@ -44,9 +29,9 @@ if __name__ == "__main__":
 Saves the document content into a stream.
 
 Learn more
-- [Save a modified file to the original source](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+the+original+source)
-- [Save a modified file to a specified location](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+specified+location)
-- [Save a modified file to a stream](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+stream)
+- Save a modified file to the original source: https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-the-original-source/
+- Save a modified file to a specified location: https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-specified-location/
+- Save a modified file to a stream: https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-stream/
 
 ```python
 def save(self, document):
@@ -63,15 +48,14 @@ def save(self, document):
 import io
 from groupdocs.metadata import Metadata
 
-def save_to_stream():
-    stream = io.BytesIO()
-    with Metadata("input.png") as metadata:
-        # Edit or remove metadata here
-        metadata.save(stream)
+stream = io.BytesIO()
+with Metadata("input.png") as metadata:
+    metadata.sanitize()
+    metadata.save(stream)
 
-    # stream now contains the modified file data
-    with open("output.png", "wb") as f:
-        f.write(stream.getvalue())
+# The stream holds the cleaned file
+with open("output.png", "wb") as f:
+    f.write(stream.getvalue())
 ```
 
 ## save {#file_path}
@@ -80,9 +64,9 @@ Saves the document content to the specified file.
 
 Learn more
 
-- [Save a modified file to the original source](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+the+original+source)
-- [Save a modified file to a specified location](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+specified+location)
-- [Save a modified file to a stream](https://docs.groupdocs.com/display/metadatanet/Save+a+modified+file+to+a+stream)
+- Save a modified file to the original source (https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-the-original-source/)
+- Save a modified file to a specified location (https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-specified-location/)
+- Save a modified file to a stream (https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-stream/)
 
 ```python
 def save(self, file_path):
@@ -98,11 +82,21 @@ def save(self, file_path):
 ```python
 from groupdocs.metadata import Metadata
 
-def save_modified_file():
-    with Metadata("input.jpg") as metadata:
-        # edit or remove metadata here
-        metadata.save("output.jpg")
+with Metadata("input.jpg") as metadata:
+    # Edit or remove metadata here
+    metadata.save("output.jpg")
 ```
+
+### Aliases
+
+These names call `save` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `save_stream` | `save_stream(document)` |
+| `save_streams` | `save_streams(document)` |
+| `save_file` | `save_file(file_path)` |
+| `save_string` | `save_string(file_path)` |
 
 ### See Also
 * class [`Metadata`](/metadata/python-net/groupdocs.metadata/metadata/)

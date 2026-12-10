@@ -1,7 +1,7 @@
 ---
 title: PR_READ field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_READ — GroupDocs.Metadata for Python via .NET."
+description: "The PR_READ MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5020
 
 
 ## PR_READ field
+
+The PR_READ MAPI property.
 
 ### Value
 `241762315`

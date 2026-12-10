@@ -25,11 +25,10 @@ def sanitize(self):
 ```python
 from groupdocs.metadata import Metadata
 
-def remove_metadata(input_path, output_path):
-    with Metadata(input_path) as metadata:
-        removed = metadata.sanitize()
-        metadata.save(output_path)
-        return removed
+with Metadata("input.jpg") as metadata:
+    removed = metadata.sanitize()
+    print(f"Removed {removed} properties")
+    metadata.save("output.jpg")
 ```
 
 ### See Also

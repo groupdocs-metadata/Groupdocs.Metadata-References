@@ -23,5 +23,14 @@ def set_attribute(self, attribute, value):
 | attribute | `str` | The attribute. |
 | value | `str` | The value. |
 
+### Aliases
+
+These names call `set_attribute` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_attribute_file` | `set_attribute_file(attribute, value)` |
+| `set_attribute_string` | `set_attribute_string(attribute, value)` |
+
 ### See Also
 * class [`XmpMeta`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpmeta/)

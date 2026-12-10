@@ -15,9 +15,6 @@ The Image Resource metadata package.
 
 Image resource blocks are the basic building unit of the Photoshop native file format.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+JPEG+images
-
 ### Definition:
 ```python
 @property

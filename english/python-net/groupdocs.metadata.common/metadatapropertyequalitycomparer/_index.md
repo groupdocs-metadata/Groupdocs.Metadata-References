@@ -24,9 +24,7 @@ The MetadataPropertyEqualityComparer type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.common/metadatapropertyequalitycomparer/equals/#x-y) | Determines whether the specified objects are equal. |
-| [equals_metadata_property](/metadata/python-net/groupdocs.metadata.common/metadatapropertyequalitycomparer/equals_metadata_property/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.common/metadatapropertyequalitycomparer/get_hash_code/#obj) | Returns a hash code for the specified object. |
-| [get_hash_code_metadata_property](/metadata/python-net/groupdocs.metadata.common/metadatapropertyequalitycomparer/get_hash_code_metadata_property/) |  |
 
 ### See Also
 * module [`groupdocs.metadata.common`](/metadata/python-net/groupdocs.metadata.common/)

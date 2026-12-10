@@ -5,7 +5,7 @@ description: "Represents a TIFF float tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tifffloattag/
 is_root: false
-weight: 410
+weight: 420
 ---
 
 

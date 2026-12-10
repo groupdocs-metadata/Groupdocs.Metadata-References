@@ -13,10 +13,6 @@ weight: 2010
 
 The ASF metadata package.
 
-Learn more
-
-- Working with Metadata in ASF Files: https://docs.groupdocs.com/display/metadatanet/Working+with+Metadata+in+ASF+Files
-
 ### Definition:
 ```python
 @property

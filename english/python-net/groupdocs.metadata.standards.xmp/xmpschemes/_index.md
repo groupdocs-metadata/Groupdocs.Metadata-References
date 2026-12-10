@@ -32,9 +32,9 @@ The XmpSchemes type exposes the following members:
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants
+from groupdocs.metadata import Metadata
 
-with Metadata(Constants.PngWithXmp) as metadata:
+with Metadata("xmp.png") as metadata:
     root = metadata.get_root_package()
     if root and root.xmp_package:
         schemes = root.xmp_package.schemes

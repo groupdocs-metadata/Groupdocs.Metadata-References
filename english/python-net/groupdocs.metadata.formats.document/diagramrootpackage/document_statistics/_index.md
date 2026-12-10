@@ -13,10 +13,6 @@ weight: 2010
 
 The document statistics package.
 
-Learn more
-
-- Working with metadata in Diagrams (https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Diagrams)
-
 ### Definition:
 ```python
 @property

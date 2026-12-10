@@ -31,7 +31,9 @@ Types under `groupdocs.metadata.formats.raw`.
 | [`Cr2MakerNotePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2makernotepackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2ModifiedInfoPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2modifiedinfopackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2MovieInfoPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2movieinfopackage/) | Represents Canon MakerNotes tags. |
+| [`Cr2MultiExpPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2multiexppackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2Package`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2package/) | Represents native CR2 metadata. |
+| [`Cr2PanoramaPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2panoramapackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2PersonalFuncValuesPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2personalfuncvaluespackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2PersonalFuncsPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2personalfuncspackage/) | Represents Canon MakerNotes tags. |
 | [`Cr2ProcessingPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/cr2processingpackage/) | Represents Canon MakerNotes tags. |
@@ -55,6 +57,7 @@ Types under `groupdocs.metadata.formats.raw`.
 | [`RawIFD2Package`](/metadata/python-net/groupdocs.metadata.formats.raw/rawifd2package/) | Represents IFD1 tags. |
 | [`RawIFD3Package`](/metadata/python-net/groupdocs.metadata.formats.raw/rawifd3package/) | Represents IFD1 tags. |
 | [`RawLongTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawlongtag/) | Represents a Raw Long tag. |
+| [`RawMakerNotePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawmakernotepackage/) | Represents Raw MakerNotes tags. |
 | [`RawPackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawpackage/) | Represents Raw Package. |
 | [`RawRationalTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawrationaltag/) | Represents a Raw Rational tag. |
 | [`RawSByteTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawsbytetag/) | Represents a Raw SByte tag. |
@@ -102,5 +105,4 @@ Types under `groupdocs.metadata.formats.raw`.
 | [`GpsIfdIndex`](/metadata/python-net/groupdocs.metadata.formats.raw/gpsifdindex/) |  |
 | [`InteroperabilityIFDPointerIndex`](/metadata/python-net/groupdocs.metadata.formats.raw/interoperabilityifdpointerindex/) |  |
 | [`RawExifIndex`](/metadata/python-net/groupdocs.metadata.formats.raw/rawexifindex/) |  |
-| [`RawMakerNotePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawmakernotepackage/) | Represents Raw MakerNotes tags. |
 | [`RawTagType`](/metadata/python-net/groupdocs.metadata.formats.raw/rawtagtype/) |  |

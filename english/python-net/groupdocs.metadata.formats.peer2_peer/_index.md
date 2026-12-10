@@ -1,7 +1,7 @@
 ---
 title: groupdocs.metadata.formats.peer2_peer
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Types under groupdocs.metadata.formats.peer2peer."
+description: "Types under groupdocs.metadata.formats.peer2_peer."
 type: docs
 url: /python-net/groupdocs.metadata.formats.peer2_peer/
 is_root: false

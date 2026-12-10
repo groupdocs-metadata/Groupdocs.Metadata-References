@@ -1,7 +1,7 @@
 ---
 title: PR_ORDINAL_MOST field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ORDINAL_MOST — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ORDINAL_MOST MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ordinal_most/
 is_root: false
@@ -10,6 +10,8 @@ weight: 6570
 
 
 ## PR_ORDINAL_MOST field
+
+The PR_ORDINAL_MOST MAPI property.
 
 ### Value
 `920780803`

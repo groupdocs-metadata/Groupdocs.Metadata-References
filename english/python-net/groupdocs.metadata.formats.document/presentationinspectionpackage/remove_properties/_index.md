@@ -20,23 +20,33 @@ def remove_properties(self, predicate):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| predicate | `Func[MetadataProperty, bool]` | A function to test each metadata property for a condition. |
+| predicate | `Func[MetadataProperty, bool]` | A callable that tests each metadata property and returns True for properties to be removed. |
 
-**Returns:** int: The number of affected properties.
+**Returns:** int: The number of properties that were removed.
 
 ### Example
 
 ```python
 from groupdocs.metadata import Metadata
 
-def remove_author_properties(input_path, output_path):
-    with Metadata(input_path) as metadata:
-        affected = metadata.remove_properties(
-            lambda p: p.name is not None and "author" in p.name.lower()
+with Metadata("input.pptx") as metadata:
+    removed = metadata.remove_properties(
+        lambda p: p.name is not None and (
+            "Revision" in p.name or
+            "LastPrinted" in p.name
         )
-        print(f"Removed {affected} properties")
-        metadata.save(output_path)
+    )
+    print(f"Removed {removed} properties")
+    metadata.save("output.pptx")
 ```
+
+### Aliases
+
+These names call `remove_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_properties_func` | `remove_properties_func(predicate)` |
 
 ### See Also
 * class [`PresentationInspectionPackage`](/metadata/python-net/groupdocs.metadata.formats.document/presentationinspectionpackage/)

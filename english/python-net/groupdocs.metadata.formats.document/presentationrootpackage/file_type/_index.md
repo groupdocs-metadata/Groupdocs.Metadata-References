@@ -13,8 +13,6 @@ weight: 2020
 
 The file type metadata package.
 
-This example demonstrates how to detect the exact type of a presentation and extract some additional file format information.
-
 ### Definition:
 ```python
 @property

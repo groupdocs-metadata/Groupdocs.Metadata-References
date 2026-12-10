@@ -5,7 +5,7 @@ description: "IReadOnlyList.get method — GroupDocs.Metadata for Python via .NE
 type: docs
 url: /python-net/groupdocs.metadata.common/ireadonlylist/get/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
@@ -15,6 +15,14 @@ weight: 1030
 def get(self):
     ...
 ```
+
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_int32` | `get_int32(int)` |
 
 ### See Also
 * class [`IReadOnlyList`](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/)

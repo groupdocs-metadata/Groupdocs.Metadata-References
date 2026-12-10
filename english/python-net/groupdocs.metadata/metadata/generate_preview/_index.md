@@ -5,7 +5,7 @@ description: "Creates preview images for specified pages."
 type: docs
 url: /python-net/groupdocs.metadata/metadata/generate_preview/
 is_root: false
-weight: 1080
+weight: 1050
 ---
 
 
@@ -15,7 +15,7 @@ Creates preview images for specified pages.
 
 Learn more
 
-- Generate document preview (https://docs.groupdocs.com/display/metadatanet/Generate+document+preview)
+- Generate document preview
 
 ```python
 def generate_preview(self, preview_options):
@@ -25,6 +25,14 @@ def generate_preview(self, preview_options):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | preview_options | `PreviewOptions` | A set of options for preview generation. |
+
+### Aliases
+
+These names call `generate_preview` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `generate_preview_preview_options` | `generate_preview_preview_options(preview_options)` |
 
 ### See Also
 * class [`Metadata`](/metadata/python-net/groupdocs.metadata/metadata/)

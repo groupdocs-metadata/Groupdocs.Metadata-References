@@ -13,10 +13,6 @@ weight: 2010
 
 The GZIP metadata package.
 
-Learn more
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+GZIP+archives
-
 ### Definition:
 ```python
 @property

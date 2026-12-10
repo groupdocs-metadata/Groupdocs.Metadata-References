@@ -5,7 +5,7 @@ description: "Represents a Raw float tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawfloattag/
 is_root: false
-weight: 700
+weight: 720
 ---
 
 
@@ -24,7 +24,6 @@ The RawFloatTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawfloattag/equals/#obj) | Determines whether the specified object is equal to this instance. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawfloattag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawfloattag/get_hash_code/) | Gets the hash code for the RawFloatTag. |
 
 ### Properties

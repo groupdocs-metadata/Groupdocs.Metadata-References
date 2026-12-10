@@ -5,7 +5,7 @@ description: "Removes metadata properties satisfying the specified predicate."
 type: docs
 url: /python-net/groupdocs.metadata/metadata/remove_properties/
 is_root: false
-weight: 1120
+weight: 1080
 ---
 
 
@@ -13,9 +13,8 @@ weight: 1120
 
 Removes metadata properties satisfying the specified predicate.
 
-Learn more
-
-- More examples demonstrating usages of this method: https://docs.groupdocs.com/display/metadatanet/Removing+metadata
+Learn more:
+- More examples demonstrating usages of this method: https://docs.groupdocs.com/metadata/python-net/removing-metadata/
 
 ```python
 def remove_properties(self, predicate):
@@ -45,6 +44,14 @@ def remove_metadata_properties():
         print(f"Properties removed: {affected}")
         metadata.save("output.docx")
 ```
+
+### Aliases
+
+These names call `remove_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_properties_func` | `remove_properties_func(predicate)` |
 
 ### See Also
 * class [`Metadata`](/metadata/python-net/groupdocs.metadata/metadata/)

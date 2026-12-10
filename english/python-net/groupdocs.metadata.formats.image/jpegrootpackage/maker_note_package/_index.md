@@ -13,9 +13,6 @@ weight: 2040
 
 The MakerNote metadata package.
 
-Learn more:
-- [Working with metadata in JPEG images](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+JPEG+images)
-
 ### Definition:
 ```python
 @property

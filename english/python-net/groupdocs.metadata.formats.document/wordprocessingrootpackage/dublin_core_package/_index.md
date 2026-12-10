@@ -13,9 +13,6 @@ weight: 2020
 
 The Dublin Core metadata package extracted from the document.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+WordProcessing+documents
-
 ### Definition:
 ```python
 @property

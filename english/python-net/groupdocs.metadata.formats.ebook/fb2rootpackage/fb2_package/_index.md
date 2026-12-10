@@ -13,9 +13,6 @@ weight: 2010
 
 The Fb2 metadata package.
 
-Learn more
-- Working with metadata in Fb2 E-Books (https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Fb2+E-Books)
-
 ### Definition:
 ```python
 @property

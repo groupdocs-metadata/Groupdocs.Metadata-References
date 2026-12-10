@@ -1,7 +1,7 @@
 ---
 title: PR_REPORT_SEARCH_KEY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_REPORT_SEARCH_KEY — GroupDocs.Metadata for Python via .NET."
+description: "The PR_REPORT_SEARCH_KEY MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_search_key/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3830
 
 
 ## PR_REPORT_SEARCH_KEY field
+
+The PR_REPORT_SEARCH_KEY MAPI property.
 
 ### Value
 `5505282`

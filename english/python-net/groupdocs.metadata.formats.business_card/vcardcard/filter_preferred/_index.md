@@ -5,7 +5,7 @@ description: "Filters the preferred records."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/vcardcard/filter_preferred/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

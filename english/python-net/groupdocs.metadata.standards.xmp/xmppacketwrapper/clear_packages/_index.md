@@ -5,7 +5,7 @@ description: "Removes all XmpPackage inside XMP."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/clear_packages/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 

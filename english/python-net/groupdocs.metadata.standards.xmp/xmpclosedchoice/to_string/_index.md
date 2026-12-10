@@ -5,7 +5,7 @@ description: "XmpClosedChoice.to_string method — GroupDocs.Metadata for Python
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/to_string/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

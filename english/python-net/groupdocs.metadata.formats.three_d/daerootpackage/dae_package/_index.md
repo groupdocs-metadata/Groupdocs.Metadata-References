@@ -13,10 +13,6 @@ weight: 2010
 
 The Dae metadata package.
 
-Learn more
-
-- Working with 3D file: https://docs.groupdocs.com/display/metadatanet/Working+with+ThreeD
-
 ### Definition:
 ```python
 @property

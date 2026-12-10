@@ -1,7 +1,7 @@
 ---
 title: PR_PST_ENCRYPTION field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_PST_ENCRYPTION — GroupDocs.Metadata for Python via .NET."
+description: "The PR_PST_ENCRYPTION MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_encryption/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10730
 
 
 ## PR_PST_ENCRYPTION field
+
+The PR_PST_ENCRYPTION MAPI property.
 
 ### Value
 `1728184323`

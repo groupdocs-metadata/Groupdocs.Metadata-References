@@ -1,7 +1,7 @@
 ---
 title: PR_RULE_ACTIONS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_RULE_ACTIONS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_RULE_ACTIONS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_actions/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10140
 
 
 ## PR_RULE_ACTIONS field
+
+The PR_RULE_ACTIONS MAPI property.
 
 ### Value
 `1719664894`

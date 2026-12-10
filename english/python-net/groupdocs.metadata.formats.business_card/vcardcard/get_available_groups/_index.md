@@ -5,7 +5,7 @@ description: "Retrieves the available group names."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/vcardcard/get_available_groups/
 is_root: false
-weight: 1070
+weight: 1050
 ---
 
 

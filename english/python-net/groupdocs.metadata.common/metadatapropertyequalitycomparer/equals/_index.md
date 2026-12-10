@@ -25,5 +25,13 @@ def equals(self, x, y):
 
 **Returns:** bool: True if the specified objects are equal; otherwise, False.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_metadata_property` | `equals_metadata_property(x, y)` |
+
 ### See Also
 * class [`MetadataPropertyEqualityComparer`](/metadata/python-net/groupdocs.metadata.common/metadatapropertyequalitycomparer/)

@@ -5,7 +5,7 @@ description: "Cr2SensorInfoIndex enum — GroupDocs.Metadata for Python via .NET
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2sensorinfoindex/
 is_root: false
-weight: 470
+weight: 490
 ---
 
 

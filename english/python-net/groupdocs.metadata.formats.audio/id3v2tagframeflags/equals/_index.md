@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** bool: True if the specified object is equal to this instance; otherwise, False.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_id3v2_tag_frame_flags` | `equals_id3v2_tag_frame_flags(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`ID3V2TagFrameFlags`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tagframeflags/)

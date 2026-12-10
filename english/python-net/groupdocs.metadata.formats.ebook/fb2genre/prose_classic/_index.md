@@ -1,7 +1,7 @@
 ---
 title: PROSE_CLASSIC field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.PROSE_CLASSIC — GroupDocs.Metadata for Python via .NET."
+description: "Classic prose."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/prose_classic/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3250
 
 
 ## PROSE_CLASSIC field
+
+Classic prose.
 
 ### Value
 `24`

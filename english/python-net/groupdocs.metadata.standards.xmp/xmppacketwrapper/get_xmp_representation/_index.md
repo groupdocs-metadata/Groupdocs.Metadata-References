@@ -5,7 +5,7 @@ description: "Returns the XMP representation as a string."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/get_xmp_representation/
 is_root: false
-weight: 1100
+weight: 1050
 ---
 
 

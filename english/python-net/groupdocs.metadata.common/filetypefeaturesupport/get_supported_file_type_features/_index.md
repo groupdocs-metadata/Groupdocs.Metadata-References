@@ -60,5 +60,15 @@ def get_supported_file_type_features(cls, extension):
 | `ValueError` | `extension` is null or whitespace. |
 | `System.Collections.Generic.KeyNotFoundException` | No support information is registered for this extension. |
 
+### Aliases
+
+These names call `get_supported_file_type_features` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_supported_file_type_features_file_type` | `get_supported_file_type_features_file_type(file_type)` |
+| `get_supported_file_type_features_file` | `get_supported_file_type_features_file(extension)` |
+| `get_supported_file_type_features_string` | `get_supported_file_type_features_string(extension)` |
+
 ### See Also
 * class [`FileTypeFeatureSupport`](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/)

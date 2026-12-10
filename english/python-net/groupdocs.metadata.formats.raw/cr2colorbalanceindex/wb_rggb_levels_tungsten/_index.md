@@ -1,7 +1,7 @@
 ---
 title: WB_RGGB_LEVELS_TUNGSTEN field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBRGGBLevelsTungsten."
+description: "Indicates the WB_RGGBLevelsTungsten."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2colorbalanceindex/wb_rggb_levels_tungsten/
 is_root: false

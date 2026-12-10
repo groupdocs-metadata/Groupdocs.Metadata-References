@@ -5,7 +5,7 @@ description: "Determines whether a package exists in the XMP wrapper."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/contains_package/
 is_root: false
-weight: 1040
+weight: 1030
 ---
 
 
@@ -27,6 +27,15 @@ def contains_package(self, namespace_uri):
 | Raises | Description |
 | :- | :- |
 | `ValueError` | If `namespace_uri` is None. |
+
+### Aliases
+
+These names call `contains_package` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `contains_package_file` | `contains_package_file(namespace_uri)` |
+| `contains_package_string` | `contains_package_string(namespace_uri)` |
 
 ### See Also
 * class [`XmpPacketWrapper`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/)

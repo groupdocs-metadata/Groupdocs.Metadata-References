@@ -1,7 +1,7 @@
 ---
 title: PR_MEMBER_RIGHTS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_MEMBER_RIGHTS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_MEMBER_RIGHTS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_rights/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10040
 
 
 ## PR_MEMBER_RIGHTS field
+
+The PR_MEMBER_RIGHTS MAPI property.
 
 ### Value
 `1718812675`

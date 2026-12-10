@@ -1,7 +1,7 @@
 ---
 title: PR_POST_REPLY_DENIED field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_POST_REPLY_DENIED — GroupDocs.Metadata for Python via .NET."
+description: "The PR_POST_REPLY_DENIED MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_denied/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5520
 
 
 ## PR_POST_REPLY_DENIED field
+
+The PR_POST_REPLY_DENIED MAPI property.
 
 ### Value
 `272564482`

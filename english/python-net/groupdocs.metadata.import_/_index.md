@@ -1,11 +1,11 @@
 ---
 title: groupdocs.metadata.import_
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Types under groupdocs.metadata.import."
+description: "Types under groupdocs.metadata.import_."
 type: docs
 url: /python-net/groupdocs.metadata.import_/
 is_root: false
-weight: 220
+weight: 210
 ---
 
 

@@ -13,10 +13,6 @@ weight: 2010
 
 The AAR metadata package.
 
-Learn more:
-
-- Working with AAR archives (https://docs.groupdocs.com/display/metadatanet/Working+with+AAR+archives)
-
 ### Definition:
 ```python
 @property

@@ -14,6 +14,7 @@ Types under `groupdocs.metadata.common`.
 ### Classes
 | Class | Description |
 | :- | :- |
+| [`CustomPackage`](/metadata/python-net/groupdocs.metadata.common/custompackage/) | Provides a container for metadata properties. |
 | [`DocumentInfo`](/metadata/python-net/groupdocs.metadata.common/documentinfo/) | Provides common information about a loaded document. |
 | [`FeatureSupport`](/metadata/python-net/groupdocs.metadata.common/featuresupport/) | Represents support information for a specific product feature. |
 | [`FileType`](/metadata/python-net/groupdocs.metadata.common/filetype/) | Represents the file type. |
@@ -33,13 +34,13 @@ Types under `groupdocs.metadata.common`.
 | [`ReadOnlyList`](/metadata/python-net/groupdocs.metadata.common/readonlylist/) |  |
 | [`Rectangle`](/metadata/python-net/groupdocs.metadata.common/rectangle/) | The rectangle is defined by four integers representing its location and size. |
 | [`RootMetadataPackage`](/metadata/python-net/groupdocs.metadata.common/rootmetadatapackage/) | Represents an entry point to all metadata packages presented in a particular file. |
+| [`ValueAcceptor`](/metadata/python-net/groupdocs.metadata.common/valueacceptor/) | Provides a base abstract class that allows extracting all supported types of values from a [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/) instance. |
 | [`ValueInterpreter`](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/) | The class defines operations required to interpret metadata property values. |
 
 ### Enumerations
 | Enum | Description |
 | :- | :- |
 | [`ByteOrder`](/metadata/python-net/groupdocs.metadata.common/byteorder/) |  |
-| [`CustomPackage`](/metadata/python-net/groupdocs.metadata.common/custompackage/) | Provides a container for metadata properties. |
 | [`FileFormat`](/metadata/python-net/groupdocs.metadata.common/fileformat/) |  |
 | [`FormatFamily`](/metadata/python-net/groupdocs.metadata.common/formatfamily/) |  |
 | [`MetadataPropertyType`](/metadata/python-net/groupdocs.metadata.common/metadatapropertytype/) |  |
@@ -47,4 +48,3 @@ Types under `groupdocs.metadata.common`.
 | [`ProductFeature`](/metadata/python-net/groupdocs.metadata.common/productfeature/) |  |
 | [`PropertyAccessLevels`](/metadata/python-net/groupdocs.metadata.common/propertyaccesslevels/) |  |
 | [`SupportLevel`](/metadata/python-net/groupdocs.metadata.common/supportlevel/) |  |
-| [`ValueAcceptor`](/metadata/python-net/groupdocs.metadata.common/valueacceptor/) | Provides a base abstract class that allows extracting all supported types of values from a [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/) instance. |

@@ -5,7 +5,7 @@ description: "Represents a TIFF tag with the Undefined type."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffundefinedtag/
 is_root: false
-weight: 550
+weight: 560
 ---
 
 

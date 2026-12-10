@@ -5,7 +5,7 @@ description: "Represents a Raw tag with the Undefined type."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawundefinedtag/
 is_root: false
-weight: 860
+weight: 880
 ---
 
 
@@ -24,7 +24,6 @@ The RawUndefinedTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/equals/) |  (inherited from [`RawArrayTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/)) |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/equals_object/) |  (inherited from [`RawArrayTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/)) |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/get_hash_code/) |  (inherited from [`RawArrayTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/)) |
 
 ### Properties

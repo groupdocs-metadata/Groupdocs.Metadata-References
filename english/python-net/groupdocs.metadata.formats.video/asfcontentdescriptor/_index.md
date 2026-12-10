@@ -13,10 +13,6 @@ weight: 60
 
 Represents an ASF content descriptor object.
 
-Learn more
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+Metadata+in+ASF+Files
-
 The AsfContentDescriptor type exposes the following members:
 
 ### Properties

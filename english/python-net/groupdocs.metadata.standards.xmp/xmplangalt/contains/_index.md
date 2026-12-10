@@ -24,5 +24,14 @@ def contains(self, language):
 
 **Returns:** bool: True if the `XmpLangAlt` contains an element with the specified language; otherwise, False.
 
+### Aliases
+
+These names call `contains` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `contains_file` | `contains_file(language)` |
+| `contains_string` | `contains_string(language)` |
+
 ### See Also
 * class [`XmpLangAlt`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/)

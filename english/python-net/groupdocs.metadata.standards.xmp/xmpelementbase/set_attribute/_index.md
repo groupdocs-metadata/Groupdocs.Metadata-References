@@ -5,7 +5,7 @@ description: "Adds the attribute."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmpelementbase/set_attribute/
 is_root: false
-weight: 1080
+weight: 1040
 ---
 
 
@@ -22,6 +22,15 @@ def set_attribute(self, attribute, value):
 | :- | :- | :- |
 | attribute | `str` | Attribute key. |
 | value | `str` | Attribute value. |
+
+### Aliases
+
+These names call `set_attribute` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_attribute_file` | `set_attribute_file(attribute, value)` |
+| `set_attribute_string` | `set_attribute_string(attribute, value)` |
 
 ### See Also
 * class [`XmpElementBase`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpelementbase/)

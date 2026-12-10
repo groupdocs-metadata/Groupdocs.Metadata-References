@@ -5,7 +5,7 @@ description: "Represents a TIFF ASCII tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffasciitag/
 is_root: false
-weight: 380
+weight: 390
 ---
 
 

@@ -22,5 +22,13 @@ def set_time_format(self, time_format):
 | :- | :- | :- |
 | time_format | `XmpTimeFormat` | The time format. |
 
+### Aliases
+
+These names call `set_time_format` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_time_format_xmp_time_format` | `set_time_format_xmp_time_format(time_format)` |
+
 ### See Also
 * class [`XmpTimecode`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmptimecode/)

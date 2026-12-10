@@ -5,7 +5,7 @@ description: "Cr2ProcessingIndex enum — GroupDocs.Metadata for Python via .NET
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2processingindex/
 is_root: false
-weight: 440
+weight: 460
 ---
 
 

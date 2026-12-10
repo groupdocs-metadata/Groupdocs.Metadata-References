@@ -1,7 +1,7 @@
 ---
 title: PR_STORE_SUPPORT_MASK field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_STORE_SUPPORT_MASK — GroupDocs.Metadata for Python via .NET."
+description: "The PR_STORE_SUPPORT_MASK MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_support_mask/
 is_root: false
@@ -10,6 +10,8 @@ weight: 6090
 
 
 ## PR_STORE_SUPPORT_MASK field
+
+The PR_STORE_SUPPORT_MASK MAPI property.
 
 ### Value
 `873267203`

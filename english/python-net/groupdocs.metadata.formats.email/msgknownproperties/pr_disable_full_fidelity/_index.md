@@ -1,7 +1,7 @@
 ---
 title: PR_DISABLE_FULL_FIDELITY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_DISABLE_FULL_FIDELITY — GroupDocs.Metadata for Python via .NET."
+description: "The PR_DISABLE_FULL_FIDELITY MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disable_full_fidelity/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5680
 
 
 ## PR_DISABLE_FULL_FIDELITY field
+
+The PR_DISABLE_FULL_FIDELITY MAPI property.
 
 ### Value
 `284295179`

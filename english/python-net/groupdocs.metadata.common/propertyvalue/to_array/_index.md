@@ -5,7 +5,7 @@ description: "PropertyValue.to_array method — GroupDocs.Metadata for Python vi
 type: docs
 url: /python-net/groupdocs.metadata.common/propertyvalue/to_array/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 

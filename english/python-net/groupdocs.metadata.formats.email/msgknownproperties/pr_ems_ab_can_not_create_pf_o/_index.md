@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_CAN_NOT_CREATE_PF_O field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_CAN_NOT_CREATE_PF_O — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_CAN_NOT_CREATE_PF_O MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_o/
 is_root: false
@@ -10,6 +10,8 @@ weight: 12460
 
 
 ## PR_EMS_AB_CAN_NOT_CREATE_PF_O field
+
+The PR_EMS_AB_CAN_NOT_CREATE_PF_O MAPI property.
 
 ### Value
 `2153512973`

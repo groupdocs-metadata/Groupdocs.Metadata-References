@@ -13,9 +13,6 @@ weight: 2010
 
 The TORRENT file metadata package.
 
-Learn more
-- https://docs.groupdocs.com/display/metadatanet/Working+with+TORRENT+files
-
 ### Definition:
 ```python
 @property

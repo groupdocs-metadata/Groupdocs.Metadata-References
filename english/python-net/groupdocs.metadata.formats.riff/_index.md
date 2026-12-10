@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.riff."
 type: docs
 url: /python-net/groupdocs.metadata.formats.riff/
 is_root: false
-weight: 190
+weight: 180
 ---
 
 

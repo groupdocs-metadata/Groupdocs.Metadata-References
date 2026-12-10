@@ -1,11 +1,11 @@
 ---
 title: set method
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Adds or updates the specified dataset in the appropriate record."
+description: "Adds or updates the specified data_set in the appropriate record."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/set/
 is_root: false
-weight: 1090
+weight: 1060
 ---
 
 
@@ -50,6 +50,14 @@ with Metadata("iptc.psd") as metadata:
 
     metadata.save("output.psd")
 ```
+
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_iptc_data_set` | `set_iptc_data_set(data_set)` |
 
 ### See Also
 * class [`IptcRecordSet`](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/)

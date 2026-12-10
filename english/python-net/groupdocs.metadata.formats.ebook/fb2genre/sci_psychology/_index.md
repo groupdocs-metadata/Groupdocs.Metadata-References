@@ -1,7 +1,7 @@
 ---
 title: SCI_PSYCHOLOGY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.SCI_PSYCHOLOGY — GroupDocs.Metadata for Python via .NET."
+description: "Psychology."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/sci_psychology/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3600
 
 
 ## SCI_PSYCHOLOGY field
+
+Psychology.
 
 ### Value
 `59`

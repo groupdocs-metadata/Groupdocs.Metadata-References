@@ -79,5 +79,14 @@ def set(self, property_name, value):
 | property_name | `str` | The property name. |
 | value | `float` | The property value. |
 
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(property_name, value)`<br>`set_file(property_name, value)`<br>`set_file(property_name, value)`<br>`set_file(property_name, value)`<br>`set_file(property_name, value)` |
+| `set_string` | `set_string(property_name, value)`<br>`set_string(property_name, value)`<br>`set_string(property_name, value)`<br>`set_string(property_name, value)`<br>`set_string(property_name, value)` |
+
 ### See Also
 * class [`PresentationPackage`](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/)

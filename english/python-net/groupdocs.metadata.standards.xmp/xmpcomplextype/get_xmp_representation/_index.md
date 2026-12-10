@@ -5,7 +5,7 @@ description: "Returns string contained value in XMP format."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmpcomplextype/get_xmp_representation/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 

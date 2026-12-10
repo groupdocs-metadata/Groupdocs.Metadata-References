@@ -5,7 +5,7 @@ description: "IptcRecordSet.get method — GroupDocs.Metadata for Python via .NE
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/get/
 is_root: false
-weight: 1050
+weight: 1040
 ---
 
 
@@ -15,6 +15,14 @@ weight: 1050
 def get(self):
     ...
 ```
+
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_byte` | `get_byte(int, int)`<br>`get_byte(int)` |
 
 ### See Also
 * class [`IptcRecordSet`](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/)

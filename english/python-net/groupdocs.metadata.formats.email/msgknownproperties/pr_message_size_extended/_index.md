@@ -1,7 +1,7 @@
 ---
 title: PR_MESSAGE_SIZE_EXTENDED field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_MESSAGE_SIZE_EXTENDED — GroupDocs.Metadata for Python via .NET."
+description: "The PR_MESSAGE_SIZE_EXTENDED MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_size_extended/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4680
 
 
 ## PR_MESSAGE_SIZE_EXTENDED field
+
+The PR_MESSAGE_SIZE_EXTENDED MAPI property.
 
 ### Value
 `235405332`

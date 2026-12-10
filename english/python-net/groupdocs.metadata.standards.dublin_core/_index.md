@@ -1,11 +1,11 @@
 ---
 title: groupdocs.metadata.standards.dublin_core
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Types under groupdocs.metadata.standards.dublincore."
+description: "Types under groupdocs.metadata.standards.dublin_core."
 type: docs
 url: /python-net/groupdocs.metadata.standards.dublin_core/
 is_root: false
-weight: 250
+weight: 240
 ---
 
 

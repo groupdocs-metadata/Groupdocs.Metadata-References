@@ -16,5 +16,13 @@ def get(self):
     ...
 ```
 
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_tiff_tag_id` | `get_tiff_tag_id(TiffTagID)` |
+
 ### See Also
 * class [`ExifDictionaryBasePackage`](/metadata/python-net/groupdocs.metadata.standards.exif/exifdictionarybasepackage/)

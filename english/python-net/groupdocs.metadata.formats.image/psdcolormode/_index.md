@@ -5,7 +5,7 @@ description: "PsdColorMode enum — GroupDocs.Metadata for Python via .NET API r
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/psdcolormode/
 is_root: false
-weight: 260
+weight: 270
 ---
 
 

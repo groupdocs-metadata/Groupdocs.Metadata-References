@@ -16,5 +16,13 @@ def get(self):
     ...
 ```
 
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_iptc_application_record_data_set` | `get_iptc_application_record_data_set(IptcApplicationRecordDataSet)` |
+
 ### See Also
 * class [`IptcApplicationRecord`](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcapplicationrecord/)

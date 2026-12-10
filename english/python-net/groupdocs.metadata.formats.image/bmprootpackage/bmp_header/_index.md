@@ -13,10 +13,6 @@ weight: 2010
 
 The BMP header metadata package.
 
-Learn more
-
-- Working with BMP metadata (https://docs.groupdocs.com/display/metadatanet/Working+with+BMP+metadata)
-
 ### Definition:
 ```python
 @property

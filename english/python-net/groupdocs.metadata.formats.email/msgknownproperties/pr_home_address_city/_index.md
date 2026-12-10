@@ -1,7 +1,7 @@
 ---
 title: PR_HOME_ADDRESS_CITY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_HOME_ADDRESS_CITY — GroupDocs.Metadata for Python via .NET."
+description: "The PR_HOME_ADDRESS_CITY MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_city/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7630
 
 
 ## PR_HOME_ADDRESS_CITY field
+
+The PR_HOME_ADDRESS_CITY MAPI property.
 
 ### Value
 `978911263`

@@ -5,16 +5,13 @@ description: "Provides options to set requirements and stream delegates for prev
 type: docs
 url: /python-net/groupdocs.metadata.options/previewoptions/
 is_root: false
-weight: 40
+weight: 50
 ---
 
 
 ## PreviewOptions class
 
 Provides options to set requirements and stream delegates for preview generation.
-
-Learn more:
-- Generate document preview (https://docs.groupdocs.com/display/metadatanet/Generate+document+preview)
 
 The PreviewOptions type exposes the following members:
 
@@ -36,6 +33,8 @@ The PreviewOptions type exposes the following members:
 | [preview_format](/metadata/python-net/groupdocs.metadata.options/previewoptions/preview_format/) | The preview image format. |
 | [release_page_stream](/metadata/python-net/groupdocs.metadata.options/previewoptions/release_page_stream/) | The page preview completion delegate. |
 | [resolution](/metadata/python-net/groupdocs.metadata.options/previewoptions/resolution/) | The page preview resolution. |
+| [skip_external_resources](/metadata/python-net/groupdocs.metadata.options/previewoptions/skip_external_resources/) | The flag that determines whether external resources are loaded. |
+| [whitelisted_resources](/metadata/python-net/groupdocs.metadata.options/previewoptions/whitelisted_resources/) | The external resources that will always be loaded. |
 | [width](/metadata/python-net/groupdocs.metadata.options/previewoptions/width/) | The page preview width. |
 
 ### See Also

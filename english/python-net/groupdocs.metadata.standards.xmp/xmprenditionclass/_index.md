@@ -25,7 +25,6 @@ The XmpRenditionClass type exposes the following members:
 | :- | :- |
 | [get_xmp_representation](/metadata/python-net/groupdocs.metadata.standards.xmp/xmprenditionclass/get_xmp_representation/) | Converts the XMP value to the XML representation. |
 | [accept_value](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value/) | Extracts the property value using a custom [`ValueAcceptor`](/metadata/python-net/groupdocs.metadata.common/valueacceptor/). (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
-| [accept_value_value_acceptor](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value_value_acceptor/) |  (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
 | [to_array](/metadata/python-net/groupdocs.metadata.common/propertyvalue/to_array/) |  (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
 | [to_class](/metadata/python-net/groupdocs.metadata.common/propertyvalue/to_class/) |  (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
 | [to_string](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpvaluebase/to_string/) | Returns a string that represents the property value. (inherited from [`XmpValueBase`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpvaluebase/)) |

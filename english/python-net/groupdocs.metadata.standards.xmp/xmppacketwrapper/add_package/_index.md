@@ -46,5 +46,13 @@ with Metadata("input.jpg") as metadata:
     metadata.save("output.jpg")
 ```
 
+### Aliases
+
+These names call `add_package` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_package_xmp_package` | `add_package_xmp_package(package)` |
+
 ### See Also
 * class [`XmpPacketWrapper`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/)

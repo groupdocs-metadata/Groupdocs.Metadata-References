@@ -23,12 +23,13 @@ def remove_ape_v2(self):
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, MP3RootPackage, Constants
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.formats.audio import MP3RootPackage
 
-with Metadata(Constants.MP3WithApe) as metadata:
-    root = metadata.get_root_package(MP3RootPackage)
+with Metadata("ape.mp3") as metadata:
+    root = metadata.get_root_package()
     root.remove_ape_v2()
-    metadata.save(Constants.OutputMp3)
+    metadata.save("output.mp3")
 ```
 
 ### See Also

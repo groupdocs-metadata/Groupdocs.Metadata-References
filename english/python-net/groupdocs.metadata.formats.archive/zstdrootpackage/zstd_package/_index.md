@@ -13,10 +13,6 @@ weight: 2010
 
 The ZSTD metadata package.
 
-Learn more
-
-- Working with ZSTD archives (https://docs.groupdocs.com/display/metadatanet/Working+with+ZSTD+archives)
-
 ### Definition:
 ```python
 @property

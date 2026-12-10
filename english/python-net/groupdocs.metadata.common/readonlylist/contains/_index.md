@@ -31,5 +31,13 @@ def contains(self, item):
 | :- | :- | :- |
 | item | `TagCategory` |  |
 
+### Aliases
+
+These names call `contains` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `contains_tag_category` | `contains_tag_category(item)` |
+
 ### See Also
 * class [`ReadOnlyList`](/metadata/python-net/groupdocs.metadata.common/readonlylist/)

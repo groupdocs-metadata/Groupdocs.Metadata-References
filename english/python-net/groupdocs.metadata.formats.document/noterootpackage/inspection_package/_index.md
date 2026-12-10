@@ -13,9 +13,6 @@ weight: 2020
 
 The inspection package is a metadata package containing inspection results for the document, including information about document parts that can be considered as metadata in some cases.
 
-Learn more:
-- [Working with metadata in Note formats](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Note+formats)
-
 ### Definition:
 ```python
 @property

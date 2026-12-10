@@ -23,9 +23,6 @@ The FileTypeFeatureSupport type exposes the following members:
 | [get_supported_file_type_features](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features/) | Gets all registered file type feature support entries keyed by [`FileType`](/metadata/python-net/groupdocs.metadata.common/filetype/). |
 | [get_supported_file_type_features](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features/#file_type) | Gets feature support for the specified file type. |
 | [get_supported_file_type_features](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features/#extension) | Gets feature support for the specified file extension. |
-| [get_supported_file_type_features_file](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features_file/) |  |
-| [get_supported_file_type_features_file_type](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features_file_type/) |  |
-| [get_supported_file_type_features_string](/metadata/python-net/groupdocs.metadata.common/filetypefeaturesupport/get_supported_file_type_features_string/) |  |
 
 ### Properties
 | Property | Description |

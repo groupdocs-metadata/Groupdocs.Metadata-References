@@ -16,5 +16,13 @@ def get(self):
     ...
 ```
 
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_uint32` | `get_uint32(int)` |
+
 ### See Also
 * class [`RawDictionaryBasePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/)

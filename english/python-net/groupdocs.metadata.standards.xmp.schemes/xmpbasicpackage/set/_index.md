@@ -27,5 +27,14 @@ def set(self, name, value):
 | :- | :- |
 | `ValueError` | Metadata key is not provided. |
 
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(name, value)` |
+| `set_string` | `set_string(name, value)` |
+
 ### See Also
 * class [`XmpBasicPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpbasicpackage/)

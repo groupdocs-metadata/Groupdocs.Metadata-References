@@ -5,7 +5,7 @@ description: "RawExifIndex enum — GroupDocs.Metadata for Python via .NET API r
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawexifindex/
 is_root: false
-weight: 680
+weight: 700
 ---
 
 

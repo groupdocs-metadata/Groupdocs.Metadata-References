@@ -79,7 +79,7 @@ After editing, save back to the original source or to a new destination — a pa
 - [Save to a stream](https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-a-stream/)
 - [Save to the original source](https://docs.groupdocs.com/metadata/python-net/save-a-modified-file-to-the-original-source/)
 
-Saving a modified file requires a license. Without a license, the library runs in evaluation mode — it reads only the first few properties of each package and `save()` raises an "Evaluation only" exception. See [Evaluation Limitations and Licensing](https://docs.groupdocs.com/metadata/python-net/evaluation-limitations-and-licensing/).
+Saving a modified file requires a license. Without a license, the library runs in evaluation mode — it reads only the first few properties of each package and `save()` raises an "Evaluation only" exception. See [Licensing and Evaluation](https://docs.groupdocs.com/metadata/python-net/licensing-and-evaluation/).
 
 ## Exporting Metadata
 

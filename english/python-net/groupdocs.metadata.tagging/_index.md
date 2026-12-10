@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.tagging."
 type: docs
 url: /python-net/groupdocs.metadata.tagging/
 is_root: false
-weight: 330
+weight: 320
 ---
 
 
@@ -23,10 +23,6 @@ Types under `groupdocs.metadata.tagging`.
 | [`PropertyTag`](/metadata/python-net/groupdocs.metadata.tagging/propertytag/) | Represents a tag used to mark metadata properties. |
 | [`PropertyTypeTagCategory`](/metadata/python-net/groupdocs.metadata.tagging/propertytypetagcategory/) | Provides tags that bear additional information about the type of a property rather than its purpose, enabling detection of metadata properties that contain URL links to external resources, describe fonts, colors, geolocation, and more. |
 | [`TagCategory`](/metadata/python-net/groupdocs.metadata.tagging/tagcategory/) | Represents a set of tags having some shared characteristics. |
+| [`Tags`](/metadata/python-net/groupdocs.metadata.tagging/tags/) | Provides various sets of tags that mark the most important metadata properties, enabling discovery and update across different packages, standards, and file formats. |
 | [`TimeTagCategory`](/metadata/python-net/groupdocs.metadata.tagging/timetagcategory/) | Provides tags that mark metadata properties used to describe the lifecycle of a file. |
 | [`ToolTagCategory`](/metadata/python-net/groupdocs.metadata.tagging/tooltagcategory/) | Provides tags intended to mark metadata properties related to the tools (software and hardware) that were used to create a file. |
-
-### Enumerations
-| Enum | Description |
-| :- | :- |
-| [`Tags`](/metadata/python-net/groupdocs.metadata.tagging/tags/) | Provides various sets of tags that mark the most important metadata properties, enabling discovery and update across different packages, standards, and file formats. |

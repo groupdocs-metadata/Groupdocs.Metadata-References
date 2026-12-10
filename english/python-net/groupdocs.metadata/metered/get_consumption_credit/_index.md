@@ -1,7 +1,7 @@
 ---
 title: get_consumption_credit method
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Return the remaining metered credit for the current key."
+description: "Gets the consumption credit."
 type: docs
 url: /python-net/groupdocs.metadata/metered/get_consumption_credit/
 is_root: false
@@ -11,15 +11,14 @@ weight: 1010
 
 ## get_consumption_credit
 
-Return the remaining metered credit for the current key.
+Gets the consumption credit.
 
 ```python
-def get_consumption_credit():
+def get_consumption_credit(cls):
     ...
 ```
 
-**Returns:** float: The remaining credit balance reported by the license
-server.
+**Returns:** The consumption credit.
 
 ### See Also
 * class [`Metered`](/metadata/python-net/groupdocs.metadata/metered/)

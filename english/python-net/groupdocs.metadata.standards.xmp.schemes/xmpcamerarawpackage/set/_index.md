@@ -23,5 +23,14 @@ def set(self, name, value):
 | name | `str` | XMP metadata key. |
 | value | `str` | XMP metadata value. |
 
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(name, value)` |
+| `set_string` | `set_string(name, value)` |
+
 ### See Also
 * class [`XmpCameraRawPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpcamerarawpackage/)

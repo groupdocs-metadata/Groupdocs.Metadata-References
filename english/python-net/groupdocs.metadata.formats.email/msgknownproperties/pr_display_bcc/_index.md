@@ -1,7 +1,7 @@
 ---
 title: PR_DISPLAY_BCC field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_DISPLAY_BCC — GroupDocs.Metadata for Python via .NET."
+description: "The PR_DISPLAY_BCC MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_bcc/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4610
 
 
 ## PR_DISPLAY_BCC field
+
+The PR_DISPLAY_BCC MAPI property.
 
 ### Value
 `235012127`

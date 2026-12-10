@@ -5,7 +5,7 @@ description: "Represents a Raw Long tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawlongtag/
 is_root: false
-weight: 740
+weight: 760
 ---
 
 
@@ -24,7 +24,6 @@ The RawLongTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawlongtag/equals/#obj) | Determines whether the specified object is equal to this RawLongTag. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawlongtag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawlongtag/get_hash_code/) | Computes a hash code for the RawLongTag. |
 
 ### Properties

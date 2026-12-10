@@ -5,7 +5,7 @@ description: "Gets the package by namespace URI."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/get_package/
 is_root: false
-weight: 1070
+weight: 1040
 ---
 
 
@@ -27,6 +27,15 @@ def get_package(self, namespace_uri):
 | Raises | Description |
 | :- | :- |
 | `ValueError` | Namespace URI could not be null. |
+
+### Aliases
+
+These names call `get_package` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_package_file` | `get_package_file(namespace_uri)` |
+| `get_package_string` | `get_package_string(namespace_uri)` |
 
 ### See Also
 * class [`XmpPacketWrapper`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/)

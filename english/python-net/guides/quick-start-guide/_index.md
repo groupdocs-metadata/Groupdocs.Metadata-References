@@ -96,6 +96,13 @@ import os
 
 from groupdocs.metadata import License, Metadata
 
+def show(value):
+    # .NET prints an array as its type name (System.Int32[]), so join its items
+    raw = value.raw_value
+    if value.type.name.endswith("_ARRAY") or value.type.name == "OBJECT":
+        return raw if isinstance(raw, bytes) else ", ".join(str(item) for item in raw)
+    return raw
+
 def read_metadata():
     # Apply a license if one is present next to the script
     license_path = os.path.abspath("./GroupDocs.Metadata.lic")
@@ -105,7 +112,7 @@ def read_metadata():
     with Metadata("./input.docx") as metadata:
         # `lambda p: True` matches every property in the file
         for prop in metadata.find_properties(lambda p: True):
-            print(f"{prop.name} = {prop.value}")
+            print(f"{prop.name} = {show(prop.value)}")
 
 if __name__ == "__main__":
     read_metadata()
@@ -165,7 +172,7 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "clean.docx" >}}  
 ```text
-Binary file (DOCX, 14 KB)
+Binary file (DOCX, 9 KB)
 ```
 [Download full output](https://docs.groupdocs.com/metadata/python-net/_output_files/getting-started/quick-start-guide/remove_metadata/clean.docx)
 {{< /tab >}}
@@ -184,7 +191,7 @@ def document_info():
     with Metadata("./input.docx") as metadata:
         # get_document_info() reads basic facts without walking the metadata tree
         info = metadata.get_document_info()
-        print(f"Format: {info.file_type.file_format}")
+        print(f"Format: {info.file_type.file_format.name}")
         print(f"MIME type: {info.file_type.mime_type}")
         print(f"Pages: {info.page_count}")
         print(f"Size: {info.size} bytes")
@@ -201,10 +208,10 @@ if __name__ == "__main__":
 {{< /tab >}}
 {{< tab "document-info.txt" >}}  
 ```text
-Format: 3
+Format: WORD_PROCESSING
 MIME type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
-Pages: 1
-Size: 17952 bytes
+Pages: 3
+Size: 10311 bytes
 Encrypted: False
 ```
 [Download full output](https://docs.groupdocs.com/metadata/python-net/_output_files/getting-started/quick-start-guide/document_info/document-info.txt)
@@ -216,5 +223,5 @@ Encrypted: False
 After completing the basics, explore additional resources:
 - [Supported File Formats](https://docs.groupdocs.com/metadata/python-net/supported-document-formats/): review the full list of supported file types.
 - [Developer Guide](https://docs.groupdocs.com/metadata/python-net/developer-guide/): runnable examples for every API surface.
-- [Licensing](https://docs.groupdocs.com/metadata/python-net/evaluation-limitations-and-licensing/): details on licensing and evaluation.
+- [Licensing](https://docs.groupdocs.com/metadata/python-net/licensing-and-evaluation/): details on licensing and evaluation.
 - [Technical Support](https://docs.groupdocs.com/metadata/python-net/technical-support/): contact support if you run into issues.

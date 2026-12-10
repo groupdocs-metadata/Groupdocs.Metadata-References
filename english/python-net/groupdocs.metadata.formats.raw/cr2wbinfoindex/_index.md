@@ -5,7 +5,7 @@ description: "Cr2WBInfoIndex enum — GroupDocs.Metadata for Python via .NET API
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfoindex/
 is_root: false
-weight: 550
+weight: 570
 ---
 
 

@@ -5,7 +5,7 @@ description: "Updates known metadata properties that satisfy the specified predi
 type: docs
 url: /python-net/groupdocs.metadata.common/metadatapackage/update_properties/
 is_root: false
-weight: 1170
+weight: 1090
 ---
 
 
@@ -14,8 +14,6 @@ weight: 1170
 Updates known metadata properties that satisfy the specified predicate, recursively affecting all nested packages.
 
 Please note that GroupDocs.Metadata implicitly checks the type of each filtered property. It's impossible to update a property with a value having an inappropriate type.
-
-- More examples demonstrating usages of this method: [Updating metadata](https://docs.groupdocs.com/display/metadatanet/Updating+metadata)
 
 ```python
 def update_properties(self, predicate, value):
@@ -28,6 +26,14 @@ def update_properties(self, predicate, value):
 | value | `PropertyValue` | A new value for the filtered properties. |
 
 **Returns:** int: The number of affected properties.
+
+### Aliases
+
+These names call `update_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `update_properties_func` | `update_properties_func(predicate, value)` |
 
 ### See Also
 * class [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)

@@ -1,7 +1,7 @@
 ---
 title: HOME_SPORT field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.HOME_SPORT — GroupDocs.Metadata for Python via .NET."
+description: "Sport at home."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/home_sport/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4070
 
 
 ## HOME_SPORT field
+
+Sport at home.
 
 ### Value
 `106`

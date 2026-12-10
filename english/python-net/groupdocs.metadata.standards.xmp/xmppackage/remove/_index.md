@@ -24,5 +24,14 @@ def remove(self, name):
 
 **Returns:** bool: True if the specified metadata property is found and removed; otherwise, False.
 
+### Aliases
+
+These names call `remove` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_file` | `remove_file(name)` |
+| `remove_string` | `remove_string(name)` |
+
 ### See Also
 * class [`XmpPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppackage/)

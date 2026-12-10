@@ -5,7 +5,7 @@ description: "Compares a pair of TiffSRational."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffsrational/equals_static/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 

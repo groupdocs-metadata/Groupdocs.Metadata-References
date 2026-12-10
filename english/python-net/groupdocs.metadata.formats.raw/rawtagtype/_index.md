@@ -5,7 +5,7 @@ description: "RawTagType enum — GroupDocs.Metadata for Python via .NET API ref
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawtagtype/
 is_root: false
-weight: 840
+weight: 860
 ---
 
 

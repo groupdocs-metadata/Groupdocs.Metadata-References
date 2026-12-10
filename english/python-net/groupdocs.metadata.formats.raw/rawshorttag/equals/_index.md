@@ -22,5 +22,13 @@ def equals(self, obj):
 | :- | :- | :- |
 | obj | `Any` |  |
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`RawShortTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawshorttag/)

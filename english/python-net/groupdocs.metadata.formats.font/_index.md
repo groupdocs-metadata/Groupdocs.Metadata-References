@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.font."
 type: docs
 url: /python-net/groupdocs.metadata.formats.font/
 is_root: false
-weight: 110
+weight: 120
 ---
 
 

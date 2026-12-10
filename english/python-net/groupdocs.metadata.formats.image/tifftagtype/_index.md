@@ -5,7 +5,7 @@ description: "TiffTagType enum — GroupDocs.Metadata for Python via .NET API re
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tifftagtype/
 is_root: false
-weight: 540
+weight: 550
 ---
 
 

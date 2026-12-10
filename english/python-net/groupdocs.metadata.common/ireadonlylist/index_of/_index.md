@@ -5,7 +5,7 @@ description: "IReadOnlyList.index_of method — GroupDocs.Metadata for Python vi
 type: docs
 url: /python-net/groupdocs.metadata.common/ireadonlylist/index_of/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

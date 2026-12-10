@@ -13,8 +13,6 @@ weight: 2030
 
 The file type metadata package.
 
-This property provides access to the file type descriptor, which includes format, word‑processing format, MIME type and extension.
-
 ### Definition:
 ```python
 @property

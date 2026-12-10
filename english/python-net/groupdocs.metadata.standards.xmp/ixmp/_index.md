@@ -14,7 +14,7 @@ weight: 10
 Defines base operations intended to work with XMP metadata.
 
 Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+XMP+metadata
+- https://docs.groupdocs.com/metadata/python-net/working-with-xmp-metadata/
 
 The IXmp type exposes the following members:
 
@@ -26,9 +26,10 @@ The IXmp type exposes the following members:
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants, IXmp
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.standards.xmp import IXmp
 
-with Metadata(Constants.PngWithXmp) as metadata:
+with Metadata("xmp.png") as metadata:
     root = metadata.get_root_package()
     if isinstance(root, IXmp) and root.xmp_package is not None:
         basic = root.xmp_package.schemes.xmp_basic

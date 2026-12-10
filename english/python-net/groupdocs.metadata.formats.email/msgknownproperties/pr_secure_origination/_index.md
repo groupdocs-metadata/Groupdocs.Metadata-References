@@ -1,7 +1,7 @@
 ---
 title: PR_SECURE_ORIGINATION field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_SECURE_ORIGINATION — GroupDocs.Metadata for Python via .NET."
+description: "The PR_SECURE_ORIGINATION MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_secure_origination/
 is_root: false
@@ -10,6 +10,8 @@ weight: 8320
 
 
 ## PR_SECURE_ORIGINATION field
+
+The PR_SECURE_ORIGINATION MAPI property.
 
 ### Value
 `1071972363`

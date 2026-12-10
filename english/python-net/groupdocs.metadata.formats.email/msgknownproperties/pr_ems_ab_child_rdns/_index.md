@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_CHILD_RDNS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_CHILD_RDNS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_CHILD_RDNS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_child_rdns/
 is_root: false
@@ -10,6 +10,8 @@ weight: 17330
 
 
 ## PR_EMS_AB_CHILD_RDNS field
+
+The PR_EMS_AB_CHILD_RDNS MAPI property.
 
 ### Value
 `4294447134`

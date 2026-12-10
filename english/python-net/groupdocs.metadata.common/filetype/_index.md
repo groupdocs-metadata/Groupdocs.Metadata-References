@@ -15,8 +15,7 @@ Represents the file type.
 
 Learn more
 
-- [Supported Document Formats](https://docs.groupdocs.com/metadata/net/supported-document-formats/)
-- [Get supported file formats](https://docs.groupdocs.com/metadata/net/get-supported-file-formats/)
+- [Supported Document Formats](https://docs.groupdocs.com/metadata/python-net/supported-document-formats/)
 
 The FileType type exposes the following members:
 

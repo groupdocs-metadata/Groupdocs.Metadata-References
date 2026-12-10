@@ -13,10 +13,6 @@ weight: 2010
 
 The QuickTime metadata package.
 
-Learn more:
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+MOV+Files
-
 ### Definition:
 ```python
 @property

@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.document."
 type: docs
 url: /python-net/groupdocs.metadata.formats.document/
 is_root: false
-weight: 80
+weight: 90
 ---
 
 
@@ -38,6 +38,7 @@ Types under `groupdocs.metadata.formats.document`.
 | [`PresentationSlide`](/metadata/python-net/groupdocs.metadata.formats.document/presentationslide/) | Represents a slide in a presentation. |
 | [`PresentationTypePackage`](/metadata/python-net/groupdocs.metadata.formats.document/presentationtypepackage/) | Represents a metadata package containing presentation-specific file format information. |
 | [`ProjectManagementPackage`](/metadata/python-net/groupdocs.metadata.formats.document/projectmanagementpackage/) | Represents a native metadata package in a project management file. |
+| [`ProjectManagementRootPackage`](/metadata/python-net/groupdocs.metadata.formats.document/projectmanagementrootpackage/) | Represents the root package intended to work with metadata in a project management format. |
 | [`SpreadsheetComment`](/metadata/python-net/groupdocs.metadata.formats.document/spreadsheetcomment/) | Represents a user comment in a spreadsheet. |
 | [`SpreadsheetContentTypePackage`](/metadata/python-net/groupdocs.metadata.formats.document/spreadsheetcontenttypepackage/) | Represents a metadata package containing spreadsheet content type properties. |
 | [`SpreadsheetContentTypeProperty`](/metadata/python-net/groupdocs.metadata.formats.document/spreadsheetcontenttypeproperty/) | Represents a content type property in a spreadsheet. |
@@ -60,7 +61,6 @@ Types under `groupdocs.metadata.formats.document`.
 | [`DiagramFormat`](/metadata/python-net/groupdocs.metadata.formats.document/diagramformat/) |  |
 | [`PdfFormat`](/metadata/python-net/groupdocs.metadata.formats.document/pdfformat/) |  |
 | [`PresentationFormat`](/metadata/python-net/groupdocs.metadata.formats.document/presentationformat/) |  |
-| [`ProjectManagementRootPackage`](/metadata/python-net/groupdocs.metadata.formats.document/projectmanagementrootpackage/) | Represents the root package intended to work with metadata in a project management format. |
 | [`SpreadsheetFormat`](/metadata/python-net/groupdocs.metadata.formats.document/spreadsheetformat/) |  |
 | [`WordProcessingFormat`](/metadata/python-net/groupdocs.metadata.formats.document/wordprocessingformat/) |  |
 | [`WordProcessingRevisionType`](/metadata/python-net/groupdocs.metadata.formats.document/wordprocessingrevisiontype/) |  |

@@ -1,7 +1,7 @@
 ---
 title: PR_ICON_INDEX field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ICON_INDEX — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ICON_INDEX MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_icon_index/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5590
 
 
 ## PR_ICON_INDEX field
+
+The PR_ICON_INDEX MAPI property.
 
 ### Value
 `276824067`

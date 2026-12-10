@@ -5,7 +5,7 @@ description: "Cr2PersonalFuncValuesIndex enum — GroupDocs.Metadata for Python 
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2personalfuncvaluesindex/
 is_root: false
-weight: 400
+weight: 420
 ---
 
 

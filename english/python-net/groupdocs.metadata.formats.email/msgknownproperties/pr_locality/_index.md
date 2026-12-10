@@ -1,7 +1,7 @@
 ---
 title: PR_LOCALITY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_LOCALITY — GroupDocs.Metadata for Python via .NET."
+description: "The PR_LOCALITY MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_locality/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7270
 
 
 ## PR_LOCALITY field
+
+The PR_LOCALITY MAPI property.
 
 ### Value
 `975634463`

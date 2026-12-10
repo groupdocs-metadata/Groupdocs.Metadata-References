@@ -13,10 +13,6 @@ weight: 2010
 
 The Matroska metadata package.
 
-Learn more:
-
-- [Working with metadata in Matroska (MKV) files](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Matroska+%28MKV%29+files)
-
 ### Definition:
 ```python
 @property

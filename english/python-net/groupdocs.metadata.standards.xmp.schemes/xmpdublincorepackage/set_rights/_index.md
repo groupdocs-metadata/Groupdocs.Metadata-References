@@ -5,7 +5,7 @@ description: "Sets the resource rights, given in a single language."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp.schemes/xmpdublincorepackage/set_rights/
 is_root: false
-weight: 1240
+weight: 1100
 ---
 
 
@@ -25,6 +25,10 @@ def set_rights(self, rights):
 ### Example
 
 ```python
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.standards.xmp import XmpPacketWrapper
+from groupdocs.metadata.standards.xmp.schemes import XmpDublinCorePackage
+
 with Metadata(input_path) as metadata:
     root = metadata.get_root_package()
     xmp = getattr(root, "xmp_package", None)
@@ -37,6 +41,15 @@ with Metadata(input_path) as metadata:
     dc.set_rights(copyright)
     metadata.save(output_path)
 ```
+
+### Aliases
+
+These names call `set_rights` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_rights_file` | `set_rights_file(rights)` |
+| `set_rights_string` | `set_rights_string(rights)` |
 
 ### See Also
 * class [`XmpDublinCorePackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdublincorepackage/)

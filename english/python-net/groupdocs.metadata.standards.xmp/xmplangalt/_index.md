@@ -27,14 +27,9 @@ The XmpLangAlt type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [contains](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/contains/#language) | Determines whether the [`XmpLangAlt`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/) contains the specified language. |
-| [contains_file](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/contains_file/) |  |
-| [contains_string](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/contains_string/) |  |
 | [get](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/get/) |  |
-| [get_file](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/get_file/) |  |
-| [get_string](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/get_string/) |  |
 | [get_xmp_representation](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/get_xmp_representation/) | Converts XMP value to the XML representation. |
 | [accept_value](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value/) | Extracts the property value using a custom [`ValueAcceptor`](/metadata/python-net/groupdocs.metadata.common/valueacceptor/). (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
-| [accept_value_value_acceptor](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value_value_acceptor/) |  (inherited from [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)) |
 | [from_](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/from_/) |  (inherited from [`XmpArray`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/)) |
 | [from_date](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/from_date/) |  (inherited from [`XmpArray`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/)) |
 | [from_double](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/from_double/) |  (inherited from [`XmpArray`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparray/)) |

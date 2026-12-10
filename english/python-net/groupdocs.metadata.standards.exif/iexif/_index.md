@@ -14,7 +14,7 @@ weight: 70
 Defines base operations intended to work with EXIF metadata.
 
 Learn more:
-- Working with EXIF metadata: https://docs.groupdocs.com/display/metadatanet/Working+with+EXIF+metadata
+- Working with EXIF metadata: https://docs.groupdocs.com/metadata/python-net/working-with-exif-metadata/
 
 The IExif type exposes the following members:
 
@@ -26,9 +26,10 @@ The IExif type exposes the following members:
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants, IExif
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.standards.exif import IExif
 
-with Metadata(Constants.TiffWithExif) as metadata:
+with Metadata("exif.tiff") as metadata:
     root = metadata.get_root_package()
     if isinstance(root, IExif) and root.exif_package is not None:
         print(root.exif_package.artist)

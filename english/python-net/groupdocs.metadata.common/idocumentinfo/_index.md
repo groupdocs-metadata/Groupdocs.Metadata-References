@@ -15,7 +15,7 @@ Provides common information about a loaded document.
 
 Learn more
 
-- https://docs.groupdocs.com/display/metadatanet/Get+document+info
+- https://docs.groupdocs.com/metadata/python-net/get-document-info/
 
 The IDocumentInfo type exposes the following members:
 
@@ -23,7 +23,7 @@ The IDocumentInfo type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [file_type](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/file_type/) | The file type of the loaded document. |
-| [is_encrypted](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/is_encrypted/) | The property indicates whether the document is encrypted and requires a password to open. |
+| [is_encrypted](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/is_encrypted/) | The document is encrypted and requires a password to open. |
 | [page_count](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/page_count/) | The number of pages (slides, worksheets, etc) in the loaded document. |
 | [pages](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/pages/) | The collection of objects representing common information about the document pages (slides, worksheets, etc). |
 | [size](/metadata/python-net/groupdocs.metadata.common/idocumentinfo/size/) | The size of the loaded document in bytes. |
@@ -31,9 +31,10 @@ The IDocumentInfo type exposes the following members:
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants, FileFormat
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.common import FileFormat
 
-with Metadata(Constants.InputXlsx) as metadata:
+with Metadata("input.xlsx") as metadata:
     if metadata.file_format != FileFormat.Unknown:
         info = metadata.get_document_info()
         print(f"File format: {info.file_type.file_format}")

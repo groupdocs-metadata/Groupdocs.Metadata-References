@@ -5,7 +5,7 @@ description: "Filters all vCard records marked with the WORK tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/vcardcard/filter_work_tags/
 is_root: false
-weight: 1060
+weight: 1040
 ---
 
 

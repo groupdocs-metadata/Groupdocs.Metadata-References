@@ -13,10 +13,6 @@ weight: 2020
 
 The EPUB metadata package.
 
-Learn more
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+EPUB+E-Books
-
 ### Definition:
 ```python
 @property

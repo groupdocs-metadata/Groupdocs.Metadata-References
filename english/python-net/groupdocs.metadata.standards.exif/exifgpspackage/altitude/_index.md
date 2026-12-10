@@ -1,7 +1,7 @@
 ---
 title: altitude property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The altitude based on the reference in ExifGpsPackage.altituderef."
+description: "The altitude based on the reference in ExifGpsPackage.altitude_ref."
 type: docs
 url: /python-net/groupdocs.metadata.standards.exif/exifgpspackage/altitude/
 is_root: false

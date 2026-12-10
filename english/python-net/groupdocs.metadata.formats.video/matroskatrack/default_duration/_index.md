@@ -1,7 +1,7 @@
 ---
 title: default_duration property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The number of nanoseconds (not scaled via MatroskaSegment.timecodescale) per frame."
+description: "The number of nanoseconds (not scaled via MatroskaSegment.timecode_scale) per frame."
 type: docs
 url: /python-net/groupdocs.metadata.formats.video/matroskatrack/default_duration/
 is_root: false

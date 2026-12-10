@@ -5,7 +5,7 @@ description: "Cr2VignettingCorr2Index enum — GroupDocs.Metadata for Python via
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2vignettingcorr2index/
 is_root: false
-weight: 530
+weight: 550
 ---
 
 

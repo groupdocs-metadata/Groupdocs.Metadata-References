@@ -1,7 +1,7 @@
 ---
 title: PR_PST_REMEMBER_PW field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_PST_REMEMBER_PW — GroupDocs.Metadata for Python via .NET."
+description: "The PR_PST_REMEMBER_PW MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_remember_pw/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10720
 
 
 ## PR_PST_REMEMBER_PW field
+
+The PR_PST_REMEMBER_PW MAPI property.
 
 ### Value
 `1728118795`

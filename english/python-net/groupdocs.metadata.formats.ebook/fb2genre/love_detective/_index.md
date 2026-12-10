@@ -1,7 +1,7 @@
 ---
 title: LOVE_DETECTIVE field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.LOVE_DETECTIVE — GroupDocs.Metadata for Python via .NET."
+description: "Love detective story."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/love_detective/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3330
 
 
 ## LOVE_DETECTIVE field
+
+Love detective story.
 
 ### Value
 `32`

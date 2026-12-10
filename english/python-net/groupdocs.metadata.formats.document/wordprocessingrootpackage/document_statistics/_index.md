@@ -13,10 +13,6 @@ weight: 2010
 
 The document statistics package.
 
-Learn more
-
-- Working with metadata in WordProcessing documents (https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+WordProcessing+documents)
-
 ### Definition:
 ```python
 @property

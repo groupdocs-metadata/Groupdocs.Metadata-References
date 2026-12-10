@@ -5,7 +5,7 @@ description: "Allows a developer to specify additional options (such as a passwo
 type: docs
 url: /python-net/groupdocs.metadata.options/loadoptions/
 is_root: false
-weight: 20
+weight: 30
 ---
 
 
@@ -15,10 +15,10 @@ Allows a developer to specify additional options (such as a password) when loadi
 
 Learn more
 
-- Load from a local disk: https://docs.groupdocs.com/display/metadatanet/Load+from+a+local+disk
-- Load from a stream: https://docs.groupdocs.com/display/metadatanet/Load+from+a+stream
-- Load a file of a specific format: https://docs.groupdocs.com/display/metadatanet/Load+a+file+of+a+specific+format
-- Load a password-protected document: https://docs.groupdocs.com/display/metadatanet/Load+a+password-protected+document
+- Load from a local disk: https://docs.groupdocs.com/metadata/python-net/load-from-a-local-disk/
+- Load from a stream: https://docs.groupdocs.com/metadata/python-net/load-from-a-stream/
+- Load a file of a specific format: https://docs.groupdocs.com/metadata/python-net/load-a-file-of-a-specific-format/
+- Load a password-protected document: https://docs.groupdocs.com/metadata/python-net/load-a-password-protected-document/
 
 The LoadOptions type exposes the following members:
 
@@ -33,6 +33,8 @@ The LoadOptions type exposes the following members:
 | :- | :- |
 | [file_format](/metadata/python-net/groupdocs.metadata.options/loadoptions/file_format/) | The exact type of the file that is to be loaded. The default value is `FileFormat.unknown`, which means that the type should be detected automatically. |
 | [password](/metadata/python-net/groupdocs.metadata.options/loadoptions/password/) | The password used to open an encrypted document. |
+| [skip_external_resources](/metadata/python-net/groupdocs.metadata.options/loadoptions/skip_external_resources/) | The property controls loading of external resources; when set to True, external resources are not loaded except those listed in [`LoadOptions.whitelisted_resources`](/metadata/python-net/groupdocs.metadata.options/loadoptions/whitelisted_resources/). |
+| [whitelisted_resources](/metadata/python-net/groupdocs.metadata.options/loadoptions/whitelisted_resources/) | The external resources that will always be loaded. |
 
 ### Example
 

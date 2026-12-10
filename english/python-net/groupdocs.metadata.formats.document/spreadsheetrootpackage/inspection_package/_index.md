@@ -15,9 +15,6 @@ The metadata package containing inspection results for the document.
 
 The package contains information about document parts that can be considered as metadata in some cases.
 
-Learn more:
-- Working with metadata in Spreadsheets: https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Spreadsheets
-
 ### Definition:
 ```python
 @property

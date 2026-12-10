@@ -13,8 +13,6 @@ weight: 2010
 
 The file type metadata package.
 
-Contains information such as file format, extension, MIME type, byte order, width, and height.
-
 ### Definition:
 ```python
 @property

@@ -5,7 +5,7 @@ description: "Adds or replaces the specified tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/set/
 is_root: false
-weight: 1060
+weight: 1040
 ---
 
 
@@ -25,9 +25,11 @@ def set(self, tag):
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants, RawAsciiTag
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.formats.raw import RawAsciiTag
+from groupdocs.metadata.standards.exif import ExifPackage, IExif
 
-with Metadata(Constants.RawWithExif) as metadata:
+with Metadata("exif.cr2") as metadata:
     root = metadata.get_root_package()
     if isinstance(root, IExif):
         # Ensure the EXIF package exists
@@ -37,8 +39,16 @@ with Metadata(Constants.RawWithExif) as metadata:
         root.exif_package.set(RawAsciiTag(0x013B, "test artist"))
         # Add a custom property (ID may intersect with third‑party tools)
         root.exif_package.set(RawAsciiTag(65523, "custom"))
-        metadata.save(Constants.OutputRaw)
+        metadata.save("output.cr2")
 ```
+
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_raw_tag` | `set_raw_tag(tag)` |
 
 ### See Also
 * class [`RawDictionaryBasePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/)

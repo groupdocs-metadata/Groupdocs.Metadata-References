@@ -24,5 +24,14 @@ def get_readability_value(self, code_page_name):
 
 **Returns:** The readability value.
 
+### Aliases
+
+These names call `get_readability_value` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_readability_value_file` | `get_readability_value_file(code_page_name)` |
+| `get_readability_value_string` | `get_readability_value_string(code_page_name)` |
+
 ### See Also
 * class [`VCardTextRecord`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardtextrecord/)

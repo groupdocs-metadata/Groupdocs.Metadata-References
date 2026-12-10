@@ -5,7 +5,7 @@ description: "Represents a product-specific exception that is thrown during file
 type: docs
 url: /python-net/groupdocs.metadata/groupdocsmetadataexception/
 is_root: false
-weight: 20
+weight: 10
 ---
 
 

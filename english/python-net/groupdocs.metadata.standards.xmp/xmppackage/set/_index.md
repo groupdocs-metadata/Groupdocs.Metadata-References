@@ -5,7 +5,7 @@ description: "Sets a string property."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmppackage/set/
 is_root: false
-weight: 1060
+weight: 1040
 ---
 
 
@@ -253,6 +253,15 @@ with Metadata("input.jpg") as metadata:
     metadata.get_root_package().xmp_package = packet
     metadata.save("output.jpg")
 ```
+
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)`<br>`set_file(name, value)` |
+| `set_string` | `set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)`<br>`set_string(name, value)` |
 
 ### See Also
 * class [`XmpPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppackage/)

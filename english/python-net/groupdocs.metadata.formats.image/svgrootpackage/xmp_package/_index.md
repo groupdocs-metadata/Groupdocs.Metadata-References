@@ -15,7 +15,7 @@ The XMP metadata package.
 
 Provides access to the XMP metadata packet associated with the SVG root package. Assigning `None` removes the XMP packet.
 
-- Learn more: [Working with XMP metadata](https://docs.groupdocs.com/display/metadatanet/Working+with+XMP+metadata)
+- Learn more: [Working with XMP metadata](https://docs.groupdocs.com/metadata/python-net/working-with-xmp-metadata/)
 
 ### Definition:
 ```python

@@ -5,7 +5,7 @@ description: "Converts XMP value to the XML representation."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmplangalt/get_xmp_representation/
 is_root: false
-weight: 1070
+weight: 1030
 ---
 
 

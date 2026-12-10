@@ -1,7 +1,7 @@
 ---
 title: PR_DETAILS_TABLE field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_DETAILS_TABLE — GroupDocs.Metadata for Python via .NET."
+description: "The PR_DETAILS_TABLE MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_details_table/
 is_root: false
@@ -10,6 +10,8 @@ weight: 6300
 
 
 ## PR_DETAILS_TABLE field
+
+The PR_DETAILS_TABLE MAPI property.
 
 ### Value
 `906297357`

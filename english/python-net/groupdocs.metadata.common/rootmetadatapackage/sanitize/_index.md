@@ -14,7 +14,7 @@ weight: 1010
 Removes writable metadata properties from the package recursively, affecting all nested packages as well.
 
 Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Clean+metadata
+- Clean metadata (https://docs.groupdocs.com/metadata/python-net/clean-metadata/)
 
 ```python
 def sanitize(self):
@@ -28,11 +28,10 @@ def sanitize(self):
 ```python
 from groupdocs.metadata import Metadata
 
-def sanitize_file(input_path, output_path):
-    with Metadata(input_path) as metadata:
-        affected = metadata.sanitize()
-        metadata.save(output_path)
-        return affected
+with Metadata("input.docx") as metadata:
+    removed = metadata.sanitize()
+    metadata.save("output.docx")
+    print(f"Removed {removed} properties")
 ```
 
 ### See Also

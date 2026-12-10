@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.standards.xmp.schemes."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp.schemes/
 is_root: false
-weight: 320
+weight: 310
 ---
 
 
@@ -14,6 +14,8 @@ Types under `groupdocs.metadata.standards.xmp.schemes`.
 ### Classes
 | Class | Description |
 | :- | :- |
+| [`XmpAudioChannelType`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpaudiochanneltype/) | Represents audio channel type. |
+| [`XmpAudioSampleType`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpaudiosampletype/) | Represents audio sample type in [`XmpDynamicMediaPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdynamicmediapackage/). |
 | [`XmpBasicJobTicketPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpbasicjobticketpackage/) | Represents Basic Job-Ticket namespace. |
 | [`XmpBasicPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpbasicpackage/) | Represents the XMP basic namespace. |
 | [`XmpCameraRawPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpcamerarawpackage/) | Represents Camera Raw schema. |
@@ -27,13 +29,11 @@ Types under `groupdocs.metadata.standards.xmp.schemes`.
 | [`XmpPdfPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmppdfpackage/) | The properties used with Adobe PDF documents. |
 | [`XmpPhotoshopPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpphotoshoppackage/) | Represents Adobe Photoshop namespace. |
 | [`XmpRightsManagementPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmprightsmanagementpackage/) | Represents XMP Rights Management namespace. |
+| [`XmpTimeFormat`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmptimeformat/) | Represents time format in [`XmpTimecode`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmptimecode/). |
+| [`XmpWhiteBalance`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/) | Represents the White Balance setting in [`XmpCameraRawPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpcamerarawpackage/). |
 
 ### Enumerations
 | Enum | Description |
 | :- | :- |
-| [`XmpAudioChannelType`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpaudiochanneltype/) | Represents audio channel type. |
-| [`XmpAudioSampleType`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpaudiosampletype/) | Represents audio sample type in [`XmpDynamicMediaPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdynamicmediapackage/). |
 | [`XmpCropUnit`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpcropunit/) |  |
 | [`XmpPhotoshopColorMode`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpphotoshopcolormode/) |  |
-| [`XmpTimeFormat`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmptimeformat/) | Represents time format in [`XmpTimecode`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmptimecode/). |
-| [`XmpWhiteBalance`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/) | Represents the White Balance setting in [`XmpCameraRawPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpcamerarawpackage/). |

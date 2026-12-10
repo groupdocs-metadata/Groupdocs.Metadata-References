@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_SMIME_ALG_SELECTED_NA field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_SMIME_ALG_SELECTED_NA — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_SMIME_ALG_SELECTED_NA MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_selected_na/
 is_root: false
@@ -10,6 +10,8 @@ weight: 16640
 
 
 ## PR_EMS_AB_SMIME_ALG_SELECTED_NA field
+
+The PR_EMS_AB_SMIME_ALG_SELECTED_NA MAPI property.
 
 ### Value
 `2352283678`

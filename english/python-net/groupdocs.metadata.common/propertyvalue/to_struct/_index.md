@@ -5,7 +5,7 @@ description: "PropertyValue.to_struct method — GroupDocs.Metadata for Python v
 type: docs
 url: /python-net/groupdocs.metadata.common/propertyvalue/to_struct/
 is_root: false
-weight: 1060
+weight: 1050
 ---
 
 

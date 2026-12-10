@@ -22,5 +22,13 @@ def set_audio_channel_type(self, audio_channel_type):
 | :- | :- | :- |
 | audio_channel_type | `XmpAudioChannelType` | The audio channel type. |
 
+### Aliases
+
+These names call `set_audio_channel_type` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_audio_channel_type_xmp_audio_channel_type` | `set_audio_channel_type_xmp_audio_channel_type(audio_channel_type)` |
+
 ### See Also
 * class [`XmpDynamicMediaPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdynamicmediapackage/)

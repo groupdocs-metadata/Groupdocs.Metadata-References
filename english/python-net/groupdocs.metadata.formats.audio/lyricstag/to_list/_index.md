@@ -5,7 +5,7 @@ description: "Creates a list from the package."
 type: docs
 url: /python-net/groupdocs.metadata.formats.audio/lyricstag/to_list/
 is_root: false
-weight: 1090
+weight: 1040
 ---
 
 

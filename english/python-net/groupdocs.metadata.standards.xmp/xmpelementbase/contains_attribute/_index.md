@@ -24,5 +24,14 @@ def contains_attribute(self, attribute):
 
 **Returns:** bool: True if the attribute exists; otherwise False.
 
+### Aliases
+
+These names call `contains_attribute` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `contains_attribute_file` | `contains_attribute_file(attribute)` |
+| `contains_attribute_string` | `contains_attribute_string(attribute)` |
+
 ### See Also
 * class [`XmpElementBase`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpelementbase/)

@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** bool: True if the specified object is equal to the current object; otherwise, False.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_property_tag` | `equals_property_tag(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`PropertyTag`](/metadata/python-net/groupdocs.metadata.tagging/propertytag/)

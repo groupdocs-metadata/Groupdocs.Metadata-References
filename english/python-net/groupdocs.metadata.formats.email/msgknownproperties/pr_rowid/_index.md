@@ -1,7 +1,7 @@
 ---
 title: PR_ROWID field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ROWID — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ROWID MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rowid/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5730
 
 
 ## PR_ROWID field
+
+The PR_ROWID MAPI property.
 
 ### Value
 `805306371`

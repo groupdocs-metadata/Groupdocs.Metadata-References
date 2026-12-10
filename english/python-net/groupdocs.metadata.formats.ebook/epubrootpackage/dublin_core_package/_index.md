@@ -13,9 +13,6 @@ weight: 2010
 
 The Dublin Core metadata package extracted from the e-book.
 
-Learn more:
-- [Working with metadata in EPUB E-Books](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+EPUB+E-Books)
-
 ### Definition:
 ```python
 @property

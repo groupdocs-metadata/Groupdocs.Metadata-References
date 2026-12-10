@@ -13,9 +13,6 @@ weight: 2040
 
 The metadata package containing information about the PSD file.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+PSD+images
-
 ### Definition:
 ```python
 @property

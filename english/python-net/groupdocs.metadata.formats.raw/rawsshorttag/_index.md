@@ -5,7 +5,7 @@ description: "Represents a Raw SShort tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawsshorttag/
 is_root: false
-weight: 810
+weight: 830
 ---
 
 
@@ -24,7 +24,6 @@ The RawSShortTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawsshorttag/equals/#obj) | Determines whether the specified object is equal to this instance. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawsshorttag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawsshorttag/get_hash_code/) | Gets the hash code for this instance. |
 
 ### Properties

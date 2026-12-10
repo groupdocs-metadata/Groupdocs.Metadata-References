@@ -5,7 +5,7 @@ description: "Represents a Raw Short tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawshorttag/
 is_root: false
-weight: 820
+weight: 840
 ---
 
 
@@ -24,7 +24,6 @@ The RawShortTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawshorttag/equals/#obj) | Determines whether the current [`RawShortTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawshorttag/) is equal to another object. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawshorttag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawshorttag/get_hash_code/) | GetHashCode method. |
 
 ### Properties

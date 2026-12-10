@@ -1,7 +1,7 @@
 ---
 title: PR_HOME2_TELEPHONE_NUMBER_A_MV field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_HOME2_TELEPHONE_NUMBER_A_MV — GroupDocs.Metadata for Python via .NET."
+description: "The PR_HOME2_TELEPHONE_NUMBER_A_MV MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home2_telephone_number_a_mv/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7360
 
 
 ## PR_HOME2_TELEPHONE_NUMBER_A_MV field
+
+The PR_HOME2_TELEPHONE_NUMBER_A_MV MAPI property.
 
 ### Value
 `976162847`

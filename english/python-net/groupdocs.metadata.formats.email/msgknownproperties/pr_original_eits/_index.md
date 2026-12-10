@@ -1,7 +1,7 @@
 ---
 title: PR_ORIGINAL_EITS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ORIGINAL_EITS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ORIGINAL_EITS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_eits/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3320
 
 
 ## PR_ORIGINAL_EITS field
+
+The PR_ORIGINAL_EITS MAPI property.
 
 ### Value
 `2162946`

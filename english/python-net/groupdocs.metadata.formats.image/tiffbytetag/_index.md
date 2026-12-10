@@ -5,7 +5,7 @@ description: "Represents a Byte tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffbytetag/
 is_root: false
-weight: 390
+weight: 400
 ---
 
 

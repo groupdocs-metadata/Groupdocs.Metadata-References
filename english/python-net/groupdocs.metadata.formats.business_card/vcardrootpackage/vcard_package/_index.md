@@ -13,9 +13,6 @@ weight: 2010
 
 The VCard metadata package.
 
-Learn more
-- Working with vCard metadata (https://docs.groupdocs.com/display/metadatanet/Working+with+vCard+metadata)
-
 ### Definition:
 ```python
 @property

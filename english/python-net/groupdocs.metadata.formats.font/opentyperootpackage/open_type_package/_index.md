@@ -13,9 +13,6 @@ weight: 2020
 
 The OpenType metadata package.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+OpenType+fonts
-
 ### Definition:
 ```python
 @property

@@ -1,7 +1,7 @@
 ---
 title: doc_type_version property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The version of the MatroskaEbmlHeader.doctype writer used to create the file."
+description: "The version of the MatroskaEbmlHeader.doc_type writer used to create the file."
 type: docs
 url: /python-net/groupdocs.metadata.formats.video/matroskaebmlheader/doc_type_version/
 is_root: false

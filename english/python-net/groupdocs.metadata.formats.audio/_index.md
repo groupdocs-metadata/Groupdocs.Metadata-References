@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.audio."
 type: docs
 url: /python-net/groupdocs.metadata.formats.audio/
 is_root: false
-weight: 50
+weight: 60
 ---
 
 
@@ -19,6 +19,7 @@ Types under `groupdocs.metadata.formats.audio`.
 | [`ID3V1Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v1tag/) | Represents an ID3v1 tag. |
 | [`ID3V2AttachedPictureFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2attachedpictureframe/) | Represents an APIC frame in a [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/). |
 | [`ID3V2CommentFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2commentframe/) | Represents a COMM frame in an [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/). |
+| [`ID3V2MlltFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2mlltframe/) | Represents an MLLT frame in a [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/). |
 | [`ID3V2PlayCounterFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2playcounterframe/) | Represents a PCNT frame in a [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/), which counts the number of times a file has been played. |
 | [`ID3V2PrivateFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2privateframe/) | Represents a PRIV frame in a [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/). |
 | [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/) | Represents an ID3v2 tag. |
@@ -43,4 +44,3 @@ Types under `groupdocs.metadata.formats.audio`.
 | [`ID3V1Genre`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v1genre/) |  |
 | [`ID3V2AttachedPictureType`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2attachedpicturetype/) |  |
 | [`ID3V2EncodingType`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2encodingtype/) |  |
-| [`ID3V2MlltFrame`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2mlltframe/) | Represents an MLLT frame in a [`ID3V2Tag`](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/). |

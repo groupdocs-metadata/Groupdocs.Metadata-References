@@ -17,9 +17,7 @@ The XmpClosedChoice type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals/#obj) |  |
-| [equals](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals/#other) |  |
-| [equals_object](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals_object/) |  |
-| [equals_xmp_closed_choice](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals_xmp_closed_choice/) |  |
+| [equals](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals/#obj) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/get_hash_code/) |  |
 | [to_string](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/to_string/) |  |
 

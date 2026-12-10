@@ -5,7 +5,7 @@ description: "RawArrayTag class — GroupDocs.Metadata for Python via .NET API r
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawarraytag/
 is_root: false
-weight: 630
+weight: 650
 ---
 
 
@@ -17,7 +17,6 @@ The RawArrayTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/equals/#obj) |  |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawarraytag/get_hash_code/) |  |
 
 ### Properties

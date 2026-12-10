@@ -19,10 +19,21 @@ The XmpWhiteBalance type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals/) |  (inherited from [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)) |
-| [equals_object](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals_object/) |  (inherited from [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)) |
-| [equals_xmp_closed_choice](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/equals_xmp_closed_choice/) |  (inherited from [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)) |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/get_hash_code/) |  (inherited from [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)) |
 | [to_string](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/to_string/) |  (inherited from [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)) |
+
+### Fields
+| Field | Description |
+| :- | :- |
+| [AS_SHOT](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/as_shot/) | White balance: As Shot. |
+| [AUTO](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/auto/) | White balance: Auto. |
+| [CLOUDY](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/cloudy/) | White balance: Cloudy. |
+| [CUSTOM](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/custom/) | White balance: Custom. |
+| [DAYLIGHT](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/daylight/) | White balance: Daylight. |
+| [FLASH](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/flash/) | White balance: Flash. |
+| [FLUORESCENT](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/fluorescent/) | White balance: Fluorescent. |
+| [SHADE](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/shade/) | White balance: Shade. |
+| [TUNGSTEN](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpwhitebalance/tungsten/) | White balance: Tungsten. |
 
 ### See Also
 * module [`groupdocs.metadata.standards.xmp.schemes`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/)

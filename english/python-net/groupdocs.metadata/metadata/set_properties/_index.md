@@ -5,7 +5,7 @@ description: "Sets known metadata properties satisfying the specified predicate.
 type: docs
 url: /python-net/groupdocs.metadata/metadata/set_properties/
 is_root: false
-weight: 1200
+weight: 1110
 ---
 
 
@@ -13,9 +13,11 @@ weight: 1200
 
 Sets known metadata properties satisfying the specified predicate.
 
-Please note that GroupDocs.Metadata implicitly checks the type of each filtered property. It's impossible to set a property with a value having inappropriate type.
+The operation is recursive, affecting all nested packages as well. This method combines the functionality of [`Metadata.AddProperties`](/metadata/python-net/groupdocs.metadata/metadata/add_properties/) and [`Metadata.UpdateProperties`](/metadata/python-net/groupdocs.metadata/metadata/update_properties/). If an existing property satisfies the predicate, its value is updated; if a known property that satisfies the predicate is missing, it is added to the package.
 
-- Set metadata properties (https://docs.groupdocs.com/display/metadatanet/Set+metadata+properties)
+GroupDocs.Metadata implicitly checks the type of each filtered property. It's impossible to set a property with a value having an inappropriate type.
+
+- Set metadata properties: https://docs.groupdocs.com/metadata/python-net/set-metadata-properties/
 
 ```python
 def set_properties(self, predicate, value):
@@ -24,10 +26,10 @@ def set_properties(self, predicate, value):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| predicate | `Func[MetadataProperty, bool]` | A function to test each metadata property for a condition. |
-| value | `PropertyValue` | A new value for the filtered properties. |
+| predicate | `Func[MetadataProperty, bool]` | Callable[[MetadataProperty], bool] – A function to test each metadata property for a condition. |
+| value | `PropertyValue` | PropertyValue – A new value for the filtered properties. |
 
-**Returns:** int: The number of affected properties.
+**Returns:** int – The number of affected properties.
 
 ### Example
 
@@ -54,6 +56,14 @@ def set_metadata_properties():
         # Persist the changes to a new file
         metadata.save("output.vsdx")
 ```
+
+### Aliases
+
+These names call `set_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_properties_func` | `set_properties_func(predicate, value)` |
 
 ### See Also
 * class [`Metadata`](/metadata/python-net/groupdocs.metadata/metadata/)

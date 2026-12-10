@@ -13,10 +13,6 @@ weight: 2010
 
 The BZ2 metadata package.
 
-Learn more
-
-- [Working with BZ2 archives](https://docs.groupdocs.com/display/metadatanet/Working+with+BZ2+archives)
-
 ### Definition:
 ```python
 @property

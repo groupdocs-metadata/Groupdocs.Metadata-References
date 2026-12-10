@@ -23,15 +23,9 @@ The FileLogger type exposes the following members:
 ### Methods
 | Method | Description |
 | :- | :- |
-| [error](/metadata/python-net/groupdocs.metadata.logging/filelogger/error/#message-exception) | Writes an error log message; error log messages provide information about unrecoverable events in the application flow. |
-| [error_file](/metadata/python-net/groupdocs.metadata.logging/filelogger/error_file/) |  |
-| [error_string](/metadata/python-net/groupdocs.metadata.logging/filelogger/error_string/) |  |
+| [error](/metadata/python-net/groupdocs.metadata.logging/filelogger/error/#message-exception) | Writes an error log message. Error log messages provide information about unrecoverable events in the application flow. |
 | [trace](/metadata/python-net/groupdocs.metadata.logging/filelogger/trace/#message) | Writes a trace log message providing generally useful information about application flow. |
-| [trace_file](/metadata/python-net/groupdocs.metadata.logging/filelogger/trace_file/) |  |
-| [trace_string](/metadata/python-net/groupdocs.metadata.logging/filelogger/trace_string/) |  |
-| [warning](/metadata/python-net/groupdocs.metadata.logging/filelogger/warning/#message) | Writes a warning log message providing information about unexpected and recoverable events in the application flow. |
-| [warning_file](/metadata/python-net/groupdocs.metadata.logging/filelogger/warning_file/) |  |
-| [warning_string](/metadata/python-net/groupdocs.metadata.logging/filelogger/warning_string/) |  |
+| [warning](/metadata/python-net/groupdocs.metadata.logging/filelogger/warning/#message) | Writes a warning log message; warning messages provide information about unexpected and recoverable events in the application flow. |
 
 ### See Also
 * module [`groupdocs.metadata.logging`](/metadata/python-net/groupdocs.metadata.logging/)

@@ -5,7 +5,7 @@ description: "Represents a RawTag property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawtag/
 is_root: false
-weight: 830
+weight: 850
 ---
 
 

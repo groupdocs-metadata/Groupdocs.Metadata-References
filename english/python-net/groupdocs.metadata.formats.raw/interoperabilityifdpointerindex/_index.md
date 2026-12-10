@@ -5,7 +5,7 @@ description: "InteroperabilityIFDPointerIndex enum — GroupDocs.Metadata for Py
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/interoperabilityifdpointerindex/
 is_root: false
-weight: 610
+weight: 630
 ---
 
 

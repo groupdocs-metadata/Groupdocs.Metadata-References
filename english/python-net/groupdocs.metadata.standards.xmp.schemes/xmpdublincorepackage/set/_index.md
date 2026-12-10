@@ -26,6 +26,10 @@ def set(self, name, value):
 ### Example
 
 ```python
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.standards.xmp import XmpArray, XmpArrayType, XmpPacketWrapper
+from groupdocs.metadata.standards.xmp.schemes import XmpDublinCorePackage
+
 with Metadata(input_path) as metadata:
     root = metadata.get_root_package()
     xmp = getattr(root, "xmp_package", None)
@@ -40,6 +44,15 @@ with Metadata(input_path) as metadata:
         XmpArray.from_(list(keywords), XmpArrayType.UNORDERED))
     metadata.save(output_path)
 ```
+
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(name, value)` |
+| `set_string` | `set_string(name, value)` |
 
 ### See Also
 * class [`XmpDublinCorePackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdublincorepackage/)

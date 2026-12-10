@@ -13,10 +13,6 @@ weight: 2020
 
 The JPEG2000 native metadata package.
 
-Learn more
-
-- [Working with metadata in JPEG2000 images](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+JPEG2000+images)
-
 ### Definition:
 ```python
 @property

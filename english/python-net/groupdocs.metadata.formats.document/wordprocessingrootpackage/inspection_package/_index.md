@@ -13,10 +13,6 @@ weight: 2040
 
 The inspection package containing inspection results for the document. The package contains information about document parts that can be considered as metadata in some cases.
 
-Learn more
-
-- Working with metadata in WordProcessing documents: https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+WordProcessing+documents
-
 ### Definition:
 ```python
 @property

@@ -5,7 +5,7 @@ description: "Represents signed rational number."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffsrational/
 is_root: false
-weight: 480
+weight: 490
 ---
 
 
@@ -25,9 +25,7 @@ The TiffSRational type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/equals/#other) | Determines whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/equals/#obj) | Indicates whether the current object is equal to another object of the same type. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/equals_object/) |  |
 | [equals_static](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/equals_static/#rational-other) | Compares a pair of [`TiffSRational`](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/). |
-| [equals_tiff_s_rational](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/equals_tiff_s_rational/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/get_hash_code/) | Returns a hash code for this instance. |
 | [to_string](/metadata/python-net/groupdocs.metadata.formats.image/tiffsrational/to_string/) | Returns a string that represents this instance. |
 

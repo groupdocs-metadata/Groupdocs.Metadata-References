@@ -13,7 +13,7 @@ weight: 2030
 
 The XMP metadata package.
 
-- Working with XMP metadata (https://docs.groupdocs.com/display/metadatanet/Working+with+XMP+metadata)
+- Working with XMP metadata (https://docs.groupdocs.com/metadata/python-net/working-with-xmp-metadata/)
 
 ### Definition:
 ```python

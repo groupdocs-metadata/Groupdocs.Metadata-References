@@ -13,10 +13,6 @@ weight: 1010
 
 Recalculates count of pages, paragraphs, words, lines, characters in the document and updates appropriate metadata packages.
 
-Learn more
-
-- Working with metadata in WordProcessing documents: https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+WordProcessing+documents
-
 ```python
 def update_document_statistics(self):
     ...
@@ -25,12 +21,13 @@ def update_document_statistics(self):
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, WordProcessingRootPackage
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.formats.document import WordProcessingRootPackage
 
-with Metadata(Constants.InputDoc) as metadata:
-    root = metadata.get_root_package(WordProcessingRootPackage)
+with Metadata("input.doc") as metadata:
+    root = metadata.get_root_package()
     root.update_document_statistics()
-    metadata.save(Constants.OutputDoc)
+    metadata.save("output.doc")
 ```
 
 ### See Also

@@ -18,9 +18,7 @@ The IReadOnlyList type exposes the following members:
 | :- | :- |
 | [contains](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/contains/#item) |  |
 | [contains](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/contains/#item) |  |
-| [contains_tag_category](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/contains_tag_category/) |  |
 | [get](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/get/) |  |
-| [get_int32](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/get_int32/) |  |
 | [index_of](/metadata/python-net/groupdocs.metadata.common/ireadonlylist/index_of/#item) |  |
 
 ### Properties

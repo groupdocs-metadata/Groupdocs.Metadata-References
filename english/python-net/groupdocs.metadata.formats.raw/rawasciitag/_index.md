@@ -5,7 +5,7 @@ description: "Represents a Raw ASCII tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawasciitag/
 is_root: false
-weight: 640
+weight: 660
 ---
 
 
@@ -24,7 +24,6 @@ The RawAsciiTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawasciitag/equals/#obj) | Determines whether the specified object is equal to this RawAsciiTag. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawasciitag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawasciitag/get_hash_code/) | Computes a hash code for the RawAsciiTag. |
 
 ### Properties

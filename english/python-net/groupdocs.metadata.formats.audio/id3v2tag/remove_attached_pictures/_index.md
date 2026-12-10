@@ -5,7 +5,7 @@ description: "Removes all attached pictures stored in APIC frames."
 type: docs
 url: /python-net/groupdocs.metadata.formats.audio/id3v2tag/remove_attached_pictures/
 is_root: false
-weight: 1100
+weight: 1050
 ---
 
 

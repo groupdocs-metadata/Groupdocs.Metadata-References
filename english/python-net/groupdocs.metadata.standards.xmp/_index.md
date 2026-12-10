@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.standards.xmp."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/
 is_root: false
-weight: 310
+weight: 300
 ---
 
 
@@ -36,6 +36,7 @@ Types under `groupdocs.metadata.standards.xmp`.
 | [`XmpLangAlt`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmplangalt/) | Represents XMP Language Alternative. |
 | [`XmpMeta`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpmeta/) | Represents xmpmeta, an optional element used to identify XMP metadata within general XML text that may contain other non‑XMP uses of RDF. |
 | [`XmpMetadataContainer`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpmetadatacontainer/) | Represents a container for XMP metadata properties. |
+| [`XmpNamespaces`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpnamespaces/) | Contains namespaces used in [`XmpPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppackage/) and [`XmpComplexType`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpcomplextype/). |
 | [`XmpPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppackage/) | Represents base abstraction for XMP package. |
 | [`XmpPacketWrapper`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/) | Contains serialized XMP package including header and trailer. A wrapper consisting of a pair of XML processing instructions (PIs) may be placed around the rdf:RDF element. |
 | [`XmpRational`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmprational/) | Represents XMP XmpRational. |
@@ -58,4 +59,3 @@ Types under `groupdocs.metadata.standards.xmp`.
 | [`XmpArrayType`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmparraytype/) |  |
 | [`XmpColorType`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpcolortype/) |  |
 | [`XmpColorantColorMode`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpcolorantcolormode/) |  |
-| [`XmpNamespaces`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpnamespaces/) | Contains namespaces used in [`XmpPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppackage/) and [`XmpComplexType`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpcomplextype/). |

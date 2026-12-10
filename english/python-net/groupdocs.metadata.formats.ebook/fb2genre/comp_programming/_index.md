@@ -1,7 +1,7 @@
 ---
 title: COMP_PROGRAMMING field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.COMP_PROGRAMMING — GroupDocs.Metadata for Python via .NET."
+description: "Computer programming."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/comp_programming/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3760
 
 
 ## COMP_PROGRAMMING field
+
+Computer programming.
 
 ### Value
 `75`

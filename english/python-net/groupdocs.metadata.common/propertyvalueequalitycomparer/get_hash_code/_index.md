@@ -5,7 +5,7 @@ description: "Returns a hash code for the specified object."
 type: docs
 url: /python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/get_hash_code/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
@@ -27,6 +27,14 @@ def get_hash_code(self, obj):
 | Raises | Description |
 | :- | :- |
 | `ValueError` | The type of `obj` is a reference type and `obj` is None. |
+
+### Aliases
+
+These names call `get_hash_code` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_hash_code_property_value` | `get_hash_code_property_value(obj)` |
 
 ### See Also
 * class [`PropertyValueEqualityComparer`](/metadata/python-net/groupdocs.metadata.common/propertyvalueequalitycomparer/)

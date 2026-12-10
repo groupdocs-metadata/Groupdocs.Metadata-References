@@ -13,8 +13,6 @@ weight: 1010
 
 Removes all the attachments from the email message.
 
-- Working with saved Emails (https://docs.groupdocs.com/display/metadatanet/Working+with+saved+Emails)
-
 ```python
 def clear_attachments(self):
     ...

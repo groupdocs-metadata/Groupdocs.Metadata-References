@@ -5,7 +5,7 @@ description: "MetadataPackage.get method — GroupDocs.Metadata for Python via .
 type: docs
 url: /python-net/groupdocs.metadata.common/metadatapackage/get/
 is_root: false
-weight: 1080
+weight: 1040
 ---
 
 
@@ -15,6 +15,15 @@ weight: 1080
 def get(self):
     ...
 ```
+
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_file` | `get_file(str)` |
+| `get_string` | `get_string(str)` |
 
 ### See Also
 * class [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)

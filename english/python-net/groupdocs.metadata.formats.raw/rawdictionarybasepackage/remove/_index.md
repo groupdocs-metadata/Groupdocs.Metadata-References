@@ -5,7 +5,7 @@ description: "Removes the property with the specified id."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/remove/
 is_root: false
-weight: 1040
+weight: 1030
 ---
 
 
@@ -23,6 +23,14 @@ def remove(self, tag_id):
 | tag_id | `int` | A Raw tag id. |
 
 **Returns:** bool: True if the specified Raw tag is found and removed; otherwise, False.
+
+### Aliases
+
+These names call `remove` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_uint32` | `remove_uint32(tag_id)` |
 
 ### See Also
 * class [`RawDictionaryBasePackage`](/metadata/python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/)

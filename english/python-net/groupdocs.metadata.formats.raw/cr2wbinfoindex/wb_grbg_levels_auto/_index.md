@@ -1,7 +1,7 @@
 ---
 title: WB_GRBG_LEVELS_AUTO field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBGRBGLevelsAuto."
+description: "Indicates the WB_GRBGLevelsAuto."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfoindex/wb_grbg_levels_auto/
 is_root: false

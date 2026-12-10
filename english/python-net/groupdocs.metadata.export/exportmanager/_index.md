@@ -18,7 +18,7 @@ The ExportManager type exposes the following members:
 ### Constructors
 | Constructor | Description |
 | :- | :- |
-| [__init__](/metadata/python-net/groupdocs.metadata.export/exportmanager/__init__/#properties) | Initializes a new ExportManager instance. |
+| [__init__](/metadata/python-net/groupdocs.metadata.export/exportmanager/__init__/#properties) | Initializes a new instance of the [`ExportManager`](/metadata/python-net/groupdocs.metadata.export/exportmanager/) class. |
 
 ### Methods
 | Method | Description |
@@ -27,10 +27,6 @@ The ExportManager type exposes the following members:
 | [export](/metadata/python-net/groupdocs.metadata.export/exportmanager/export/#document-format-export_options) | Exports the metadata properties to a stream. |
 | [export](/metadata/python-net/groupdocs.metadata.export/exportmanager/export/#file_path-format) | Exports the metadata properties to a file. |
 | [export](/metadata/python-net/groupdocs.metadata.export/exportmanager/export/#document-format) | Exports the metadata properties to a stream. |
-| [export_file](/metadata/python-net/groupdocs.metadata.export/exportmanager/export_file/) |  |
-| [export_stream](/metadata/python-net/groupdocs.metadata.export/exportmanager/export_stream/) |  |
-| [export_streams](/metadata/python-net/groupdocs.metadata.export/exportmanager/export_streams/) |  |
-| [export_string](/metadata/python-net/groupdocs.metadata.export/exportmanager/export_string/) |  |
 
 ### Example
 

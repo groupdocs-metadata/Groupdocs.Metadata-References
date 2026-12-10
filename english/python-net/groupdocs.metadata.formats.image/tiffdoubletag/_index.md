@@ -5,7 +5,7 @@ description: "Represents a TIFF Double tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffdoubletag/
 is_root: false
-weight: 400
+weight: 410
 ---
 
 

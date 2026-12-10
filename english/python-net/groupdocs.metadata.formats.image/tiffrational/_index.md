@@ -5,7 +5,7 @@ description: "Represents a rational number."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffrational/
 is_root: false
-weight: 430
+weight: 440
 ---
 
 
@@ -25,9 +25,7 @@ The TiffRational type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/equals/#other) | Indicates whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/equals/#obj) | Indicates whether the current object is equal to another object of the same type. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/equals_object/) |  |
 | [equals_static](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/equals_static/#rational-other) | Compares a pair of TiffRational numbers. |
-| [equals_tiff_rational](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/equals_tiff_rational/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/get_hash_code/) | Returns a hash code for this instance. |
 | [to_string](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/to_string/) | Returns a string that represents this instance. |
 

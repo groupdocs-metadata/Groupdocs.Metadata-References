@@ -5,7 +5,7 @@ description: "TiffArrayTag class — GroupDocs.Metadata for Python via .NET API 
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffarraytag/
 is_root: false
-weight: 370
+weight: 380
 ---
 
 

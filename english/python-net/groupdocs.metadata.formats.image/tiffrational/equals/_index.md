@@ -39,5 +39,14 @@ def equals(self, obj):
 
 **Returns:** bool: True if the current object is equal to the `obj` parameter; otherwise, False.
 
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_tiff_rational` | `equals_tiff_rational(other)` |
+| `equals_object` | `equals_object(obj)` |
+
 ### See Also
 * class [`TiffRational`](/metadata/python-net/groupdocs.metadata.formats.image/tiffrational/)

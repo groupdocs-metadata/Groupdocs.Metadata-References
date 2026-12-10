@@ -24,5 +24,14 @@ def get_namespace_uri(self, prefix):
 
 **Returns:** str or None: The associated namespace URI if the prefix is registered; otherwise, None.
 
+### Aliases
+
+These names call `get_namespace_uri` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_namespace_uri_file` | `get_namespace_uri_file(prefix)` |
+| `get_namespace_uri_string` | `get_namespace_uri_string(prefix)` |
+
 ### See Also
 * class [`XmpComplexType`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpcomplextype/)

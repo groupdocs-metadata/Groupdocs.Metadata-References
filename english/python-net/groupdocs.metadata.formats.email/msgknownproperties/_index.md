@@ -16,1445 +16,1445 @@ The MsgKnownProperties type exposes the following members:
 ### Fields
 | Field | Description |
 | :- | :- |
-| [PR_EMS_TEMPLATE_BLOB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_template_blob/) |  |
-| [PR_ALTERNATE_RECIPIENT_ALLOWED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_alternate_recipient_allowed/) |  |
-| [PR_AUTHORIZING_USERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_authorizing_users/) |  |
-| [PR_AUTO_FORWARD_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_forward_comment/) |  |
-| [PR_EMS_SCRIPT_BLOB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_script_blob/) |  |
-| [PR_AUTO_FORWARDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_forwarded/) |  |
-| [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_confidentiality_algorithm_id/) |  |
-| [PR_CONTENT_CORRELATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_correlator/) |  |
-| [PR_CONTENT_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_identifier/) |  |
-| [PR_CONTENT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_length/) |  |
-| [PR_CONTENT_RETURN_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_return_requested/) |  |
-| [PR_CONVERSATION_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_key/) |  |
-| [PR_CONVERSION_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_eits/) |  |
-| [PR_CONVERSION_WITH_LOSS_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_with_loss_prohibited/) |  |
-| [PR_CONVERTED_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_converted_eits/) |  |
-| [PR_DEFERRED_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_delivery_time/) |  |
-| [PR_DELIVER_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deliver_time/) |  |
-| [PR_DISCARD_REASON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_discard_reason/) |  |
-| [PR_DISCLOSURE_OF_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disclosure_of_recipients/) |  |
-| [PR_DL_EXPANSION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_expansion_history/) |  |
-| [PR_DL_EXPANSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_expansion_prohibited/) |  |
-| [PR_EXPIRY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_time/) |  |
-| [PR_IMPLICIT_CONVERSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_implicit_conversion_prohibited/) |  |
-| [PR_IMPORTANCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_importance/) |  |
-| [PR_IPM_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_id/) |  |
-| [PR_LATEST_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_latest_delivery_time/) |  |
-| [PR_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_class/) |  |
-| [PR_MESSAGE_DELIVERY_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_delivery_id/) |  |
-| [PR_MESSAGE_SECURITY_LABEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_security_label/) |  |
-| [PR_OBSOLETED_IPMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_obsoleted_ipms/) |  |
-| [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recipient_name/) |  |
-| [PR_ORIGINAL_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_eits/) |  |
-| [PR_ORIGINATOR_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_certificate/) |  |
-| [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_delivery_report_requested/) |  |
-| [PR_ORIGINATOR_RETURN_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_return_address/) |  |
-| [PR_PARENT_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_key/) |  |
-| [PR_PRIORITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_priority/) |  |
-| [PR_ORIGIN_CHECK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_origin_check/) |  |
-| [PR_PROOF_OF_SUBMISSION_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_submission_requested/) |  |
-| [PR_READ_RECEIPT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_requested/) |  |
-| [PR_RECEIPT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_receipt_time/) |  |
-| [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_reassignment_prohibited/) |  |
-| [PR_REDIRECTION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_redirection_history/) |  |
-| [PR_RELATED_IPMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_related_ipms/) |  |
-| [PR_ORIGINAL_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sensitivity/) |  |
-| [PR_LANGUAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_languages/) |  |
-| [PR_REPLY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_time/) |  |
-| [PR_REPORT_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_tag/) |  |
-| [PR_REPORT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_time/) |  |
-| [PR_RETURNED_IPM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_returned_ipm/) |  |
-| [PR_SECURITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_security/) |  |
-| [PR_INCOMPLETE_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_incomplete_copy/) |  |
-| [PR_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sensitivity/) |  |
-| [PR_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject/) |  |
-| [PR_SUBJECT_IPM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_ipm/) |  |
-| [PR_CLIENT_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_client_submit_time/) |  |
-| [PR_REPORT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_name/) |  |
-| [PR_SENT_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_search_key/) |  |
-| [PR_X400_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_content_type/) |  |
-| [PR_SUBJECT_PREFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_prefix/) |  |
-| [PR_NON_RECEIPT_REASON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_receipt_reason/) |  |
-| [PR_RECEIVED_BY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_entryid/) |  |
-| [PR_RECEIVED_BY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_name/) |  |
-| [PR_SENT_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_entryid/) |  |
-| [PR_SENT_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_name/) |  |
-| [PR_RCVD_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_entryid/) |  |
-| [PR_RCVD_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_name/) |  |
-| [PR_REPORT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_entryid/) |  |
-| [PR_READ_RECEIPT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_entryid/) |  |
-| [PR_MESSAGE_SUBMISSION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_submission_id/) |  |
-| [PR_PROVIDER_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_submit_time/) |  |
-| [PR_ORIGINAL_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_subject/) |  |
-| [PR_DISC_VAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disc_val/) |  |
-| [PR_ORIG_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_orig_message_class/) |  |
-| [PR_ORIGINAL_AUTHOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_entryid/) |  |
-| [PR_ORIGINAL_AUTHOR_NAME_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_name_w/) |  |
-| [PR_ORIGINAL_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_submit_time/) |  |
-| [PR_REPLY_RECIPIENT_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_entries/) |  |
-| [PR_REPLY_RECIPIENT_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_names/) |  |
-| [PR_RECEIVED_BY_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_search_key/) |  |
-| [PR_RCVD_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_search_key/) |  |
-| [PR_READ_RECEIPT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_search_key/) |  |
-| [PR_REPORT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_search_key/) |  |
-| [PR_ORIGINAL_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_delivery_time/) |  |
-| [PR_ORIGINAL_AUTHOR_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_search_key/) |  |
-| [PR_MESSAGE_TO_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_to_me/) |  |
-| [PR_MESSAGE_CC_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_cc_me/) |  |
-| [PR_MESSAGE_RECIP_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_recip_me/) |  |
-| [PR_ORIGINAL_SENDER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_name/) |  |
-| [PR_ORIGINAL_SENDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_entryid/) |  |
-| [PR_ORIGINAL_SENDER_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_search_key/) |  |
-| [PR_ORIGINAL_SENT_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_name/) |  |
-| [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_entryid/) |  |
-| [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_search_key/) |  |
-| [PR_START_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_start_date/) |  |
-| [PR_END_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_end_date/) |  |
-| [PR_OWNER_APPT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owner_appt_id/) |  |
-| [PR_RESPONSE_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_response_requested/) |  |
-| [PR_SENT_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_addrtype/) |  |
-| [PR_SENT_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_email_address/) |  |
-| [PR_ORIGINAL_SENDER_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_addrtype/) |  |
-| [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_email_address/) |  |
-| [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_addrtype/) |  |
-| [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_email_address/) |  |
-| [PR_CONVERSATION_TOPIC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_topic/) |  |
-| [PR_CONVERSATION_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_index/) |  |
-| [PR_ORIGINAL_DISPLAY_BCC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_bcc/) |  |
-| [PR_ORIGINAL_DISPLAY_CC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_cc/) |  |
-| [PR_ORIGINAL_DISPLAY_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_to/) |  |
-| [PR_RECEIVED_BY_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_addrtype/) |  |
-| [PR_RECEIVED_BY_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_email_address/) |  |
-| [PR_RCVD_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_addrtype/) |  |
-| [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_email_address/) |  |
-| [PR_ORIGINAL_AUTHOR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_addrtype/) |  |
-| [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_email_address/) |  |
-| [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_addrtype/) |  |
-| [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_email_address/) |  |
-| [PR_TRANSPORT_MESSAGE_HEADERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_message_headers/) |  |
-| [PR_DELEGATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegation/) |  |
-| [PR_TNEF_CORRELATION_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_tnef_correlation_key/) |  |
-| [PR_REPORT_DISPOSITION_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_disposition_w/) |  |
-| [PR_REPORT_DISPOSITION_MODE_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_disposition_mode_w/) |  |
-| [PR_EMS_AB_ROOM_CAPACITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_capacity/) |  |
-| [PR_EMS_AB_ROOM_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_description/) |  |
-| [PR_CONTENT_INTEGRITY_CHECK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_integrity_check/) |  |
-| [PR_EXPLICIT_CONVERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_explicit_conversion/) |  |
-| [PR_IPM_RETURN_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_return_requested/) |  |
-| [PR_MESSAGE_TOKEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_token/) |  |
-| [PR_NDR_REASON_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_reason_code/) |  |
-| [PR_NDR_DIAG_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_diag_code/) |  |
-| [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_receipt_notification_requested/) |  |
-| [PR_DELIVERY_POINT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delivery_point/) |  |
-| [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_non_delivery_report_requested/) |  |
-| [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_requested_alternate_recipient/) |  |
-| [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_bureau_fax_delivery/) |  |
-| [PR_PHYSICAL_DELIVERY_MODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_mode/) |  |
-| [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_report_request/) |  |
-| [PR_PHYSICAL_FORWARDING_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_address/) |  |
-| [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_address_requested/) |  |
-| [PR_PHYSICAL_FORWARDING_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_prohibited/) |  |
-| [PR_PHYSICAL_RENDITION_ATTRIBUTES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_rendition_attributes/) |  |
-| [PR_PROOF_OF_DELIVERY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_delivery/) |  |
-| [PR_PROOF_OF_DELIVERY_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_delivery_requested/) |  |
-| [PR_RECIPIENT_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_certificate/) |  |
-| [PR_RECIPIENT_NUMBER_FOR_ADVICE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_number_for_advice/) |  |
-| [PR_RECIPIENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_type/) |  |
-| [PR_REGISTERED_MAIL_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_registered_mail_type/) |  |
-| [PR_REPLY_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_requested/) |  |
-| [PR_REQUESTED_DELIVERY_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_requested_delivery_method/) |  |
-| [PR_SENDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_entryid/) |  |
-| [PR_SENDER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_name/) |  |
-| [PR_SUPPLEMENTARY_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_supplementary_info/) |  |
-| [PR_TYPE_OF_MTS_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_type_of_mts_user/) |  |
-| [PR_SENDER_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_search_key/) |  |
-| [PR_SENDER_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_addrtype/) |  |
-| [PR_SENDER_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_email_address/) |  |
-| [PR_NDR_STATUS_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_status_code/) |  |
-| [PR_DSN_REMOTE_MTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dsn_remote_mta/) |  |
-| [PR_CURRENT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_current_version/) |  |
-| [PR_DELETE_AFTER_SUBMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delete_after_submit/) |  |
-| [PR_DISPLAY_BCC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_bcc/) |  |
-| [PR_DISPLAY_CC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_cc/) |  |
-| [PR_DISPLAY_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_to/) |  |
-| [PR_PARENT_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_display/) |  |
-| [PR_MESSAGE_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_delivery_time/) |  |
-| [PR_MESSAGE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_flags/) |  |
-| [PR_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_size/) |  |
-| [PR_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_size_extended/) |  |
-| [PR_PARENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_entryid/) |  |
-| [PR_SENTMAIL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sentmail_entryid/) |  |
-| [PR_CORRELATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_correlate/) |  |
-| [PR_CORRELATE_MTSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_correlate_mtsid/) |  |
-| [PR_DISCRETE_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_discrete_values/) |  |
-| [PR_RESPONSIBILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_responsibility/) |  |
-| [PR_SPOOLER_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_spooler_status/) |  |
-| [PR_TRANSPORT_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_status/) |  |
-| [PR_MESSAGE_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_recipients/) |  |
-| [PR_MESSAGE_ATTACHMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_attachments/) |  |
-| [PR_SUBMIT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_submit_flags/) |  |
-| [PR_RECIPIENT_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_status/) |  |
-| [PR_TRANSPORT_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_key/) |  |
-| [PR_MSG_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_status/) |  |
-| [PR_MESSAGE_DOWNLOAD_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_download_time/) |  |
-| [PR_CREATION_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creation_version/) |  |
-| [PR_MODIFY_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_modify_version/) |  |
-| [PR_HASATTACH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hasattach/) |  |
-| [PR_BODY_CRC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_crc/) |  |
-| [PR_NORMALIZED_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normalized_subject/) |  |
-| [PR_RTF_IN_SYNC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_in_sync/) |  |
-| [PR_ATTACH_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_size/) |  |
-| [PR_ATTACH_NUM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_num/) |  |
-| [PR_PREPROCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preprocess/) |  |
-| [PR_INTERNET_ARTICLE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_article_number/) |  |
-| [PR_NEWSGROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_name/) |  |
-| [PR_ORIGINATING_MTA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originating_mta_certificate/) |  |
-| [PR_PROOF_OF_SUBMISSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_submission/) |  |
-| [PR_PRIMARY_SEND_ACCT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_send_acct/) |  |
-| [PR_NEXT_SEND_ACCT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_next_send_acct/) |  |
-| [PR_TODO_ITEM_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_todo_item_flags/) |  |
-| [PR_SWAPPED_TODO_STORE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_swapped_todo_store/) |  |
-| [PR_SWAPPED_TODO_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_swapped_todo_data/) |  |
-| [PR_READ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read/) |  |
-| [PR_NT_SECURITY_DESCRIPTOR_AS_XML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nt_security_descriptor_as_xml/) |  |
-| [PR_TRUST_SENDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_trust_sender/) |  |
-| [PR_EXTENDED_RULE_MSG_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_msg_actions/) |  |
-| [PR_EXTENDED_RULE_MSG_CONDITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_msg_condition/) |  |
-| [PR_EXTENDED_RULE_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_size_limit/) |  |
-| [PR_ACCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_access/) |  |
-| [PR_ROW_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_row_type/) |  |
-| [PR_INSTANCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_instance_key/) |  |
-| [PR_ACCESS_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_access_level/) |  |
-| [PR_MAPPING_SIGNATURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mapping_signature/) |  |
-| [PR_RECORD_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_record_key/) |  |
-| [PR_STORE_RECORD_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_record_key/) |  |
-| [PR_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_entryid/) |  |
-| [PR_MINI_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mini_icon/) |  |
-| [PR_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_icon/) |  |
-| [PR_OBJECT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_object_type/) |  |
-| [PR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_entryid/) |  |
-| [PR_BODY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body/) |  |
-| [PR_REPORT_TEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_text/) |  |
-| [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_and_dl_expansion_history/) |  |
-| [PR_REPORTING_DL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reporting_dl_name/) |  |
-| [PR_REPORTING_MTA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reporting_mta_certificate/) |  |
-| [PR_RTF_SYNC_BODY_CRC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_crc/) |  |
-| [PR_RTF_SYNC_BODY_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_count/) |  |
-| [PR_RTF_SYNC_BODY_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_tag/) |  |
-| [PR_RTF_COMPRESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_compressed/) |  |
-| [PR_RTF_SYNC_PREFIX_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_prefix_count/) |  |
-| [PR_RTF_SYNC_TRAILING_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_trailing_count/) |  |
-| [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_entryid/) |  |
-| [PR_BODY_HTML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_html/) |  |
-| [PR_HTML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_html/) |  |
-| [PR_BODY_CONTENT_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_content_location/) |  |
-| [PR_BODY_CONTENT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_content_id/) |  |
-| [PR_NATIVE_BODY_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_native_body_info/) |  |
-| [PR_INTERNET_APPROVED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_approved/) |  |
-| [PR_INTERNET_CONTROL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_control/) |  |
-| [PR_INTERNET_DISTRIBUTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_distribution/) |  |
-| [PR_INTERNET_FOLLOWUP_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_followup_to/) |  |
-| [PR_INTERNET_LINES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_lines/) |  |
-| [PR_INTERNET_MESSAGE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_message_id/) |  |
-| [PR_INTERNET_NEWSGROUPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_newsgroups/) |  |
-| [PR_INTERNET_ORGANIZATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_organization/) |  |
-| [PR_INTERNET_NNTP_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_nntp_path/) |  |
-| [PR_INTERNET_REFERENCES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_references/) |  |
-| [PR_SUPERSEDES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_supersedes/) |  |
-| [PR_POST_FOLDER_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_folder_entries/) |  |
-| [PR_POST_FOLDER_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_folder_names/) |  |
-| [PR_POST_REPLY_FOLDER_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_folder_entries/) |  |
-| [PR_POST_REPLY_FOLDER_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_folder_names/) |  |
-| [PR_POST_REPLY_DENIED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_denied/) |  |
-| [PR_NNTP_XREF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_xref/) |  |
-| [PR_INTERNET_PRECEDENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_precedence/) |  |
-| [PR_IN_REPLY_TO_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_reply_to_id/) |  |
-| [PR_LIST_HELP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_help/) |  |
-| [PR_LIST_SUBSCRIBE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_subscribe/) |  |
-| [PR_LIST_UNSUBSCRIBE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_unsubscribe/) |  |
-| [PR_ICON_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_icon_index/) |  |
-| [PR_LAST_VERB_EXECUTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_verb_executed/) |  |
-| [PR_LAST_VERB_EXECUTION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_verb_execution_time/) |  |
-| [PR_FLAG_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flag_status/) |  |
-| [PR_FLAG_COMPLETE_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flag_complete_time/) |  |
-| [PR_FOLLOWUP_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_followup_icon/) |  |
-| [PR_BLOCK_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_block_status/) |  |
-| [PR_CDO_RECURRENCEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_cdo_recurrenceid/) |  |
-| [PR_OWA_URL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owa_url/) |  |
-| [PR_DISABLE_FULL_FIDELITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disable_full_fidelity/) |  |
-| [PR_ATTR_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attr_hidden/) |  |
-| [PR_ATTR_READONLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attr_readonly/) |  |
-| [PR_P1_CONTENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_p1_content/) |  |
-| [PR_P1_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_p1_content_type/) |  |
-| [PR_ROWID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rowid/) |  |
-| [PR_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_name/) |  |
-| [PR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_addrtype/) |  |
-| [PR_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_email_address/) |  |
-| [PR_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_comment/) |  |
-| [PR_DEPTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_depth/) |  |
-| [PR_PROVIDER_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_display/) |  |
-| [PR_CREATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creation_time/) |  |
-| [PR_LAST_MODIFICATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modification_time/) |  |
-| [PR_RESOURCE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_flags/) |  |
-| [PR_PROVIDER_DLL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_dll_name/) |  |
-| [PR_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_search_key/) |  |
-| [PR_PROVIDER_UID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_uid/) |  |
-| [PR_PROVIDER_ORDINAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_ordinal/) |  |
-| [PR_TARGET_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_target_entryid/) |  |
-| [PR_CONVERSATION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_id/) |  |
-| [PR_CONVERSATION_INDEX_TRACKING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_index_tracking/) |  |
-| [PR_ARCHIVE_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_tag/) |  |
-| [PR_POLICY_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_policy_tag/) |  |
-| [PR_RETENTION_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_period/) |  |
-| [PR_START_DATE_ETC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_start_date_etc/) |  |
-| [PR_RETENTION_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_date/) |  |
-| [PR_RETENTION_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_flags/) |  |
-| [PR_ARCHIVE_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_period/) |  |
-| [PR_ARCHIVE_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_date/) |  |
-| [PR_FORM_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_version/) |  |
-| [PR_FORM_CLSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_clsid/) |  |
-| [PR_FORM_CONTACT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_contact_name/) |  |
-| [PR_FORM_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_category/) |  |
-| [PR_FORM_CATEGORY_SUB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_category_sub/) |  |
-| [PR_FORM_HOST_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_host_map/) |  |
-| [PR_FORM_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_hidden/) |  |
-| [PR_FORM_DESIGNER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_designer_name/) |  |
-| [PR_FORM_DESIGNER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_designer_guid/) |  |
-| [PR_FORM_MESSAGE_BEHAVIOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_message_behavior/) |  |
-| [PR_DEFAULT_STORE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_store/) |  |
-| [PR_STORE_SUPPORT_MASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_support_mask/) |  |
-| [PR_STORE_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_state/) |  |
-| [PR_IPM_SUBTREE_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_subtree_search_key/) |  |
-| [PR_IPM_OUTBOX_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_outbox_search_key/) |  |
-| [PR_IPM_WASTEBASKET_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_wastebasket_search_key/) |  |
-| [PR_IPM_SENTMAIL_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_sentmail_search_key/) |  |
-| [PR_MDB_PROVIDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mdb_provider/) |  |
-| [PR_RECEIVE_FOLDER_SETTINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_receive_folder_settings/) |  |
-| [PR_VALID_FOLDER_MASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_valid_folder_mask/) |  |
-| [PR_IPM_SUBTREE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_subtree_entryid/) |  |
-| [PR_IPM_OUTBOX_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_outbox_entryid/) |  |
-| [PR_IPM_WASTEBASKET_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_wastebasket_entryid/) |  |
-| [PR_IPM_SENTMAIL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_sentmail_entryid/) |  |
-| [PR_VIEWS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_views_entryid/) |  |
-| [PR_COMMON_VIEWS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_common_views_entryid/) |  |
-| [PR_FINDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_finder_entryid/) |  |
-| [PR_CONTAINER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_flags/) |  |
-| [PR_FOLDER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_type/) |  |
-| [PR_CONTENT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_count/) |  |
-| [PR_CONTENT_UNREAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_unread/) |  |
-| [PR_CREATE_TEMPLATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_create_templates/) |  |
-| [PR_DETAILS_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_details_table/) |  |
-| [PR_SEARCH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_search/) |  |
-| [PR_SELECTABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_selectable/) |  |
-| [PR_SUBFOLDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subfolders/) |  |
-| [PR_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status/) |  |
-| [PR_ANR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_anr/) |  |
-| [PR_CONTENTS_SORT_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contents_sort_order/) |  |
-| [PR_CONTAINER_HIERARCHY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_hierarchy/) |  |
-| [PR_CONTAINER_CONTENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_contents/) |  |
-| [PR_FOLDER_ASSOCIATED_CONTENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_associated_contents/) |  |
-| [PR_DEF_CREATE_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_create_dl/) |  |
-| [PR_DEF_CREATE_MAILUSER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_create_mailuser/) |  |
-| [PR_CONTAINER_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_class/) |  |
-| [PR_CONTAINER_MODIFY_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_modify_version/) |  |
-| [PR_AB_PROVIDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_provider_id/) |  |
-| [PR_DEFAULT_VIEW_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_view_entryid/) |  |
-| [PR_ASSOC_CONTENT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_content_count/) |  |
-| [PR_IPM_APPOINTMENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_appointment_entryid/) |  |
-| [PR_IPM_CONTACT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_contact_entryid/) |  |
-| [PR_IPM_JOURNAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_journal_entryid/) |  |
-| [PR_IPM_NOTE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_note_entryid/) |  |
-| [PR_IPM_TASK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_task_entryid/) |  |
-| [PR_REM_ONLINE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rem_online_entryid/) |  |
-| [PR_IPM_DRAFTS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_drafts_entryid/) |  |
-| [PR_ADDITIONAL_REN_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_additional_ren_entryids/) |  |
-| [PR_ADDITIONAL_REN_ENTRYIDS_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_additional_ren_entryids_ex/) |  |
-| [PR_EXTENDED_FOLDER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_folder_flags/) |  |
-| [PR_ORDINAL_MOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ordinal_most/) |  |
-| [PR_FREEBUSY_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_entryids/) |  |
-| [PR_DEF_POST_MSGCLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_post_msgclass/) |  |
-| [PR_ATTACHMENT_X400_PARAMETERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_x400_parameters/) |  |
-| [PR_ATTACH_DATA_OBJ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_data_obj/) |  |
-| [PR_ATTACH_DATA_BIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_data_bin/) |  |
-| [PR_ATTACH_ENCODING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_encoding/) |  |
-| [PR_ATTACH_EXTENSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_extension/) |  |
-| [PR_ATTACH_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_filename/) |  |
-| [PR_ATTACH_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_method/) |  |
-| [PR_ATTACH_LONG_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_long_filename/) |  |
-| [PR_ATTACH_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_pathname/) |  |
-| [PR_ATTACH_RENDERING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_rendering/) |  |
-| [PR_ATTACH_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_tag/) |  |
-| [PR_RENDERING_POSITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rendering_position/) |  |
-| [PR_ATTACH_TRANSPORT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_transport_name/) |  |
-| [PR_ATTACH_LONG_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_long_pathname/) |  |
-| [PR_ATTACH_MIME_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_mime_tag/) |  |
-| [PR_ATTACH_ADDITIONAL_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_additional_info/) |  |
-| [PR_ATTACH_CONTENT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_content_id/) |  |
-| [PR_ATTACH_CONTENT_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_content_location/) |  |
-| [PR_ATTACH_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_flags/) |  |
-| [PR_ATTACH_PAYLOAD_PROV_GUID_STR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_payload_prov_guid_str/) |  |
-| [PR_ATTACH_PAYLOAD_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_payload_class/) |  |
-| [PR_DISPLAY_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_type/) |  |
-| [PR_TEMPLATEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_templateid/) |  |
-| [PR_PRIMARY_CAPABILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_capability/) |  |
-| [PR_DISPLAY_TYPE_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_type_ex/) |  |
-| [PR_SMTP_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_smtp_address/) |  |
-| [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_printable/) |  |
-| [PR_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_account/) |  |
-| [PR_ALTERNATE_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_alternate_recipient/) |  |
-| [PR_CALLBACK_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_callback_telephone_number/) |  |
-| [PR_CONVERSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_prohibited/) |  |
-| [PR_DISCLOSE_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disclose_recipients/) |  |
-| [PR_GENERATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_generation/) |  |
-| [PR_GIVEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_given_name/) |  |
-| [PR_GOVERNMENT_ID_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_government_id_number/) |  |
-| [PR_BUSINESS_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_telephone_number/) |  |
-| [PR_HOME_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_telephone_number/) |  |
-| [PR_INITIALS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_initials/) |  |
-| [PR_KEYWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_keyword/) |  |
-| [PR_LANGUAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_language/) |  |
-| [PR_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_location/) |  |
-| [PR_MAIL_PERMISSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mail_permission/) |  |
-| [PR_MHS_COMMON_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mhs_common_name/) |  |
-| [PR_ORGANIZATIONAL_ID_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_organizational_id_number/) |  |
-| [PR_SURNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_surname/) |  |
-| [PR_ORIGINAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_entryid/) |  |
-| [PR_ORIGINAL_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_name/) |  |
-| [PR_ORIGINAL_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_search_key/) |  |
-| [PR_POSTAL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_postal_address/) |  |
-| [PR_COMPANY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_company_name/) |  |
-| [PR_TITLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_title/) |  |
-| [PR_DEPARTMENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_department_name/) |  |
-| [PR_OFFICE_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_office_location/) |  |
-| [PR_PRIMARY_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_telephone_number/) |  |
-| [PR_BUSINESS2_TELEPHONE_NUMBER_A](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business2_telephone_number_a/) |  |
-| [PR_BUSINESS2_TELEPHONE_NUMBER_A_MV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business2_telephone_number_a_mv/) |  |
-| [PR_MOBILE_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mobile_telephone_number/) |  |
-| [PR_RADIO_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_radio_telephone_number/) |  |
-| [PR_CAR_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_car_telephone_number/) |  |
-| [PR_OTHER_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_telephone_number/) |  |
-| [PR_TRANSMITABLE_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transmitable_display_name/) |  |
-| [PR_PAGER_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pager_telephone_number/) |  |
-| [PR_USER_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_certificate/) |  |
-| [PR_PRIMARY_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_fax_number/) |  |
-| [PR_BUSINESS_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_fax_number/) |  |
-| [PR_HOME_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_fax_number/) |  |
-| [PR_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_country/) |  |
-| [PR_LOCALITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_locality/) |  |
-| [PR_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_state_or_province/) |  |
-| [PR_STREET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_street_address/) |  |
-| [PR_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_postal_code/) |  |
-| [PR_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_office_box/) |  |
-| [PR_TELEX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_telex_number/) |  |
-| [PR_ISDN_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_isdn_number/) |  |
-| [PR_ASSISTANT_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assistant_telephone_number/) |  |
-| [PR_HOME2_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home2_telephone_number/) |  |
-| [PR_HOME2_TELEPHONE_NUMBER_A_MV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home2_telephone_number_a_mv/) |  |
-| [PR_ASSISTANT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assistant/) |  |
-| [PR_SEND_RICH_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_send_rich_info/) |  |
-| [PR_WEDDING_ANNIVERSARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wedding_anniversary/) |  |
-| [PR_BIRTHDAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_birthday/) |  |
-| [PR_HOBBIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hobbies/) |  |
-| [PR_MIDDLE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_middle_name/) |  |
-| [PR_DISPLAY_NAME_PREFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_name_prefix/) |  |
-| [PR_PROFESSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profession/) |  |
-| [PR_REFERRED_BY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_referred_by_name/) |  |
-| [PR_SPOUSE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_spouse_name/) |  |
-| [PR_COMPUTER_NETWORK_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_computer_network_name/) |  |
-| [PR_CUSTOMER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_customer_id/) |  |
-| [PR_TTYTDD_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ttytdd_phone_number/) |  |
-| [PR_FTP_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ftp_site/) |  |
-| [PR_GENDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gender/) |  |
-| [PR_MANAGER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_manager_name/) |  |
-| [PR_NICKNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nickname/) |  |
-| [PR_PERSONAL_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_personal_home_page/) |  |
-| [PR_BUSINESS_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_home_page/) |  |
-| [PR_CONTACT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_version/) |  |
-| [PR_CONTACT_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_entryids/) |  |
-| [PR_CONTACT_ADDRTYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_addrtypes/) |  |
-| [PR_CONTACT_DEFAULT_ADDRESS_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_default_address_index/) |  |
-| [PR_CONTACT_EMAIL_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_email_addresses/) |  |
-| [PR_COMPANY_MAIN_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_company_main_phone_number/) |  |
-| [PR_CHILDRENS_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_childrens_names/) |  |
-| [PR_HOME_ADDRESS_CITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_city/) |  |
-| [PR_HOME_ADDRESS_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_country/) |  |
-| [PR_HOME_ADDRESS_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_postal_code/) |  |
-| [PR_HOME_ADDRESS_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_state_or_province/) |  |
-| [PR_HOME_ADDRESS_STREET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_street/) |  |
-| [PR_HOME_ADDRESS_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_post_office_box/) |  |
-| [PR_OTHER_ADDRESS_CITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_city/) |  |
-| [PR_OTHER_ADDRESS_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_country/) |  |
-| [PR_OTHER_ADDRESS_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_postal_code/) |  |
-| [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_state_or_province/) |  |
-| [PR_OTHER_ADDRESS_STREET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_street/) |  |
-| [PR_OTHER_ADDRESS_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_post_office_box/) |  |
-| [PR_USER_X509_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_x509_certificate/) |  |
-| [PR_SEND_INTERNET_ENCODING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_send_internet_encoding/) |  |
-| [PR_STORE_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_providers/) |  |
-| [PR_AB_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_providers/) |  |
-| [PR_TRANSPORT_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_providers/) |  |
-| [PR_DEFAULT_PROFILE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_profile/) |  |
-| [PR_AB_SEARCH_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_search_path/) |  |
-| [PR_AB_DEFAULT_DIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_default_dir/) |  |
-| [PR_AB_DEFAULT_PAB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_default_pab/) |  |
-| [PR_FILTERING_HOOKS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_filtering_hooks/) |  |
-| [PR_SERVICE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_name/) |  |
-| [PR_SERVICE_DLL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_dll_name/) |  |
-| [PR_SERVICE_ENTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_entry_name/) |  |
-| [PR_SERVICE_UID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_uid/) |  |
-| [PR_SERVICE_EXTRA_UIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_extra_uids/) |  |
-| [PR_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_services/) |  |
-| [PR_SERVICE_SUPPORT_FILES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_support_files/) |  |
-| [PR_SERVICE_DELETE_FILES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_delete_files/) |  |
-| [PR_AB_SEARCH_PATH_UPDATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_search_path_update/) |  |
-| [PR_PROFILE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_name/) |  |
-| [PR_IDENTITY_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_display/) |  |
-| [PR_IDENTITY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_entryid/) |  |
-| [PR_RESOURCE_METHODS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_methods/) |  |
-| [PR_RESOURCE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_type/) |  |
-| [PR_STATUS_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status_code/) |  |
-| [PR_IDENTITY_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_search_key/) |  |
-| [PR_OWN_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_own_store_entryid/) |  |
-| [PR_RESOURCE_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_path/) |  |
-| [PR_STATUS_STRING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status_string/) |  |
-| [PR_X400_DEFERRED_DELIVERY_CANCEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_deferred_delivery_cancel/) |  |
-| [PR_HEADER_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_header_folder_entryid/) |  |
-| [PR_REMOTE_PROGRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_progress/) |  |
-| [PR_REMOTE_PROGRESS_TEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_progress_text/) |  |
-| [PR_REMOTE_VALIDATE_OK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_validate_ok/) |  |
-| [PR_CONTROL_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_flags/) |  |
-| [PR_CONTROL_STRUCTURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_structure/) |  |
-| [PR_CONTROL_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_type/) |  |
-| [PR_DELTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deltax/) |  |
-| [PR_DELTAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deltay/) |  |
-| [PR_XPOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_xpos/) |  |
-| [PR_YPOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ypos/) |  |
-| [PR_CONTROL_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_id/) |  |
-| [PR_INITIAL_DETAILS_PANE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_initial_details_pane/) |  |
-| [PR_PREVIEW_UNREAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preview_unread/) |  |
-| [PR_PREVIEW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preview/) |  |
-| [PR_ABSTRACT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_abstract/) |  |
-| [PR_DL_REPORT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_report_flags/) |  |
-| [PR_BILATERAL_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_bilateral_info/) |  |
-| [PR_MSG_BODY_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_body_id/) |  |
-| [PR_INTERNET_CPID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_cpid/) |  |
-| [PR_AUTO_RESPONSE_SUPPRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_response_suppress/) |  |
-| [PR_ACL_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_acl_data/) |  |
-| [PR_RULES_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rules_table/) |  |
-| [PR_RULES_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rules_data/) |  |
-| [PR_FOLDER_DESIGN_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_design_flags/) |  |
-| [PR_DELEGATED_BY_RULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegated_by_rule/) |  |
-| [PR_DESIGN_IN_PROGRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_design_in_progress/) |  |
-| [PR_SECURE_ORIGINATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_secure_origination/) |  |
-| [PR_PUBLISH_IN_ADDRESS_BOOK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_publish_in_address_book/) |  |
-| [PR_RESOLVE_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resolve_method/) |  |
-| [PR_ADDRESS_BOOK_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_address_book_display_name/) |  |
-| [PR_EFORMS_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_locale_id/) |  |
-| [PR_HAS_DAMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_dams/) |  |
-| [PR_DEFERRED_SEND_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_number/) |  |
-| [PR_DEFERRED_SEND_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_units/) |  |
-| [PR_EXPIRY_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_number/) |  |
-| [PR_EXPIRY_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_units/) |  |
-| [PR_DEFERRED_SEND_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_time/) |  |
-| [PR_CONFLICT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conflict_entryid/) |  |
-| [PR_MESSAGE_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_locale_id/) |  |
-| [PR_RULE_TRIGGER_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_trigger_history/) |  |
-| [PR_MOVE_TO_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_move_to_store_entryid/) |  |
-| [PR_MOVE_TO_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_move_to_folder_entryid/) |  |
-| [PR_STORAGE_QUOTA_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_storage_quota_limit/) |  |
-| [PR_EXCESS_STORAGE_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_excess_storage_used/) |  |
-| [PR_SVR_GENERATING_QUOTA_MSG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_svr_generating_quota_msg/) |  |
-| [PR_CREATOR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creator_name/) |  |
-| [PR_CREATOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creator_entryid/) |  |
-| [PR_LAST_MODIFIER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modifier_name/) |  |
-| [PR_LAST_MODIFIER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modifier_entryid/) |  |
-| [PR_REPLY_RECIPIENT_SMTP_PROXIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_smtp_proxies/) |  |
-| [PR_MESSAGE_CODEPAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_codepage/) |  |
-| [PR_EXTENDED_ACL_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_acl_data/) |  |
-| [PR_CONTENT_FILTER_SCL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_filter_scl/) |  |
-| [PR_SENDER_ID_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_id_status/) |  |
-| [PR_HIER_REV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hier_rev/) |  |
-| [PR_PURPORTED_SENDER_DOMAIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_purported_sender_domain/) |  |
-| [PR_INETMAIL_OVERRIDE_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_inetmail_override_format/) |  |
-| [PR_MSG_EDITOR_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_editor_format/) |  |
-| [PR_SENT_REPRESENTING_SMTP_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_smtp_address/) |  |
-| [PR_RECIPIENT_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_order/) |  |
-| [PR_RECIPIENT_PROPOSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposed/) |  |
-| [PR_RECIPIENT_PROPOSEDSTARTTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposedstarttime/) |  |
-| [PR_RECIPIENT_PROPOSEDENDTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposedendtime/) |  |
-| [PR_RECIPIENT_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_display_name/) |  |
-| [PR_RECIPIENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_entryid/) |  |
-| [PR_RECIPIENT_TRACKSTATUS_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_trackstatus_time/) |  |
-| [PR_RECIPIENT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_flags/) |  |
-| [PR_RECIPIENT_TRACKSTATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_trackstatus/) |  |
-| [PR_JUNK_INCLUDE_CONTACTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_include_contacts/) |  |
-| [PR_JUNK_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_threshold/) |  |
-| [OBJECT_URI](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/object_uri/) |  |
-| [PR_JUNK_PERMANENTLY_DELETE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_permanently_delete/) |  |
-| [CONTACT_ETAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/contact_etag/) |  |
-| [PR_JUNK_ADD_RECIPS_TO_SSL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_add_recips_to_ssl/) |  |
-| [PHOTO_ETAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/photo_etag/) |  |
-| [PR_JUNK_PHISHING_ENABLE_LINKS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_phishing_enable_links/) |  |
-| [PR_REPLY_TEMPLATE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_template_id/) |  |
-| [PR_SOURCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_source_key/) |  |
-| [PR_PARENT_SOURCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_source_key/) |  |
-| [PR_CHANGE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_key/) |  |
-| [PR_PREDECESSOR_CHANGE_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_predecessor_change_list/) |  |
-| [PR_SYNCHRONIZE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_synchronize_flags/) |  |
-| [PR_AUTO_ADD_NEW_SUBS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_add_new_subs/) |  |
-| [PR_NEW_SUBS_GET_AUTO_ADD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_new_subs_get_auto_add/) |  |
-| [PR_MESSAGE_SITE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_site_name/) |  |
-| [PR_MESSAGE_PROCESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_processed/) |  |
-| [PR_RULE_MSG_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_state/) |  |
-| [PR_RULE_MSG_USER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_user_flags/) |  |
-| [PR_RULE_MSG_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_level/) |  |
-| [PR_RULE_MSG_PROVIDER_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_provider_data/) |  |
-| [PR_RULE_MSG_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_sequence/) |  |
-| [PR_PREVENT_MSG_CREATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prevent_msg_create/) |  |
-| [PR_IMAP_INTERNAL_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_imap_internal_date/) |  |
-| [PR_PROFILE_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_version/) |  |
-| [PR_PROFILE_CONFIG_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_config_flags/) |  |
-| [PR_PROFILE_HOME_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server/) |  |
-| [PR_PROFILE_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_user/) |  |
-| [PR_PROFILE_CONNECT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_connect_flags/) |  |
-| [PR_PROFILE_TRANSPORT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_transport_flags/) |  |
-| [PR_PROFILE_UI_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_ui_state/) |  |
-| [PR_PROFILE_UNRESOLVED_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_unresolved_name/) |  |
-| [PR_PROFILE_UNRESOLVED_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_unresolved_server/) |  |
-| [PR_PROFILE_OPEN_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_open_flags/) |  |
-| [PR_PROFILE_BINDING_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_binding_order/) |  |
-| [PR_PROFILE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_type/) |  |
-| [PR_PROFILE_MAILBOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_mailbox/) |  |
-| [PR_PROFILE_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_server/) |  |
-| [PR_PROFILE_MAX_RESTRICT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_max_restrict/) |  |
-| [PR_PROFILE_AB_FILES_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_ab_files_path/) |  |
-| [PR_PROFILE_FAVFLD_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_favfld_display_name/) |  |
-| [PR_PROFILE_OFFLINE_STORE_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_offline_store_path/) |  |
-| [PR_PROFILE_OFFLINE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_offline_info/) |  |
-| [PR_PROFILE_HOME_SERVER_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server_dn/) |  |
-| [PR_PROFILE_HOME_SERVER_ADDRS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server_addrs/) |  |
-| [PR_PROFILE_SERVER_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_server_dn/) |  |
-| [PR_PROFILE_FAVFLD_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_favfld_comment/) |  |
-| [PR_PROFILE_ALLPUB_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_allpub_display_name/) |  |
-| [PR_PROFILE_ALLPUB_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_allpub_comment/) |  |
-| [PR_DISABLE_WINSOCK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disable_winsock/) |  |
-| [PR_IN_TRANSIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_transit/) |  |
-| [PR_USER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_entryid/) |  |
-| [PR_USER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_name/) |  |
-| [PR_MAILBOX_OWNER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mailbox_owner_entryid/) |  |
-| [PR_MAILBOX_OWNER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mailbox_owner_name/) |  |
-| [PR_OOF_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oof_state/) |  |
-| [PR_SCHEDULE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schedule_folder_entryid/) |  |
-| [PR_IPM_DAF_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_daf_entryid/) |  |
-| [PR_NON_IPM_SUBTREE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_ipm_subtree_entryid/) |  |
-| [PR_EFORMS_REGISTRY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_registry_entryid/) |  |
-| [PR_SPLUS_FREE_BUSY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_splus_free_busy_entryid/) |  |
-| [PR_HIERARCHY_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_server/) |  |
-| [PR_OFFLINE_ADDRBOOK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_addrbook_entryid/) |  |
-| [PR_EFORMS_FOR_LOCALE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_for_locale_entryid/) |  |
-| [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_free_busy_for_local_site_entryid/) |  |
-| [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_addrbook_for_local_site_entryid/) |  |
-| [PR_OFFLINE_MESSAGE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_message_entryid/) |  |
-| [PR_GW_MTSIN_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_mtsin_entryid/) |  |
-| [PR_GW_MTSOUT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_mtsout_entryid/) |  |
-| [PR_TRANSFER_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transfer_enabled/) |  |
-| [PR_TEST_LINE_SPEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_test_line_speed/) |  |
-| [PR_HIERARCHY_SYNCHRONIZER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_synchronizer/) |  |
-| [PR_CONTENTS_SYNCHRONIZER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contents_synchronizer/) |  |
-| [PR_COLLECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_collector/) |  |
-| [PR_FAST_TRANSFER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_fast_transfer/) |  |
-| [PR_IPM_FAVORITES_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_favorites_entryid/) |  |
-| [PR_IPM_PUBLIC_FOLDERS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_public_folders_entryid/) |  |
-| [PR_STORE_OFFLINE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_offline/) |  |
-| [PR_CHANGE_ADVISOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_advisor/) |  |
-| [PR_FAVORITES_DEFAULT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_favorites_default_name/) |  |
-| [PR_SYS_CONFIG_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sys_config_folder_entryid/) |  |
-| [PR_CHANGE_NOTIFICATION_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_notification_guid/) |  |
-| [PR_FOLDER_CHILD_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_child_count/) |  |
-| [PR_RIGHTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rights/) |  |
-| [PR_HAS_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_rules/) |  |
-| [PR_ADDRESS_BOOK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_address_book_entryid/) |  |
-| [PR_PUBLIC_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_public_folder_entryid/) |  |
-| [PR_OFFLINE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_flags/) |  |
-| [PR_HIERARCHY_CHANGE_NUM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_change_num/) |  |
-| [PR_HAS_MODERATOR_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_moderator_rules/) |  |
-| [PR_DELETED_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_msg_count/) |  |
-| [PR_DELETED_FOLDER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_folder_count/) |  |
-| [PR_OLDEST_DELETED_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oldest_deleted_on/) |  |
-| [PR_DELETED_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_assoc_msg_count/) |  |
-| [PR_REPLICA_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_server/) |  |
-| [PR_CLIENT_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_client_actions/) |  |
-| [PR_DAM_ORIGINAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_original_entryid/) |  |
-| [PR_DAM_BACK_PATCHED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_back_patched/) |  |
-| [PR_RULE_ERROR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_error/) |  |
-| [PR_RULE_ACTION_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_action_type/) |  |
-| [PR_HAS_NAMED_PROPERTIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_named_properties/) |  |
-| [PR_REPLICA_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_version/) |  |
-| [PR_RULE_ACTION_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_action_number/) |  |
-| [PR_RULE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_folder_entryid/) |  |
-| [PR_ACTIVE_USER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_active_user_entryid/) |  |
-| [PR_X400_ENVELOPE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_envelope_type/) |  |
-| [PR_GW_ADMIN_OPERATIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_admin_operations/) |  |
-| [PR_ORIGINATOR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_name/) |  |
-| [PR_ORIGINATOR_ADDR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_addr/) |  |
-| [PR_ORIGINATOR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_addrtype/) |  |
-| [PR_ORIGINATOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_entryid/) |  |
-| [PR_ARRIVAL_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_arrival_time/) |  |
-| [PR_TRACE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_trace_info/) |  |
-| [PR_SUBJECT_TRACE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_trace_info/) |  |
-| [PR_RECIPIENT_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_number/) |  |
-| [PR_MTS_SUBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mts_subject_id/) |  |
-| [PR_REPORT_DESTINATION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_destination_name/) |  |
-| [PR_REPORT_DESTINATION_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_destination_entryid/) |  |
-| [PR_CONTENT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_search_key/) |  |
-| [PR_FOREIGN_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_id/) |  |
-| [PR_FOREIGN_REPORT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_report_id/) |  |
-| [PR_FOREIGN_SUBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_subject_id/) |  |
-| [PR_PROHIBIT_RECEIVE_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prohibit_receive_quota/) |  |
-| [PR_IN_CONFLICT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_conflict/) |  |
-| [PR_MAX_SUBMIT_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_max_submit_message_size/) |  |
-| [PR_PROHIBIT_SEND_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prohibit_send_quota/) |  |
-| [PR_LONGTERM_ENTRYID_FROM_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_longterm_entryid_from_table/) |  |
-| [PR_MEMBER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_id/) |  |
-| [PR_MEMBER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_name/) |  |
-| [PR_MEMBER_RIGHTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_rights/) |  |
-| [PR_RULE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_id/) |  |
-| [PR_RULE_IDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_ids/) |  |
-| [PR_RULE_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_sequence/) |  |
-| [PR_RULE_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_state/) |  |
-| [PR_RULE_USER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_user_flags/) |  |
-| [PR_RULE_CONDITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_condition/) |  |
-| [PR_PROFILE_MOAB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab/) |  |
-| [PR_PROFILE_MOAB_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab_guid/) |  |
-| [PR_PROFILE_MOAB_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab_seq/) |  |
-| [PR_RULE_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_actions/) |  |
-| [PR_RULE_PROVIDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_provider/) |  |
-| [PR_RULE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_name/) |  |
-| [PR_RULE_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_level/) |  |
-| [PR_RULE_PROVIDER_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_provider_data/) |  |
-| [PR_LAST_FULL_BACKUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_full_backup/) |  |
-| [PR_PROFILE_ADDR_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_addr_info/) |  |
-| [PR_PROFILE_OPTIONS_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_options_data/) |  |
-| [PR_NNTP_ARTICLE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_article_folder_entryid/) |  |
-| [PR_NNTP_CONTROL_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_control_folder_entryid/) |  |
-| [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_root_folder_entryid/) |  |
-| [PR_INBOUND_NEWSFEED_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_inbound_newsfeed_dn/) |  |
-| [PR_OUTBOUND_NEWSFEED_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_outbound_newsfeed_dn/) |  |
-| [PR_DELETED_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_on/) |  |
-| [PR_REPLICATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_style/) |  |
-| [PR_REPLICATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_schedule/) |  |
-| [PR_REPLICATION_MESSAGE_PRIORITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_message_priority/) |  |
-| [PR_OVERALL_MSG_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_overall_msg_age_limit/) |  |
-| [PR_REPLICATION_ALWAYS_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_always_interval/) |  |
-| [PR_REPLICATION_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_msg_size/) |  |
-| [PR_IS_NEWSGROUP_ANCHOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_is_newsgroup_anchor/) |  |
-| [PR_IS_NEWSGROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_is_newsgroup/) |  |
-| [PR_REPLICA_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_list/) |  |
-| [PR_OVERALL_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_overall_age_limit/) |  |
-| [PR_INTERNET_CHARSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_charset/) |  |
-| [PR_DELETED_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_message_size_extended/) |  |
-| [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_normal_message_size_extended/) |  |
-| [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_assoc_message_size_extended/) |  |
-| [PR_SECURE_IN_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_secure_in_site/) |  |
-| [PR_NT_USER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nt_user_name/) |  |
-| [PR_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_locale_id/) |  |
-| [PR_LAST_LOGON_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_logon_time/) |  |
-| [PR_LAST_LOGOFF_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_logoff_time/) |  |
-| [PR_STORAGE_LIMIT_INFORMATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_storage_limit_information/) |  |
-| [PR_NEWSGROUP_COMPONENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_component/) |  |
-| [PR_NEWSFEED_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsfeed_info/) |  |
-| [PR_INTERNET_NEWSGROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_newsgroup_name/) |  |
-| [PR_FOLDER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_flags/) |  |
-| [PR_LAST_ACCESS_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_access_time/) |  |
-| [PR_RESTRICTION_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_restriction_count/) |  |
-| [PR_CATEG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_categ_count/) |  |
-| [PR_CACHED_COLUMN_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_cached_column_count/) |  |
-| [PR_NORMAL_MSG_W_ATTACH_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_msg_w_attach_count/) |  |
-| [PR_ASSOC_MSG_W_ATTACH_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_msg_w_attach_count/) |  |
-| [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_on_normal_msg_count/) |  |
-| [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_on_assoc_msg_count/) |  |
-| [PR_ATTACH_ON_NORMAL_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_on_normal_msg_count/) |  |
-| [PR_ATTACH_ON_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_on_assoc_msg_count/) |  |
-| [PR_NORMAL_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_message_size/) |  |
-| [PR_NORMAL_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_message_size_extended/) |  |
-| [PR_ASSOC_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_message_size/) |  |
-| [PR_ASSOC_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_message_size_extended/) |  |
-| [PR_FOLDER_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_pathname/) |  |
-| [PR_OWNER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owner_count/) |  |
-| [PR_CONTACT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_count/) |  |
-| [PR_CODE_PAGE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_code_page_id/) |  |
-| [PR_RETENTION_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_age_limit/) |  |
-| [PR_PST_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_path/) |  |
-| [PR_PST_REMEMBER_PW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_remember_pw/) |  |
-| [PR_PST_ENCRYPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_encryption/) |  |
-| [PR_PST_PW_SZ_OLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_pw_sz_old/) |  |
-| [PR_EMS_AB_MANAGE_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manage_dl/) |  |
-| [PR_SORT_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sort_locale_id/) |  |
-| [PR_LOCAL_COMMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_local_commit_time/) |  |
-| [PR_LOCAL_COMMIT_TIME_MAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_local_commit_time_max/) |  |
-| [PR_DELETED_COUNT_TOTAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_count_total/) |  |
-| [PR_FLAT_URL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flat_url_name/) |  |
-| [PR_DAM_ORIG_MSG_SVREID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_orig_msg_svreid/) |  |
-| [PR_PROFILE_SECURE_MAILBOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_secure_mailbox/) |  |
-| [PR_OAB_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_name/) |  |
-| [PR_OAB_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_sequence/) |  |
-| [PR_OAB_CONTAINER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_container_guid/) |  |
-| [PR_RW_RULES_STREAM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rw_rules_stream/) |  |
-| [PR_OAB_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_message_class/) |  |
-| [PR_OAB_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_dn/) |  |
-| [PR_OAB_TRUNCATED_PROPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_truncated_props/) |  |
-| [PR_WB_SF_LAST_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_last_used/) |  |
-| [PR_WB_SF_EXPIRATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_expiration/) |  |
-| [PR_WB_SF_TEMPLATE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_template_id/) |  |
-| [PR_SCHDINFO_BOSS_WANTS_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_boss_wants_copy/) |  |
-| [PR_WB_SF_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_id/) |  |
-| [PR_SCHDINFO_DONT_MAIL_DELEGATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_dont_mail_delegates/) |  |
-| [PR_WB_SF_RECREATE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_recreate_info/) |  |
-| [PR_SCHDINFO_DELEGATE_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_names/) |  |
-| [PR_WB_SF_DEFINITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_definition/) |  |
-| [PR_SCHDINFO_DELEGATE_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_entryids/) |  |
-| [PR_WB_SF_STORAGE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_storage_type/) |  |
-| [PR_GATEWAY_NEEDS_TO_REFRESH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gateway_needs_to_refresh/) |  |
-| [PR_WB_SF_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_tag/) |  |
-| [PR_FREEBUSY_PUBLISH_END](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_publish_end/) |  |
-| [PR_WLINK_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_type/) |  |
-| [PR_FREEBUSY_EMA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_ema/) |  |
-| [PR_WLINK_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_flags/) |  |
-| [PR_SCHDINFO_DELEGATE_NAMES_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_names_w/) |  |
-| [PR_SCHDINFO_BOSS_WANTS_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_boss_wants_info/) |  |
-| [PR_WLINK_ORDINAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ordinal/) |  |
-| [PR_WLINK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_entryid/) |  |
-| [PR_WLINK_RECKEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_reckey/) |  |
-| [PR_WLINK_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_store_entryid/) |  |
-| [PR_WLINK_FOLDER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_folder_type/) |  |
-| [PR_SCHDINFO_MONTHS_MERGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_merged/) |  |
-| [PR_WLINK_GROUP_CLSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_group_clsid/) |  |
-| [PR_SCHDINFO_FREEBUSY_MERGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_merged/) |  |
-| [PR_WLINK_GROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_group_name/) |  |
-| [PR_SCHDINFO_MONTHS_TENTATIVE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_tentative/) |  |
-| [PR_WLINK_SECTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_section/) |  |
-| [PR_SCHDINFO_FREEBUSY_TENTATIVE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_tentative/) |  |
-| [PR_WLINK_CALENDAR_COLOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_calendar_color/) |  |
-| [PR_SCHDINFO_MONTHS_BUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_busy/) |  |
-| [PR_WLINK_ABEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_abeid/) |  |
-| [PR_SCHDINFO_FREEBUSY_BUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_busy/) |  |
-| [PR_SCHDINFO_MONTHS_OOF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_oof/) |  |
-| [PR_SCHDINFO_FREEBUSY_OOF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_oof/) |  |
-| [PR_FREEBUSY_RANGE_TIMESTAMP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_range_timestamp/) |  |
-| [PR_FREEBUSY_COUNT_MONTHS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_count_months/) |  |
-| [PR_SCHDINFO_APPT_TOMBSTONE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_appt_tombstone/) |  |
-| [PR_DELEGATE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegate_flags/) |  |
-| [PR_SCHDINFO_FREEBUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy/) |  |
-| [PR_SCHDINFO_AUTO_ACCEPT_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_auto_accept_appts/) |  |
-| [PR_SCHDINFO_DISALLOW_RECURRING_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_disallow_recurring_appts/) |  |
-| [PR_SCHDINFO_DISALLOW_OVERLAPPING_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_disallow_overlapping_appts/) |  |
-| [PR_WLINK_CLIENTID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_clientid/) |  |
-| [PR_WLINK_AB_EXSTOREEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ab_exstoreeid/) |  |
-| [PR_WLINK_RO_GROUP_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ro_group_type/) |  |
-| [PR_VD_BINARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_binary/) |  |
-| [PR_VD_STRINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_strings/) |  |
-| [PR_VD_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_name/) |  |
-| [PR_VD_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_version/) |  |
-| [PR_ROAMING_DATATYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_datatypes/) |  |
-| [PR_ROAMING_DICTIONARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_dictionary/) |  |
-| [PR_ROAMING_XMLSTREAM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_xmlstream/) |  |
-| [PR_STORE_SLOWLINK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_slowlink/) |  |
-| [PR_OSC_SYNC_ENABLEDONSERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_osc_sync_enabledonserver/) |  |
-| [PR_PROCESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_processed/) |  |
-| [PR_EXCEPTION_REPLACETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_replacetime/) |  |
-| [PR_ATTACHMENT_LINKID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_linkid/) |  |
-| [PR_EXCEPTION_STARTTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_starttime/) |  |
-| [PR_EXCEPTION_ENDTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_endtime/) |  |
-| [PR_ATTACHMENT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_flags/) |  |
-| [PR_ATTACHMENT_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_hidden/) |  |
-| [PR_ATTACHMENT_CONTACTPHOTO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_contactphoto/) |  |
-| [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_override/) |  |
-| [PR_EMS_AB_CA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ca_certificate/) |  |
-| [PR_EMS_AB_FOLDER_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folder_pathname/) |  |
-| [PR_EMS_AB_MANAGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manager/) |  |
-| [PR_EMS_AB_MANAGER_T](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manager_t/) |  |
-| [PR_EMS_AB_HOME_MDB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb/) |  |
-| [PR_EMS_AB_HOME_MTA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mta_o/) |  |
-| [PR_EMS_AB_HOME_MTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mta/) |  |
-| [PR_EMS_AB_IS_MEMBER_OF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_member_of_dl/) |  |
-| [PR_EMS_AB_MEMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_member/) |  |
-| [PR_EMS_AB_AUTOREPLY_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply_message/) |  |
-| [PR_EMS_AB_AUTOREPLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply/) |  |
-| [PR_EMS_AB_OWNER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owner_o/) |  |
-| [PR_EMS_AB_KM_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_km_server_o/) |  |
-| [PR_EMS_AB_KM_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_km_server/) |  |
-| [PR_EMS_AB_REPORTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_reports/) |  |
-| [PR_EMS_AB_PROXY_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_addresses/) |  |
-| [PR_EMS_AB_HELP_DATA32](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_data32/) |  |
-| [PR_EMS_AB_TARGET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_target_address/) |  |
-| [PR_EMS_AB_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_telephone_number/) |  |
-| [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nt_security_descriptor/) |  |
-| [PR_EMS_AB_HOME_MDB_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb_bl_o/) |  |
-| [PR_EMS_AB_HOME_MDB_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb_bl/) |  |
-| [PR_EMS_AB_PUBLIC_DELEGATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates/) |  |
-| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list/) |  |
-| [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_entry_display_table/) |  |
-| [PR_EMS_AB_ADDRESS_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_syntax/) |  |
-| [PR_EMS_AB_BUSINESS_ROLES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_business_roles/) |  |
-| [PR_EMS_AB_OWNER_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owner_bl_o/) |  |
-| [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cross_certificate_pair/) |  |
-| [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authority_revocation_list/) |  |
-| [PR_EMS_AB_ASSOC_NT_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_nt_account/) |  |
-| [PR_EMS_AB_EXPIRATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_expiration_time/) |  |
-| [PR_EMS_AB_USN_CHANGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_changed/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_1/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_2/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_3/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_4/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_5/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_6/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_7/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_8/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_9/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_10/) |  |
-| [PR_EMS_AB_SECURITY_PROTOCOL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_security_protocol/) |  |
-| [PR_EMS_AB_PF_CONTACTS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pf_contacts_o/) |  |
-| [PR_EMS_AB_PF_CONTACTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pf_contacts/) |  |
-| [PR_EMS_AB_HELP_DATA16](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_data16/) |  |
-| [PR_EMS_AB_HELP_FILE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_file_name/) |  |
-| [PR_EMS_AB_OBJ_DIST_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_dist_name/) |  |
-| [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_selected_other/) |  |
-| [PR_EMS_AB_AUTOREPLY_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply_subject/) |  |
-| [PR_EMS_AB_HOME_PUBLIC_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_public_server_o/) |  |
-| [PR_EMS_AB_HOME_PUBLIC_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_public_server/) |  |
-| [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_list_na/) |  |
-| [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_list_other/) |  |
-| [PR_EMS_AB_IMPORTED_FROM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_imported_from/) |  |
-| [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_selected_na/) |  |
-| [PR_EMS_AB_ACCESS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_access_category/) |  |
-| [PR_EMS_AB_ACTIVATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_activation_schedule/) |  |
-| [PR_EMS_AB_ACTIVATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_activation_style/) |  |
-| [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_entry_display_table_msdos/) |  |
-| [PR_EMS_AB_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_type/) |  |
-| [PR_EMS_AB_ADMD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admd/) |  |
-| [PR_EMS_AB_ADMIN_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_description/) |  |
-| [PR_EMS_AB_ADMIN_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_display_name/) |  |
-| [PR_EMS_AB_ADMIN_EXTENSION_DLL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_extension_dll/) |  |
-| [PR_EMS_AB_ALIASED_OBJECT_NAME_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_aliased_object_name_o/) |  |
-| [PR_EMS_AB_ALIASED_OBJECT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_aliased_object_name/) |  |
-| [PR_EMS_AB_ALT_RECIPIENT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_o/) |  |
-| [PR_EMS_AB_ALT_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient/) |  |
-| [PR_EMS_AB_ALT_RECIPIENT_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_bl_o/) |  |
-| [PR_EMS_AB_ALT_RECIPIENT_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_bl/) |  |
-| [PR_EMS_AB_ANCESTOR_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ancestor_id/) |  |
-| [PR_EMS_AB_ASSOC_REMOTE_DXA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_remote_dxa_o/) |  |
-| [PR_EMS_AB_ASSOC_REMOTE_DXA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_remote_dxa/) |  |
-| [PR_EMS_AB_ASSOCIATION_LIFETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_association_lifetime/) |  |
-| [PR_EMS_AB_AUTH_ORIG_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig_bl_o/) |  |
-| [PR_EMS_AB_AUTH_ORIG_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig_bl/) |  |
-| [PR_EMS_AB_AUTHORIZED_DOMAIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_domain/) |  |
-| [PR_EMS_AB_AUTHORIZED_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_password/) |  |
-| [PR_EMS_AB_AUTHORIZED_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_user/) |  |
-| [PR_EMS_AB_BUSINESS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_business_category/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_o/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_bl_o/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_bl/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_DL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_o/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_bl_o/) |  |
-| [PR_EMS_AB_CAN_CREATE_PF_DL_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_bl/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_o/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_bl_o/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_bl/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_o/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_bl_o/) |  |
-| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_bl/) |  |
-| [PR_EMS_AB_CAN_PRESERVE_DNS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_preserve_dns/) |  |
-| [PR_EMS_AB_CLOCK_ALERT_OFFSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_alert_offset/) |  |
-| [PR_EMS_AB_CLOCK_ALERT_REPAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_alert_repair/) |  |
-| [PR_EMS_AB_CLOCK_WARNING_OFFSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_warning_offset/) |  |
-| [PR_EMS_AB_CLOCK_WARNING_REPAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_warning_repair/) |  |
-| [PR_EMS_AB_COMPUTER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_computer_name/) |  |
-| [PR_EMS_AB_CONNECTED_DOMAINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connected_domains/) |  |
-| [PR_EMS_AB_CONTAINER_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_container_info/) |  |
-| [PR_EMS_AB_COST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cost/) |  |
-| [PR_EMS_AB_COUNTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_country_name/) |  |
-| [PR_EMS_AB_DELIV_CONT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_cont_length/) |  |
-| [PR_EMS_AB_DELIV_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_eits/) |  |
-| [PR_EMS_AB_DELIV_EXT_CONT_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_ext_cont_types/) |  |
-| [PR_EMS_AB_DELIVER_AND_REDIRECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliver_and_redirect/) |  |
-| [PR_EMS_AB_DELIVERY_MECHANISM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delivery_mechanism/) |  |
-| [PR_EMS_AB_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_description/) |  |
-| [PR_EMS_AB_DESTINATION_INDICATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_destination_indicator/) |  |
-| [PR_EMS_AB_DIAGNOSTIC_REG_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_diagnostic_reg_key/) |  |
-| [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms_bl_o/) |  |
-| [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms_bl/) |  |
-| [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_submit_perms_bl_o/) |  |
-| [PR_EMS_AB_DL_MEMBER_RULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_member_rule/) |  |
-| [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_def_alt_recip_o/) |  |
-| [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_def_alt_recip/) |  |
-| [PR_EMS_AB_DOMAIN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_name/) |  |
-| [PR_EMS_AB_DSA_SIGNATURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dsa_signature/) |  |
-| [PR_EMS_AB_DXA_ADMIN_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_copy/) |  |
-| [PR_EMS_AB_DXA_ADMIN_FORWARD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_forward/) |  |
-| [PR_EMS_AB_DXA_ADMIN_UPDATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_update/) |  |
-| [PR_EMS_AB_DXA_APPEND_REQCN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_append_reqcn/) |  |
-| [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_container_list_o/) |  |
-| [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_container_list/) |  |
-| [PR_EMS_AB_DXA_CONF_REQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_req_time/) |  |
-| [PR_EMS_AB_DXA_CONF_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_seq/) |  |
-| [PR_EMS_AB_DXA_CONF_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_seq_usn/) |  |
-| [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_exchange_options/) |  |
-| [PR_EMS_AB_DXA_EXPORT_NOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_export_now/) |  |
-| [PR_EMS_AB_DXA_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_flags/) |  |
-| [PR_EMS_AB_DXA_IMP_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq/) |  |
-| [PR_EMS_AB_DXA_IMP_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq_time/) |  |
-| [PR_EMS_AB_DXA_IMP_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq_usn/) |  |
-| [PR_EMS_AB_DXA_IMPORT_NOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_import_now/) |  |
-| [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_in_template_map/) |  |
-| [PR_EMS_AB_DXA_LOCAL_ADMIN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_local_admin_o/) |  |
-| [PR_EMS_AB_DXA_LOCAL_ADMIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_local_admin/) |  |
-| [PR_EMS_AB_DXA_LOGGING_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_logging_level/) |  |
-| [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_native_address_type/) |  |
-| [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_out_template_map/) |  |
-| [PR_EMS_AB_DXA_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_password/) |  |
-| [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_exchange_options/) |  |
-| [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_export_native_only/) |  |
-| [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_in_exchange_sensitivity/) |  |
-| [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_remote_entries_o/) |  |
-| [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_remote_entries/) |  |
-| [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_replication_sensitivity/) |  |
-| [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_template_options/) |  |
-| [PR_EMS_AB_DXA_PREV_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_types/) |  |
-| [PR_EMS_AB_DXA_RECIPIENT_CP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_recipient_cp/) |  |
-| [PR_EMS_AB_DXA_REMOTE_CLIENT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_remote_client_o/) |  |
-| [PR_EMS_AB_DXA_REMOTE_CLIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_remote_client/) |  |
-| [PR_EMS_AB_DXA_REQ_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq/) |  |
-| [PR_EMS_AB_DXA_REQ_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq_time/) |  |
-| [PR_EMS_AB_DXA_REQ_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq_usn/) |  |
-| [PR_EMS_AB_DXA_REQNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_reqname/) |  |
-| [PR_EMS_AB_DXA_SVR_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq/) |  |
-| [PR_EMS_AB_DXA_SVR_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq_time/) |  |
-| [PR_EMS_AB_DXA_SVR_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq_usn/) |  |
-| [PR_EMS_AB_DXA_TASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_task/) |  |
-| [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_template_options/) |  |
-| [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_template_timestamp/) |  |
-| [PR_EMS_AB_DXA_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_types/) |  |
-| [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_unconf_container_list_o/) |  |
-| [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_unconf_container_list/) |  |
-| [PR_EMS_AB_ENCAPSULATION_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encapsulation_method/) |  |
-| [PR_EMS_AB_ENCRYPT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt/) |  |
-| [PR_EMS_AB_EXPAND_DLS_LOCALLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_expand_dls_locally/) |  |
-| [PR_EMS_AB_EXPORT_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_containers_o/) |  |
-| [PR_EMS_AB_EXPORT_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_containers/) |  |
-| [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_custom_recipients/) |  |
-| [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extended_chars_allowed/) |  |
-| [PR_EMS_AB_EXTENSION_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_data/) |  |
-| [PR_EMS_AB_EXTENSION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_name/) |  |
-| [PR_EMS_AB_EXTENSION_NAME_INHERITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_name_inherited/) |  |
-| [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_facsimile_telephone_number/) |  |
-| [PR_EMS_AB_FILE_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_file_version/) |  |
-| [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_filter_local_addresses/) |  |
-| [PR_EMS_AB_FOLDERS_CONTAINER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folders_container_o/) |  |
-| [PR_EMS_AB_FOLDERS_CONTAINER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folders_container/) |  |
-| [PR_EMS_AB_GARBAGE_COLL_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_garbage_coll_period/) |  |
-| [PR_EMS_AB_GATEWAY_LOCAL_CRED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_local_cred/) |  |
-| [PR_EMS_AB_GATEWAY_LOCAL_DESIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_local_desig/) |  |
-| [PR_EMS_AB_GATEWAY_PROXY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_proxy/) |  |
-| [PR_EMS_AB_GATEWAY_ROUTING_TREE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_routing_tree/) |  |
-| [PR_EMS_AB_GWART_LAST_MODIFIED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gwart_last_modified/) |  |
-| [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_full_replica_ncs_o/) |  |
-| [PR_EMS_AB_HAS_FULL_REPLICA_NCS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_full_replica_ncs/) |  |
-| [PR_EMS_AB_HAS_MASTER_NCS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_master_ncs_o/) |  |
-| [PR_EMS_AB_HAS_MASTER_NCS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_master_ncs/) |  |
-| [PR_EMS_AB_HEURISTICS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_heuristics/) |  |
-| [PR_EMS_AB_HIDE_DL_MEMBERSHIP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hide_dl_membership/) |  |
-| [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hide_from_address_book/) |  |
-| [PR_EMS_AB_IMPORT_CONTAINER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_container_o/) |  |
-| [PR_EMS_AB_IMPORT_CONTAINER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_container/) |  |
-| [PR_EMS_AB_IMPORT_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_sensitivity/) |  |
-| [PR_EMS_AB_INBOUND_SITES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_sites_o/) |  |
-| [PR_EMS_AB_INBOUND_SITES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_sites/) |  |
-| [PR_EMS_AB_INSTANCE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_instance_type/) |  |
-| [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_international_isdn_number/) |  |
-| [PR_EMS_AB_INVOCATION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_invocation_id/) |  |
-| [PR_EMS_AB_IS_DELETED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_deleted/) |  |
-| [PR_EMS_AB_IS_SINGLE_VALUED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_single_valued/) |  |
-| [PR_EMS_AB_KCC_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_kcc_status/) |  |
-| [PR_EMS_AB_KNOWLEDGE_INFORMATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_knowledge_information/) |  |
-| [PR_EMS_AB_LINE_WRAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_line_wrap/) |  |
-| [PR_EMS_AB_LINK_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_link_id/) |  |
-| [PR_EMS_AB_LOCAL_BRIDGE_HEAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_bridge_head/) |  |
-| [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_bridge_head_address/) |  |
-| [PR_EMS_AB_LOCAL_INITIAL_TURN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_initial_turn/) |  |
-| [PR_EMS_AB_LOCAL_SCOPE_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_scope_o/) |  |
-| [PR_EMS_AB_LOCAL_SCOPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_scope/) |  |
-| [PR_EMS_AB_LOG_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_log_filename/) |  |
-| [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_log_rollover_interval/) |  |
-| [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_maintain_autoreply_history/) |  |
-| [PR_EMS_AB_MAPI_DISPLAY_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mapi_display_type/) |  |
-| [PR_EMS_AB_MAPI_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mapi_id/) |  |
-| [PR_EMS_AB_MDB_BACKOFF_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_backoff_interval/) |  |
-| [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_msg_time_out_period/) |  |
-| [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_over_quota_limit/) |  |
-| [PR_EMS_AB_MDB_STORAGE_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_storage_quota/) |  |
-| [PR_EMS_AB_MDB_UNREAD_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_unread_limit/) |  |
-| [PR_EMS_AB_MDB_USE_DEFAULTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_use_defaults/) |  |
-| [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_message_tracking_enabled/) |  |
-| [PR_EMS_AB_MONITOR_CLOCK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_clock/) |  |
-| [PR_EMS_AB_MONITOR_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_servers/) |  |
-| [PR_EMS_AB_MONITOR_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_services/) |  |
-| [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_configurations_o/) |  |
-| [PR_EMS_AB_MONITORED_CONFIGURATIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_configurations/) |  |
-| [PR_EMS_AB_MONITORED_SERVERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_servers_o/) |  |
-| [PR_EMS_AB_MONITORED_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_servers/) |  |
-| [PR_EMS_AB_MONITORED_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_services/) |  |
-| [PR_EMS_AB_MONITORING_ALERT_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_alert_delay/) |  |
-| [PR_EMS_AB_MONITORING_ALERT_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_alert_units/) |  |
-| [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_availability_style/) |  |
-| [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_availability_window/) |  |
-| [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_mail_o/) |  |
-| [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_mail/) |  |
-| [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_rpc_o/) |  |
-| [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_rpc/) |  |
-| [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_escalation_procedure/) |  |
-| [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_hotsite_poll_interval/) |  |
-| [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_hotsite_poll_units/) |  |
-| [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_mail_update_interval/) |  |
-| [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_mail_update_units/) |  |
-| [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_normal_poll_interval/) |  |
-| [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_normal_poll_units/) |  |
-| [PR_EMS_AB_MONITORING_RECIPIENTS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_o/) |  |
-| [PR_EMS_AB_MONITORING_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients/) |  |
-| [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_ndr_o/) |  |
-| [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_ndr/) |  |
-| [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_rpc_update_interval/) |  |
-| [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_rpc_update_units/) |  |
-| [PR_EMS_AB_MONITORING_WARNING_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_warning_delay/) |  |
-| [PR_EMS_AB_MONITORING_WARNING_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_warning_units/) |  |
-| [PR_EMS_AB_MTA_LOCAL_CRED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mta_local_cred/) |  |
-| [PR_EMS_AB_MTA_LOCAL_DESIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mta_local_desig/) |  |
-| [PR_EMS_AB_N_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_n_address/) |  |
-| [PR_EMS_AB_N_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_n_address_type/) |  |
-| [PR_EMS_AB_NT_MACHINE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nt_machine_name/) |  |
-| [PR_EMS_AB_NUM_OF_OPEN_RETRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_num_of_open_retries/) |  |
-| [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_num_of_transfer_retries/) |  |
-| [PR_EMS_AB_OBJECT_CLASS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_class_category/) |  |
-| [PR_EMS_AB_OBJECT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_version/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_containers_o/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_containers/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_schedule/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_server_o/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_server/) |  |
-| [PR_EMS_AB_OFF_LINE_AB_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_style/) |  |
-| [PR_EMS_AB_OID_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_oid_type/) |  |
-| [PR_EMS_AB_OM_OBJECT_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_om_object_class/) |  |
-| [PR_EMS_AB_OM_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_om_syntax/) |  |
-| [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_oof_reply_to_originator/) |  |
-| [PR_EMS_AB_OPEN_RETRY_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_open_retry_interval/) |  |
-| [PR_EMS_AB_ORGANIZATION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_organization_name/) |  |
-| [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_organizational_unit_name/) |  |
-| [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_original_display_table/) |  |
-| [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_original_display_table_msdos/) |  |
-| [PR_EMS_AB_OUTBOUND_SITES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_sites_o/) |  |
-| [PR_EMS_AB_OUTBOUND_SITES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_sites/) |  |
-| [PR_EMS_AB_P_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_p_selector/) |  |
-| [PR_EMS_AB_P_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_p_selector_inbound/) |  |
-| [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_per_msg_dialog_display_table/) |  |
-| [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_per_recip_dialog_display_table/) |  |
-| [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_period_rep_sync_times/) |  |
-| [PR_EMS_AB_PERIOD_REPL_STAGGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_period_repl_stagger/) |  |
-| [PR_EMS_AB_POSTAL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_postal_address/) |  |
-| [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_preferred_delivery_method/) |  |
-| [PR_EMS_AB_PRMD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_prmd/) |  |
-| [PR_EMS_AB_PROXY_GENERATOR_DLL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_generator_dll/) |  |
-| [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates_bl_o/) |  |
-| [PR_EMS_AB_PUBLIC_DELEGATES_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates_bl/) |  |
-| [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_quota_notification_schedule/) |  |
-| [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_quota_notification_style/) |  |
-| [PR_EMS_AB_RANGE_LOWER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_range_lower/) |  |
-| [PR_EMS_AB_RANGE_UPPER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_range_upper/) |  |
-| [PR_EMS_AB_RAS_CALLBACK_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_callback_number/) |  |
-| [PR_EMS_AB_RAS_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_phone_number/) |  |
-| [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_phonebook_entry_name/) |  |
-| [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_remote_srvr_name/) |  |
-| [PR_EMS_AB_REGISTERED_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_registered_address/) |  |
-| [PR_EMS_AB_REMOTE_BRIDGE_HEAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_bridge_head/) |  |
-| [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_bridge_head_address/) |  |
-| [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_out_bh_server_o/) |  |
-| [PR_EMS_AB_REMOTE_OUT_BH_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_out_bh_server/) |  |
-| [PR_EMS_AB_REMOTE_SITE_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_site_o/) |  |
-| [PR_EMS_AB_REMOTE_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_site/) |  |
-| [PR_EMS_AB_REPLICATION_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_sensitivity/) |  |
-| [PR_EMS_AB_REPLICATION_STAGGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_stagger/) |  |
-| [PR_EMS_AB_REPORT_TO_ORIGINATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_report_to_originator/) |  |
-| [PR_EMS_AB_REPORT_TO_OWNER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_report_to_owner/) |  |
-| [PR_EMS_AB_REQ_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_req_seq/) |  |
-| [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_responsible_local_dxa_o/) |  |
-| [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_responsible_local_dxa/) |  |
-| [PR_EMS_AB_RID_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rid_server_o/) |  |
-| [PR_EMS_AB_RID_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rid_server/) |  |
-| [PR_EMS_AB_ROLE_OCCUPANT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_role_occupant_o/) |  |
-| [PR_EMS_AB_ROLE_OCCUPANT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_role_occupant/) |  |
-| [PR_EMS_AB_ROUTING_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_routing_list/) |  |
-| [PR_EMS_AB_RTS_CHECKPOINT_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_checkpoint_size/) |  |
-| [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_recovery_timeout/) |  |
-| [PR_EMS_AB_RTS_WINDOW_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_window_size/) |  |
-| [PR_EMS_AB_RUNS_ON_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_runs_on_o/) |  |
-| [PR_EMS_AB_RUNS_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_runs_on/) |  |
-| [PR_EMS_AB_S_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_s_selector/) |  |
-| [PR_EMS_AB_S_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_s_selector_inbound/) |  |
-| [PR_EMS_AB_SEARCH_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_search_flags/) |  |
-| [PR_EMS_AB_SEARCH_GUIDE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_search_guide/) |  |
-| [PR_EMS_AB_SEE_ALSO_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_see_also_o/) |  |
-| [PR_EMS_AB_SEE_ALSO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_see_also/) |  |
-| [PR_EMS_AB_SERIAL_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_serial_number/) |  |
-| [PR_EMS_AB_SERVICE_ACTION_FIRST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_first/) |  |
-| [PR_EMS_AB_SERVICE_ACTION_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_other/) |  |
-| [PR_EMS_AB_SERVICE_ACTION_SECOND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_second/) |  |
-| [PR_EMS_AB_SERVICE_RESTART_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_restart_delay/) |  |
-| [PR_EMS_AB_SERVICE_RESTART_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_restart_message/) |  |
-| [PR_EMS_AB_SESSION_DISCONNECT_TIMER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_session_disconnect_timer/) |  |
-| [PR_EMS_AB_SITE_AFFINITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_affinity/) |  |
-| [PR_EMS_AB_SITE_PROXY_SPACE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_proxy_space/) |  |
-| [PR_EMS_AB_SPACE_LAST_COMPUTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_space_last_computed/) |  |
-| [PR_EMS_AB_STREET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_street_address/) |  |
-| [PR_EMS_AB_SUB_REFS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_refs_o/) |  |
-| [PR_EMS_AB_SUB_REFS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_refs/) |  |
-| [PR_EMS_AB_SUBMISSION_CONT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_submission_cont_length/) |  |
-| [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supported_application_context/) |  |
-| [PR_EMS_AB_SUPPORTING_STACK_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_o/) |  |
-| [PR_EMS_AB_SUPPORTING_STACK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack/) |  |
-| [PR_EMS_AB_SUPPORTING_STACK_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_bl_o/) |  |
-| [PR_EMS_AB_SUPPORTING_STACK_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_bl/) |  |
-| [PR_EMS_AB_T_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_t_selector/) |  |
-| [PR_EMS_AB_T_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_t_selector_inbound/) |  |
-| [PR_EMS_AB_TARGET_MTAS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_target_mtas/) |  |
-| [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_teletex_terminal_identifier/) |  |
-| [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_temp_assoc_threshold/) |  |
-| [PR_EMS_AB_TOMBSTONE_LIFETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_tombstone_lifetime/) |  |
-| [PR_EMS_AB_TRACKING_LOG_PATH_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_tracking_log_path_name/) |  |
-| [PR_EMS_AB_TRANS_RETRY_MINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trans_retry_mins/) |  |
-| [PR_EMS_AB_TRANS_TIMEOUT_MINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trans_timeout_mins/) |  |
-| [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_retry_interval/) |  |
-| [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_non_urgent/) |  |
-| [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_normal/) |  |
-| [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_urgent/) |  |
-| [PR_EMS_AB_TRANSLATION_TABLE_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_translation_table_used/) |  |
-| [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transport_expedited_data/) |  |
-| [PR_EMS_AB_TRUST_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trust_level/) |  |
-| [PR_EMS_AB_TURN_REQUEST_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_turn_request_threshold/) |  |
-| [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_two_way_alternate_facility/) |  |
-| [PR_EMS_AB_UNAUTH_ORIG_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig_bl_o/) |  |
-| [PR_EMS_AB_UNAUTH_ORIG_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig_bl/) |  |
-| [PR_EMS_AB_USER_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_user_password/) |  |
-| [PR_EMS_AB_USN_CREATED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_created/) |  |
-| [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_dsa_last_obj_removed/) |  |
-| [PR_EMS_AB_USN_LAST_OBJ_REM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_last_obj_rem/) |  |
-| [PR_EMS_AB_USN_SOURCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_source/) |  |
-| [PR_EMS_AB_X121_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x121_address/) |  |
-| [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_call_user_data_incoming/) |  |
-| [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_call_user_data_outgoing/) |  |
-| [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_facilities_data_incoming/) |  |
-| [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_facilities_data_outgoing/) |  |
-| [PR_EMS_AB_X25_LEASED_LINE_PORT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_leased_line_port/) |  |
-| [PR_EMS_AB_X25_LEASED_OR_SWITCHED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_leased_or_switched/) |  |
-| [PR_EMS_AB_X25_REMOTE_MTA_PHONE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_remote_mta_phone/) |  |
-| [PR_EMS_AB_X400_ATTACHMENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x400_attachment_type/) |  |
-| [PR_EMS_AB_X400_SELECTOR_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x400_selector_syntax/) |  |
-| [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_access_control_list/) |  |
-| [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_non_urgent/) |  |
-| [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_normal/) |  |
-| [PR_EMS_AB_XMIT_TIMEOUT_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_urgent/) |  |
-| [PR_EMS_AB_SITE_FOLDER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_guid/) |  |
-| [PR_EMS_AB_SITE_FOLDER_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_server_o/) |  |
-| [PR_EMS_AB_SITE_FOLDER_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_server/) |  |
-| [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_mail_msg_size/) |  |
-| [PR_EMS_AB_MAXIMUM_OBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_maximum_object_id/) |  |
-| [PR_EMS_AB_NETWORK_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_network_address/) |  |
-| [PR_EMS_AB_LDAP_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ldap_display_name/) |  |
-| [PR_EMS_AB_SCHEMA_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_schema_flags/) |  |
-| [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_bridgehead_servers_o/) |  |
-| [PR_EMS_AB_BRIDGEHEAD_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_bridgehead_servers/) |  |
-| [PR_EMS_AB_WWW_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_www_home_page/) |  |
-| [PR_EMS_AB_NNTP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_content_format/) |  |
-| [PR_EMS_AB_POP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pop_content_format/) |  |
-| [PR_EMS_AB_LANGUAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_language/) |  |
-| [PR_EMS_AB_POP_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pop_character_set/) |  |
-| [PR_EMS_AB_USN_INTERSITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_intersite/) |  |
-| [PR_EMS_AB_SUB_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_site/) |  |
-| [PR_EMS_AB_SCHEMA_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_schema_version/) |  |
-| [PR_EMS_AB_NNTP_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_character_set/) |  |
-| [PR_EMS_AB_USE_SERVER_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_use_server_values/) |  |
-| [PR_EMS_AB_ENABLED_PROTOCOLS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_protocols/) |  |
-| [PR_EMS_AB_CONNECTION_LIST_FILTER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_list_filter/) |  |
-| [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_available_authorization_packages/) |  |
-| [PR_EMS_AB_CHARACTER_SET_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_character_set_list/) |  |
-| [PR_EMS_AB_USE_SITE_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_use_site_values/) |  |
-| [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_authorization_packages/) |  |
-| [PR_EMS_AB_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_character_set/) |  |
-| [PR_EMS_AB_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_content_type/) |  |
-| [PR_EMS_AB_ANONYMOUS_ACCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_anonymous_access/) |  |
-| [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_control_msg_folder_id/) |  |
-| [PR_EMS_AB_USENET_SITE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usenet_site_name/) |  |
-| [PR_EMS_AB_CONTROL_MSG_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_control_msg_rules/) |  |
-| [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_available_distributions/) |  |
-| [PR_EMS_AB_OUTBOUND_HOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_host/) |  |
-| [PR_EMS_AB_INBOUND_HOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_host/) |  |
-| [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outgoing_msg_size_limit/) |  |
-| [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_incoming_msg_size_limit/) |  |
-| [PR_EMS_AB_SEND_TNEF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_send_tnef/) |  |
-| [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_password_confirm/) |  |
-| [PR_EMS_AB_INBOUND_NEWSFEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_newsfeed/) |  |
-| [PR_EMS_AB_NEWSFEED_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsfeed_type/) |  |
-| [PR_EMS_AB_OUTBOUND_NEWSFEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_newsfeed/) |  |
-| [PR_EMS_AB_NEWSGROUP_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsgroup_list/) |  |
-| [PR_EMS_AB_NNTP_DISTRIBUTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_distributions/) |  |
-| [PR_EMS_AB_NEWSGROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsgroup/) |  |
-| [PR_EMS_AB_MODERATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_moderator/) |  |
-| [PR_EMS_AB_AUTHENTICATION_TO_USE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authentication_to_use/) |  |
-| [PR_EMS_AB_HTTP_PUB_GAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_gal/) |  |
-| [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_gal_limit/) |  |
-| [PR_EMS_AB_HTTP_PUB_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_pf/) |  |
-| [PR_EMS_AB_X500_RDN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_rdn/) |  |
-| [PR_EMS_AB_X500_NC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_nc/) |  |
-| [PR_EMS_AB_REFERRAL_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_referral_list/) |  |
-| [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_distributions_flag/) |  |
-| [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_protocol_cfg_nntp_o/) |  |
-| [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_protocol_cfg_nntp/) |  |
-| [PR_EMS_AB_NNTP_NEWSFEEDS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_newsfeeds_o/) |  |
-| [PR_EMS_AB_NNTP_NEWSFEEDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_newsfeeds/) |  |
-| [PR_EMS_AB_ENABLED_PROTOCOL_CFG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_protocol_cfg/) |  |
-| [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_ab_attributes/) |  |
-| [PR_EMS_AB_HTTP_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_servers/) |  |
-| [PR_EMS_AB_MODERATED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_moderated/) |  |
-| [PR_EMS_AB_RAS_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_account/) |  |
-| [PR_EMS_AB_RAS_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_password/) |  |
-| [PR_EMS_AB_INCOMING_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_incoming_password/) |  |
-| [PR_EMS_AB_OUTBOUND_HOST_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_host_type/) |  |
-| [PR_EMS_AB_PROXY_GENERATION_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_generation_enabled/) |  |
-| [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_root_newsgroups_folder_id/) |  |
-| [PR_EMS_AB_CONNECTION_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_type/) |  |
-| [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_list_filter_type/) |  |
-| [PR_EMS_AB_PORT_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_port_number/) |  |
-| [PR_EMS_AB_PROTOCOL_SETTINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_protocol_settings/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_1/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_2/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_3/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_4](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_4/) |  |
-| [PR_EMS_AB_VIEW_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_site/) |  |
-| [PR_EMS_AB_VIEW_CONTAINER_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_1/) |  |
-| [PR_EMS_AB_VIEW_CONTAINER_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_2/) |  |
-| [PR_EMS_AB_VIEW_CONTAINER_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_3/) |  |
-| [PR_EMS_AB_PROMO_EXPIRATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_promo_expiration/) |  |
-| [PR_EMS_AB_DISABLED_GATEWAY_PROXY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_disabled_gateway_proxy/) |  |
-| [PR_EMS_AB_COMPROMISED_KEY_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_compromised_key_list/) |  |
-| [PR_EMS_AB_INSADMIN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_insadmin_o/) |  |
-| [PR_EMS_AB_INSADMIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_insadmin/) |  |
-| [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_override_nntp_content_format/) |  |
-| [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_view_containers_o/) |  |
-| [PR_EMS_AB_OBJ_VIEW_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_view_containers/) |  |
-| [PR_EMS_AB_VIEW_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_flags/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_str/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_dn_o/) |  |
-| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_dn/) |  |
-| [PR_EMS_AB_VIEW_DEFINITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_definition/) |  |
-| [PR_EMS_AB_MIME_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mime_types/) |  |
-| [PR_EMS_AB_LDAP_SEARCH_CFG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ldap_search_cfg/) |  |
-| [PR_EMS_AB_INBOUND_DN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_dn_o/) |  |
-| [PR_EMS_AB_INBOUND_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_dn/) |  |
-| [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_newsfeed_type/) |  |
-| [PR_EMS_AB_INBOUND_ACCEPT_ALL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_accept_all/) |  |
-| [PR_EMS_AB_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled/) |  |
-| [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_preserve_internet_content/) |  |
-| [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_disable_deferred_commit/) |  |
-| [PR_EMS_AB_CLIENT_ACCESS_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_client_access_enabled/) |  |
-| [PR_EMS_AB_REQUIRE_SSL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_require_ssl/) |  |
-| [PR_EMS_AB_ANONYMOUS_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_anonymous_account/) |  |
-| [PR_EMS_AB_CERTIFICATE_CHAIN_V3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_chain_v3/) |  |
-| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list_v3/) |  |
-| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list_v1/) |  |
-| [PR_EMS_AB_CROSS_CERTIFICATE_CRL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cross_certificate_crl/) |  |
-| [PR_EMS_AB_SEND_EMAIL_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_send_email_message/) |  |
-| [PR_EMS_AB_ENABLE_COMPATIBILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enable_compatibility/) |  |
-| [PR_EMS_AB_SMIME_ALG_LIST_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_list_na/) |  |
-| [PR_EMS_AB_SMIME_ALG_LIST_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_list_other/) |  |
-| [PR_EMS_AB_SMIME_ALG_SELECTED_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_selected_na/) |  |
-| [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_selected_other/) |  |
-| [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_default_message_format/) |  |
-| [PR_EMS_AB_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_type/) |  |
-| [PR_EMS_AB_DO_OAB_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_do_oab_version/) |  |
-| [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_system_guid/) |  |
-| [PR_EMS_AB_VOICE_MAIL_USER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_user_id/) |  |
-| [PR_EMS_AB_VOICE_MAIL_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_password/) |  |
-| [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_recorded_name/) |  |
-| [PR_EMS_AB_VOICE_MAIL_GREETINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_greetings/) |  |
-| [PR_EMS_AB_VOICE_MAIL_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_flags/) |  |
-| [PR_EMS_AB_VOICE_MAIL_VOLUME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_volume/) |  |
-| [PR_EMS_AB_VOICE_MAIL_SPEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_speed/) |  |
-| [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_recording_length/) |  |
-| [PR_EMS_AB_DISPLAY_NAME_SUFFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_suffix/) |  |
-| [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_attribute_certificate/) |  |
-| [PR_EMS_AB_DELTA_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delta_revocation_list/) |  |
-| [PR_EMS_AB_SECURITY_POLICY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_security_policy/) |  |
-| [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_support_smime_signatures/) |  |
-| [PR_EMS_AB_DELEGATE_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delegate_user/) |  |
-| [PR_EMS_AB_LIST_PUBLIC_FOLDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_list_public_folders/) |  |
-| [PR_EMS_AB_LABELEDURI](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_labeleduri/) |  |
-| [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_return_exact_msg_size/) |  |
-| [PR_EMS_AB_GENERATION_QUALIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_generation_qualifier/) |  |
-| [PR_EMS_AB_HOUSE_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_house_identifier/) |  |
-| [PR_EMS_AB_SUPPORTED_ALGORITHMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supported_algorithms/) |  |
-| [PR_EMS_AB_DMD_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dmd_name/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_11/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_12/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_13/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_14/) |  |
-| [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_15/) |  |
-| [PR_EMS_AB_REPLICATED_OBJECT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replicated_object_version/) |  |
-| [PR_EMS_AB_MAIL_DROP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mail_drop/) |  |
-| [PR_EMS_AB_FORWARDING_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_forwarding_address/) |  |
-| [PR_EMS_AB_FORM_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_form_data/) |  |
-| [PR_EMS_AB_OWA_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owa_server/) |  |
-| [PR_EMS_AB_EMPLOYEE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_employee_number/) |  |
-| [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_telephone_personal_pager/) |  |
-| [PR_EMS_AB_EMPLOYEE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_employee_type/) |  |
-| [PR_EMS_AB_X509_CERT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x509_cert/) |  |
-| [PR_EMS_AB_PERSONAL_TITLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_personal_title/) |  |
-| [PR_EMS_AB_LANGUAGE_ISO639](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_language_iso639/) |  |
-| [PR_EMS_AB_OBJECT_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_guid/) |  |
-| [PR_EMS_AB_PHONETIC_GIVEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_given_name/) |  |
-| [PR_EMS_AB_PHONETIC_SURNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_surname/) |  |
-| [PR_EMS_AB_PHONETIC_DEPARTMENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_department_name/) |  |
-| [PR_EMS_AB_PHONETIC_COMPANY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_company_name/) |  |
-| [PR_EMS_AB_PHONETIC_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_display_name/) |  |
-| [PR_EMS_AB_DISPLAY_TYPE_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_type_ex/) |  |
-| [PR_EMS_AB_HAB_SHOW_IN_DEPARTMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_show_in_departments/) |  |
-| [PR_EMS_AB_ROOM_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_containers/) |  |
-| [PR_EMS_AB_HAB_DEPARTMENT_MEMBERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_department_members/) |  |
-| [PR_EMS_AB_HAB_ROOT_DEPARTMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_root_department/) |  |
-| [PR_EMS_AB_HAB_PARENT_DEPARTMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_parent_department/) |  |
-| [PR_EMS_AB_HAB_CHILD_DEPARTMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_child_departments/) |  |
-| [PR_EMS_AB_THUMBNAIL_PHOTO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_thumbnail_photo/) |  |
-| [PR_EMS_AB_ORG_UNIT_ROOT_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_org_unit_root_dn/) |  |
-| [PR_EMS_AB_DL_SENDER_HINT_TRANSLATIONS_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_sender_hint_translations_w/) |  |
-| [PR_EMS_AB_ENABLE_MODERATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enable_moderation/) |  |
-| [PR_EMS_AB_UM_SPOKEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_um_spoken_name/) |  |
-| [PR_EMS_AB_AUTH_ORIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig/) |  |
-| [PR_EMS_AB_UNAUTH_ORIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig/) |  |
-| [PR_EMS_AB_DL_MEM_SUBMIT_PERMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_submit_perms/) |  |
-| [PR_EMS_AB_DL_MEM_REJECT_PERMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms/) |  |
-| [PR_EMS_AB_HAB_IS_HIERARCHICAL_GROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_is_hierarchical_group/) |  |
-| [PR_EMS_AB_DL_TOTAL_MEMBER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_total_member_count/) |  |
-| [PR_EMS_AB_DL_EXTERNAL_MEMBER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_external_member_count/) |  |
-| [PR_EMS_AB_OTHER_RECIPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_other_recips/) |  |
-| [PR_EMS_AB_CHILD_RDNS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_child_rdns/) |  |
-| [PR_EMS_AB_HIERARCHY_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hierarchy_path/) |  |
-| [PR_EMS_AB_OBJECT_OID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_oid/) |  |
-| [PR_EMS_AB_IS_MASTER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_master/) |  |
-| [PR_EMS_AB_PARENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_parent_entryid/) |  |
-| [PR_EMS_AB_CONTAINERID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_containerid/) |  |
-| [PR_EMS_AB_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_server/) |  |
+| [PR_EMS_TEMPLATE_BLOB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_template_blob/) | The PR_EMS_TEMPLATE_BLOB MAPI property. |
+| [PR_ALTERNATE_RECIPIENT_ALLOWED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_alternate_recipient_allowed/) | The PR_ALTERNATE_RECIPIENT_ALLOWED MAPI property. |
+| [PR_AUTHORIZING_USERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_authorizing_users/) | The PR_AUTHORIZING_USERS MAPI property. |
+| [PR_AUTO_FORWARD_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_forward_comment/) | The PR_AUTO_FORWARD_COMMENT MAPI property. |
+| [PR_EMS_SCRIPT_BLOB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_script_blob/) | The PR_EMS_SCRIPT_BLOB MAPI property. |
+| [PR_AUTO_FORWARDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_forwarded/) | The PR_AUTO_FORWARDED MAPI property. |
+| [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_confidentiality_algorithm_id/) | The PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID MAPI property. |
+| [PR_CONTENT_CORRELATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_correlator/) | The PR_CONTENT_CORRELATOR MAPI property. |
+| [PR_CONTENT_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_identifier/) | The PR_CONTENT_IDENTIFIER MAPI property. |
+| [PR_CONTENT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_length/) | The PR_CONTENT_LENGTH MAPI property. |
+| [PR_CONTENT_RETURN_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_return_requested/) | The PR_CONTENT_RETURN_REQUESTED MAPI property. |
+| [PR_CONVERSATION_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_key/) | The PR_CONVERSATION_KEY MAPI property. |
+| [PR_CONVERSION_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_eits/) | The PR_CONVERSION_EITS MAPI property. |
+| [PR_CONVERSION_WITH_LOSS_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_with_loss_prohibited/) | The PR_CONVERSION_WITH_LOSS_PROHIBITED MAPI property. |
+| [PR_CONVERTED_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_converted_eits/) | The PR_CONVERTED_EITS MAPI property. |
+| [PR_DEFERRED_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_delivery_time/) | The PR_DEFERRED_DELIVERY_TIME MAPI property. |
+| [PR_DELIVER_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deliver_time/) | The PR_DELIVER_TIME MAPI property. |
+| [PR_DISCARD_REASON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_discard_reason/) | The PR_DISCARD_REASON MAPI property. |
+| [PR_DISCLOSURE_OF_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disclosure_of_recipients/) | The PR_DISCLOSURE_OF_RECIPIENTS MAPI property. |
+| [PR_DL_EXPANSION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_expansion_history/) | The PR_DL_EXPANSION_HISTORY MAPI property. |
+| [PR_DL_EXPANSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_expansion_prohibited/) | The PR_DL_EXPANSION_PROHIBITED MAPI property. |
+| [PR_EXPIRY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_time/) | The PR_EXPIRY_TIME MAPI property. |
+| [PR_IMPLICIT_CONVERSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_implicit_conversion_prohibited/) | The PR_IMPLICIT_CONVERSION_PROHIBITED MAPI property. |
+| [PR_IMPORTANCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_importance/) | The PR_IMPORTANCE MAPI property. |
+| [PR_IPM_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_id/) | The PR_IPM_ID MAPI property. |
+| [PR_LATEST_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_latest_delivery_time/) | The PR_LATEST_DELIVERY_TIME MAPI property. |
+| [PR_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_class/) | The PR_MESSAGE_CLASS MAPI property. |
+| [PR_MESSAGE_DELIVERY_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_delivery_id/) | The PR_MESSAGE_DELIVERY_ID MAPI property. |
+| [PR_MESSAGE_SECURITY_LABEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_security_label/) | The PR_MESSAGE_SECURITY_LABEL MAPI property. |
+| [PR_OBSOLETED_IPMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_obsoleted_ipms/) | The PR_OBSOLETED_IPMS MAPI property. |
+| [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recipient_name/) | The PR_ORIGINALLY_INTENDED_RECIPIENT_NAME MAPI property. |
+| [PR_ORIGINAL_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_eits/) | The PR_ORIGINAL_EITS MAPI property. |
+| [PR_ORIGINATOR_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_certificate/) | The PR_ORIGINATOR_CERTIFICATE MAPI property. |
+| [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_delivery_report_requested/) | The PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED MAPI property. |
+| [PR_ORIGINATOR_RETURN_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_return_address/) | The PR_ORIGINATOR_RETURN_ADDRESS MAPI property. |
+| [PR_PARENT_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_key/) | The PR_PARENT_KEY MAPI property. |
+| [PR_PRIORITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_priority/) | The PR_PRIORITY MAPI property. |
+| [PR_ORIGIN_CHECK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_origin_check/) | The PR_ORIGIN_CHECK MAPI property. |
+| [PR_PROOF_OF_SUBMISSION_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_submission_requested/) | The PR_PROOF_OF_SUBMISSION_REQUESTED MAPI property. |
+| [PR_READ_RECEIPT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_requested/) | The PR_READ_RECEIPT_REQUESTED MAPI property. |
+| [PR_RECEIPT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_receipt_time/) | The PR_RECEIPT_TIME MAPI property. |
+| [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_reassignment_prohibited/) | The PR_RECIPIENT_REASSIGNMENT_PROHIBITED MAPI property. |
+| [PR_REDIRECTION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_redirection_history/) | The PR_REDIRECTION_HISTORY MAPI property. |
+| [PR_RELATED_IPMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_related_ipms/) | The PR_RELATED_IPMS MAPI property. |
+| [PR_ORIGINAL_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sensitivity/) | The PR_ORIGINAL_SENSITIVITY MAPI property. |
+| [PR_LANGUAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_languages/) | The PR_LANGUAGES MAPI property. |
+| [PR_REPLY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_time/) | The PR_REPLY_TIME MAPI property. |
+| [PR_REPORT_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_tag/) | The PR_REPORT_TAG MAPI property. |
+| [PR_REPORT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_time/) | The PR_REPORT_TIME MAPI property. |
+| [PR_RETURNED_IPM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_returned_ipm/) | The PR_RETURNED_IPM MAPI property. |
+| [PR_SECURITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_security/) | The PR_SECURITY MAPI property. |
+| [PR_INCOMPLETE_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_incomplete_copy/) | The PR_INCOMPLETE_COPY MAPI property. |
+| [PR_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sensitivity/) | The PR_SENSITIVITY MAPI property. |
+| [PR_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject/) | The PR_SUBJECT MAPI property. |
+| [PR_SUBJECT_IPM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_ipm/) | The PR_SUBJECT_IPM MAPI property. |
+| [PR_CLIENT_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_client_submit_time/) | The PR_CLIENT_SUBMIT_TIME MAPI property. |
+| [PR_REPORT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_name/) | The PR_REPORT_NAME MAPI property. |
+| [PR_SENT_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_search_key/) | The PR_SENT_REPRESENTING_SEARCH_KEY MAPI property. |
+| [PR_X400_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_content_type/) | The PR_X400_CONTENT_TYPE MAPI property. |
+| [PR_SUBJECT_PREFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_prefix/) | The PR_SUBJECT_PREFIX MAPI property. |
+| [PR_NON_RECEIPT_REASON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_receipt_reason/) | The PR_NON_RECEIPT_REASON MAPI property. |
+| [PR_RECEIVED_BY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_entryid/) | The PR_RECEIVED_BY_ENTRYID MAPI property. |
+| [PR_RECEIVED_BY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_name/) | The PR_RECEIVED_BY_NAME MAPI property. |
+| [PR_SENT_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_entryid/) | The PR_SENT_REPRESENTING_ENTRYID MAPI property. |
+| [PR_SENT_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_name/) | The PR_SENT_REPRESENTING_NAME MAPI property. |
+| [PR_RCVD_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_entryid/) | The PR_RCVD_REPRESENTING_ENTRYID MAPI property. |
+| [PR_RCVD_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_name/) | The PR_RCVD_REPRESENTING_NAME MAPI property. |
+| [PR_REPORT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_entryid/) | The PR_REPORT_ENTRYID MAPI property. |
+| [PR_READ_RECEIPT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_entryid/) | The PR_READ_RECEIPT_ENTRYID MAPI property. |
+| [PR_MESSAGE_SUBMISSION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_submission_id/) | The PR_MESSAGE_SUBMISSION_ID MAPI property. |
+| [PR_PROVIDER_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_submit_time/) | The PR_PROVIDER_SUBMIT_TIME MAPI property. |
+| [PR_ORIGINAL_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_subject/) | The PR_ORIGINAL_SUBJECT MAPI property. |
+| [PR_DISC_VAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disc_val/) | The PR_DISC_VAL MAPI property. |
+| [PR_ORIG_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_orig_message_class/) | The PR_ORIG_MESSAGE_CLASS MAPI property. |
+| [PR_ORIGINAL_AUTHOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_entryid/) | The PR_ORIGINAL_AUTHOR_ENTRYID MAPI property. |
+| [PR_ORIGINAL_AUTHOR_NAME_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_name_w/) | The PR_ORIGINAL_AUTHOR_NAME_W MAPI property. |
+| [PR_ORIGINAL_SUBMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_submit_time/) | The PR_ORIGINAL_SUBMIT_TIME MAPI property. |
+| [PR_REPLY_RECIPIENT_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_entries/) | The PR_REPLY_RECIPIENT_ENTRIES MAPI property. |
+| [PR_REPLY_RECIPIENT_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_names/) | The PR_REPLY_RECIPIENT_NAMES MAPI property. |
+| [PR_RECEIVED_BY_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_search_key/) | The PR_RECEIVED_BY_SEARCH_KEY MAPI property. |
+| [PR_RCVD_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_search_key/) | The PR_RCVD_REPRESENTING_SEARCH_KEY MAPI property. |
+| [PR_READ_RECEIPT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read_receipt_search_key/) | The PR_READ_RECEIPT_SEARCH_KEY MAPI property. |
+| [PR_REPORT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_search_key/) | The PR_REPORT_SEARCH_KEY MAPI property. |
+| [PR_ORIGINAL_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_delivery_time/) | The PR_ORIGINAL_DELIVERY_TIME MAPI property. |
+| [PR_ORIGINAL_AUTHOR_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_search_key/) | The PR_ORIGINAL_AUTHOR_SEARCH_KEY MAPI property. |
+| [PR_MESSAGE_TO_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_to_me/) | The PR_MESSAGE_TO_ME MAPI property. |
+| [PR_MESSAGE_CC_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_cc_me/) | The PR_MESSAGE_CC_ME MAPI property. |
+| [PR_MESSAGE_RECIP_ME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_recip_me/) | The PR_MESSAGE_RECIP_ME MAPI property. |
+| [PR_ORIGINAL_SENDER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_name/) | The PR_ORIGINAL_SENDER_NAME MAPI property. |
+| [PR_ORIGINAL_SENDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_entryid/) | The PR_ORIGINAL_SENDER_ENTRYID MAPI property. |
+| [PR_ORIGINAL_SENDER_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_search_key/) | The PR_ORIGINAL_SENDER_SEARCH_KEY MAPI property. |
+| [PR_ORIGINAL_SENT_REPRESENTING_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_name/) | The PR_ORIGINAL_SENT_REPRESENTING_NAME MAPI property. |
+| [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_entryid/) | The PR_ORIGINAL_SENT_REPRESENTING_ENTRYID MAPI property. |
+| [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_search_key/) | The PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY MAPI property. |
+| [PR_START_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_start_date/) | The PR_START_DATE MAPI property. |
+| [PR_END_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_end_date/) | The PR_END_DATE MAPI property. |
+| [PR_OWNER_APPT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owner_appt_id/) | The PR_OWNER_APPT_ID MAPI property. |
+| [PR_RESPONSE_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_response_requested/) | The PR_RESPONSE_REQUESTED MAPI property. |
+| [PR_SENT_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_addrtype/) | The PR_SENT_REPRESENTING_ADDRTYPE MAPI property. |
+| [PR_SENT_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_email_address/) | The PR_SENT_REPRESENTING_EMAIL_ADDRESS MAPI property. |
+| [PR_ORIGINAL_SENDER_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_addrtype/) | The PR_ORIGINAL_SENDER_ADDRTYPE MAPI property. |
+| [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sender_email_address/) | The PR_ORIGINAL_SENDER_EMAIL_ADDRESS MAPI property. |
+| [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_addrtype/) | The PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE MAPI property. |
+| [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_sent_representing_email_address/) | The PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS MAPI property. |
+| [PR_CONVERSATION_TOPIC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_topic/) | The PR_CONVERSATION_TOPIC MAPI property. |
+| [PR_CONVERSATION_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_index/) | The PR_CONVERSATION_INDEX MAPI property. |
+| [PR_ORIGINAL_DISPLAY_BCC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_bcc/) | The PR_ORIGINAL_DISPLAY_BCC MAPI property. |
+| [PR_ORIGINAL_DISPLAY_CC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_cc/) | The PR_ORIGINAL_DISPLAY_CC MAPI property. |
+| [PR_ORIGINAL_DISPLAY_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_to/) | The PR_ORIGINAL_DISPLAY_TO MAPI property. |
+| [PR_RECEIVED_BY_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_addrtype/) | The PR_RECEIVED_BY_ADDRTYPE MAPI property. |
+| [PR_RECEIVED_BY_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_received_by_email_address/) | The PR_RECEIVED_BY_EMAIL_ADDRESS MAPI property. |
+| [PR_RCVD_REPRESENTING_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_addrtype/) | The PR_RCVD_REPRESENTING_ADDRTYPE MAPI property. |
+| [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rcvd_representing_email_address/) | The PR_RCVD_REPRESENTING_EMAIL_ADDRESS MAPI property. |
+| [PR_ORIGINAL_AUTHOR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_addrtype/) | The PR_ORIGINAL_AUTHOR_ADDRTYPE MAPI property. |
+| [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_email_address/) | The PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS MAPI property. |
+| [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_addrtype/) | The PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE MAPI property. |
+| [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_email_address/) | The PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS MAPI property. |
+| [PR_TRANSPORT_MESSAGE_HEADERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_message_headers/) | The PR_TRANSPORT_MESSAGE_HEADERS MAPI property. |
+| [PR_DELEGATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegation/) | The PR_DELEGATION MAPI property. |
+| [PR_TNEF_CORRELATION_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_tnef_correlation_key/) | The PR_TNEF_CORRELATION_KEY MAPI property. |
+| [PR_REPORT_DISPOSITION_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_disposition_w/) | The PR_REPORT_DISPOSITION_W MAPI property. |
+| [PR_REPORT_DISPOSITION_MODE_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_disposition_mode_w/) | The PR_REPORT_DISPOSITION_MODE_W MAPI property. |
+| [PR_EMS_AB_ROOM_CAPACITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_capacity/) | The PR_EMS_AB_ROOM_CAPACITY MAPI property. |
+| [PR_EMS_AB_ROOM_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_description/) | The PR_EMS_AB_ROOM_DESCRIPTION MAPI property. |
+| [PR_CONTENT_INTEGRITY_CHECK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_integrity_check/) | The PR_CONTENT_INTEGRITY_CHECK MAPI property. |
+| [PR_EXPLICIT_CONVERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_explicit_conversion/) | The PR_EXPLICIT_CONVERSION MAPI property. |
+| [PR_IPM_RETURN_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_return_requested/) | The PR_IPM_RETURN_REQUESTED MAPI property. |
+| [PR_MESSAGE_TOKEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_token/) | The PR_MESSAGE_TOKEN MAPI property. |
+| [PR_NDR_REASON_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_reason_code/) | The PR_NDR_REASON_CODE MAPI property. |
+| [PR_NDR_DIAG_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_diag_code/) | The PR_NDR_DIAG_CODE MAPI property. |
+| [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_receipt_notification_requested/) | The PR_NON_RECEIPT_NOTIFICATION_REQUESTED MAPI property. |
+| [PR_DELIVERY_POINT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delivery_point/) | The PR_DELIVERY_POINT MAPI property. |
+| [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_non_delivery_report_requested/) | The PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED MAPI property. |
+| [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_requested_alternate_recipient/) | The PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT MAPI property. |
+| [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_bureau_fax_delivery/) | The PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY MAPI property. |
+| [PR_PHYSICAL_DELIVERY_MODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_mode/) | The PR_PHYSICAL_DELIVERY_MODE MAPI property. |
+| [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_delivery_report_request/) | The PR_PHYSICAL_DELIVERY_REPORT_REQUEST MAPI property. |
+| [PR_PHYSICAL_FORWARDING_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_address/) | The PR_PHYSICAL_FORWARDING_ADDRESS MAPI property. |
+| [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_address_requested/) | The PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED MAPI property. |
+| [PR_PHYSICAL_FORWARDING_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_forwarding_prohibited/) | The PR_PHYSICAL_FORWARDING_PROHIBITED MAPI property. |
+| [PR_PHYSICAL_RENDITION_ATTRIBUTES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_physical_rendition_attributes/) | The PR_PHYSICAL_RENDITION_ATTRIBUTES MAPI property. |
+| [PR_PROOF_OF_DELIVERY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_delivery/) | The PR_PROOF_OF_DELIVERY MAPI property. |
+| [PR_PROOF_OF_DELIVERY_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_delivery_requested/) | The PR_PROOF_OF_DELIVERY_REQUESTED MAPI property. |
+| [PR_RECIPIENT_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_certificate/) | The PR_RECIPIENT_CERTIFICATE MAPI property. |
+| [PR_RECIPIENT_NUMBER_FOR_ADVICE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_number_for_advice/) | The PR_RECIPIENT_NUMBER_FOR_ADVICE MAPI property. |
+| [PR_RECIPIENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_type/) | The PR_RECIPIENT_TYPE MAPI property. |
+| [PR_REGISTERED_MAIL_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_registered_mail_type/) | The PR_REGISTERED_MAIL_TYPE MAPI property. |
+| [PR_REPLY_REQUESTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_requested/) | The PR_REPLY_REQUESTED MAPI property. |
+| [PR_REQUESTED_DELIVERY_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_requested_delivery_method/) | The PR_REQUESTED_DELIVERY_METHOD MAPI property. |
+| [PR_SENDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_entryid/) | The PR_SENDER_ENTRYID MAPI property. |
+| [PR_SENDER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_name/) | The PR_SENDER_NAME MAPI property. |
+| [PR_SUPPLEMENTARY_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_supplementary_info/) | The PR_SUPPLEMENTARY_INFO MAPI property. |
+| [PR_TYPE_OF_MTS_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_type_of_mts_user/) | The PR_TYPE_OF_MTS_USER MAPI property. |
+| [PR_SENDER_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_search_key/) | The PR_SENDER_SEARCH_KEY MAPI property. |
+| [PR_SENDER_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_addrtype/) | The PR_SENDER_ADDRTYPE MAPI property. |
+| [PR_SENDER_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_email_address/) | The PR_SENDER_EMAIL_ADDRESS MAPI property. |
+| [PR_NDR_STATUS_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ndr_status_code/) | The PR_NDR_STATUS_CODE MAPI property. |
+| [PR_DSN_REMOTE_MTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dsn_remote_mta/) | The PR_DSN_REMOTE_MTA MAPI property. |
+| [PR_CURRENT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_current_version/) | The PR_CURRENT_VERSION MAPI property. |
+| [PR_DELETE_AFTER_SUBMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delete_after_submit/) | The PR_DELETE_AFTER_SUBMIT MAPI property. |
+| [PR_DISPLAY_BCC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_bcc/) | The PR_DISPLAY_BCC MAPI property. |
+| [PR_DISPLAY_CC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_cc/) | The PR_DISPLAY_CC MAPI property. |
+| [PR_DISPLAY_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_to/) | The PR_DISPLAY_TO MAPI property. |
+| [PR_PARENT_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_display/) | The PR_PARENT_DISPLAY MAPI property. |
+| [PR_MESSAGE_DELIVERY_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_delivery_time/) | The PR_MESSAGE_DELIVERY_TIME MAPI property. |
+| [PR_MESSAGE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_flags/) | The PR_MESSAGE_FLAGS MAPI property. |
+| [PR_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_size/) | The PR_MESSAGE_SIZE MAPI property. |
+| [PR_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_size_extended/) | The PR_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_PARENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_entryid/) | The PR_PARENT_ENTRYID MAPI property. |
+| [PR_SENTMAIL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sentmail_entryid/) | The PR_SENTMAIL_ENTRYID MAPI property. |
+| [PR_CORRELATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_correlate/) | The PR_CORRELATE MAPI property. |
+| [PR_CORRELATE_MTSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_correlate_mtsid/) | The PR_CORRELATE_MTSID MAPI property. |
+| [PR_DISCRETE_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_discrete_values/) | The PR_DISCRETE_VALUES MAPI property. |
+| [PR_RESPONSIBILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_responsibility/) | The PR_RESPONSIBILITY MAPI property. |
+| [PR_SPOOLER_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_spooler_status/) | The PR_SPOOLER_STATUS MAPI property. |
+| [PR_TRANSPORT_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_status/) | The PR_TRANSPORT_STATUS MAPI property. |
+| [PR_MESSAGE_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_recipients/) | The PR_MESSAGE_RECIPIENTS MAPI property. |
+| [PR_MESSAGE_ATTACHMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_attachments/) | The PR_MESSAGE_ATTACHMENTS MAPI property. |
+| [PR_SUBMIT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_submit_flags/) | The PR_SUBMIT_FLAGS MAPI property. |
+| [PR_RECIPIENT_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_status/) | The PR_RECIPIENT_STATUS MAPI property. |
+| [PR_TRANSPORT_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_key/) | The PR_TRANSPORT_KEY MAPI property. |
+| [PR_MSG_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_status/) | The PR_MSG_STATUS MAPI property. |
+| [PR_MESSAGE_DOWNLOAD_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_download_time/) | The PR_MESSAGE_DOWNLOAD_TIME MAPI property. |
+| [PR_CREATION_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creation_version/) | The PR_CREATION_VERSION MAPI property. |
+| [PR_MODIFY_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_modify_version/) | The PR_MODIFY_VERSION MAPI property. |
+| [PR_HASATTACH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hasattach/) | The PR_HASATTACH MAPI property. |
+| [PR_BODY_CRC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_crc/) | The PR_BODY_CRC MAPI property. |
+| [PR_NORMALIZED_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normalized_subject/) | The PR_NORMALIZED_SUBJECT MAPI property. |
+| [PR_RTF_IN_SYNC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_in_sync/) | The PR_RTF_IN_SYNC MAPI property. |
+| [PR_ATTACH_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_size/) | The PR_ATTACH_SIZE MAPI property. |
+| [PR_ATTACH_NUM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_num/) | The PR_ATTACH_NUM MAPI property. |
+| [PR_PREPROCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preprocess/) | The PR_PREPROCESS MAPI property. |
+| [PR_INTERNET_ARTICLE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_article_number/) | The PR_INTERNET_ARTICLE_NUMBER MAPI property. |
+| [PR_NEWSGROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_name/) | The PR_NEWSGROUP_NAME MAPI property. |
+| [PR_ORIGINATING_MTA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originating_mta_certificate/) | The PR_ORIGINATING_MTA_CERTIFICATE MAPI property. |
+| [PR_PROOF_OF_SUBMISSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_proof_of_submission/) | The PR_PROOF_OF_SUBMISSION MAPI property. |
+| [PR_PRIMARY_SEND_ACCT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_send_acct/) | The PR_PRIMARY_SEND_ACCT MAPI property. |
+| [PR_NEXT_SEND_ACCT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_next_send_acct/) | The PR_NEXT_SEND_ACCT MAPI property. |
+| [PR_TODO_ITEM_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_todo_item_flags/) | The PR_TODO_ITEM_FLAGS MAPI property. |
+| [PR_SWAPPED_TODO_STORE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_swapped_todo_store/) | The PR_SWAPPED_TODO_STORE MAPI property. |
+| [PR_SWAPPED_TODO_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_swapped_todo_data/) | The PR_SWAPPED_TODO_DATA MAPI property. |
+| [PR_READ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_read/) | The PR_READ MAPI property. |
+| [PR_NT_SECURITY_DESCRIPTOR_AS_XML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nt_security_descriptor_as_xml/) | The PR_NT_SECURITY_DESCRIPTOR_AS_XML MAPI property. |
+| [PR_TRUST_SENDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_trust_sender/) | The PR_TRUST_SENDER MAPI property. |
+| [PR_EXTENDED_RULE_MSG_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_msg_actions/) | The PR_EXTENDED_RULE_MSG_ACTIONS MAPI property. |
+| [PR_EXTENDED_RULE_MSG_CONDITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_msg_condition/) | The PR_EXTENDED_RULE_MSG_CONDITION MAPI property. |
+| [PR_EXTENDED_RULE_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_rule_size_limit/) | The PR_EXTENDED_RULE_SIZE_LIMIT MAPI property. |
+| [PR_ACCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_access/) | The PR_ACCESS MAPI property. |
+| [PR_ROW_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_row_type/) | The PR_ROW_TYPE MAPI property. |
+| [PR_INSTANCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_instance_key/) | The PR_INSTANCE_KEY MAPI property. |
+| [PR_ACCESS_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_access_level/) | The PR_ACCESS_LEVEL MAPI property. |
+| [PR_MAPPING_SIGNATURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mapping_signature/) | The PR_MAPPING_SIGNATURE MAPI property. |
+| [PR_RECORD_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_record_key/) | The PR_RECORD_KEY MAPI property. |
+| [PR_STORE_RECORD_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_record_key/) | The PR_STORE_RECORD_KEY MAPI property. |
+| [PR_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_entryid/) | The PR_STORE_ENTRYID MAPI property. |
+| [PR_MINI_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mini_icon/) | The PR_MINI_ICON MAPI property. |
+| [PR_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_icon/) | The PR_ICON MAPI property. |
+| [PR_OBJECT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_object_type/) | The PR_OBJECT_TYPE MAPI property. |
+| [PR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_entryid/) | The PR_ENTRYID MAPI property. |
+| [PR_BODY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body/) | The PR_BODY MAPI property. |
+| [PR_REPORT_TEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_text/) | The PR_REPORT_TEXT MAPI property. |
+| [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_and_dl_expansion_history/) | The PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY MAPI property. |
+| [PR_REPORTING_DL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reporting_dl_name/) | The PR_REPORTING_DL_NAME MAPI property. |
+| [PR_REPORTING_MTA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reporting_mta_certificate/) | The PR_REPORTING_MTA_CERTIFICATE MAPI property. |
+| [PR_RTF_SYNC_BODY_CRC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_crc/) | The PR_RTF_SYNC_BODY_CRC MAPI property. |
+| [PR_RTF_SYNC_BODY_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_count/) | The PR_RTF_SYNC_BODY_COUNT MAPI property. |
+| [PR_RTF_SYNC_BODY_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_tag/) | The PR_RTF_SYNC_BODY_TAG MAPI property. |
+| [PR_RTF_COMPRESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_compressed/) | The PR_RTF_COMPRESSED MAPI property. |
+| [PR_RTF_SYNC_PREFIX_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_prefix_count/) | The PR_RTF_SYNC_PREFIX_COUNT MAPI property. |
+| [PR_RTF_SYNC_TRAILING_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_trailing_count/) | The PR_RTF_SYNC_TRAILING_COUNT MAPI property. |
+| [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originally_intended_recip_entryid/) | The PR_ORIGINALLY_INTENDED_RECIP_ENTRYID MAPI property. |
+| [PR_BODY_HTML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_html/) | The PR_BODY_HTML MAPI property. |
+| [PR_HTML](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_html/) | The PR_HTML MAPI property. |
+| [PR_BODY_CONTENT_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_content_location/) | The PR_BODY_CONTENT_LOCATION MAPI property. |
+| [PR_BODY_CONTENT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_body_content_id/) | The PR_BODY_CONTENT_ID MAPI property. |
+| [PR_NATIVE_BODY_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_native_body_info/) | The PR_NATIVE_BODY_INFO MAPI property. |
+| [PR_INTERNET_APPROVED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_approved/) | The PR_INTERNET_APPROVED MAPI property. |
+| [PR_INTERNET_CONTROL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_control/) | The PR_INTERNET_CONTROL MAPI property. |
+| [PR_INTERNET_DISTRIBUTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_distribution/) | The PR_INTERNET_DISTRIBUTION MAPI property. |
+| [PR_INTERNET_FOLLOWUP_TO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_followup_to/) | The PR_INTERNET_FOLLOWUP_TO MAPI property. |
+| [PR_INTERNET_LINES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_lines/) | The PR_INTERNET_LINES MAPI property. |
+| [PR_INTERNET_MESSAGE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_message_id/) | The PR_INTERNET_MESSAGE_ID MAPI property. |
+| [PR_INTERNET_NEWSGROUPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_newsgroups/) | The PR_INTERNET_NEWSGROUPS MAPI property. |
+| [PR_INTERNET_ORGANIZATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_organization/) | The PR_INTERNET_ORGANIZATION MAPI property. |
+| [PR_INTERNET_NNTP_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_nntp_path/) | The PR_INTERNET_NNTP_PATH MAPI property. |
+| [PR_INTERNET_REFERENCES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_references/) | The PR_INTERNET_REFERENCES MAPI property. |
+| [PR_SUPERSEDES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_supersedes/) | The PR_SUPERSEDES MAPI property. |
+| [PR_POST_FOLDER_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_folder_entries/) | The PR_POST_FOLDER_ENTRIES MAPI property. |
+| [PR_POST_FOLDER_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_folder_names/) | The PR_POST_FOLDER_NAMES MAPI property. |
+| [PR_POST_REPLY_FOLDER_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_folder_entries/) | The PR_POST_REPLY_FOLDER_ENTRIES MAPI property. |
+| [PR_POST_REPLY_FOLDER_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_folder_names/) | The PR_POST_REPLY_FOLDER_NAMES MAPI property. |
+| [PR_POST_REPLY_DENIED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_reply_denied/) | The PR_POST_REPLY_DENIED MAPI property. |
+| [PR_NNTP_XREF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_xref/) | The PR_NNTP_XREF MAPI property. |
+| [PR_INTERNET_PRECEDENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_precedence/) | The PR_INTERNET_PRECEDENCE MAPI property. |
+| [PR_IN_REPLY_TO_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_reply_to_id/) | The PR_IN_REPLY_TO_ID MAPI property. |
+| [PR_LIST_HELP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_help/) | The PR_LIST_HELP MAPI property. |
+| [PR_LIST_SUBSCRIBE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_subscribe/) | The PR_LIST_SUBSCRIBE MAPI property. |
+| [PR_LIST_UNSUBSCRIBE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_list_unsubscribe/) | The PR_LIST_UNSUBSCRIBE MAPI property. |
+| [PR_ICON_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_icon_index/) | The PR_ICON_INDEX MAPI property. |
+| [PR_LAST_VERB_EXECUTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_verb_executed/) | The PR_LAST_VERB_EXECUTED MAPI property. |
+| [PR_LAST_VERB_EXECUTION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_verb_execution_time/) | The PR_LAST_VERB_EXECUTION_TIME MAPI property. |
+| [PR_FLAG_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flag_status/) | The PR_FLAG_STATUS MAPI property. |
+| [PR_FLAG_COMPLETE_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flag_complete_time/) | The PR_FLAG_COMPLETE_TIME MAPI property. |
+| [PR_FOLLOWUP_ICON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_followup_icon/) | The PR_FOLLOWUP_ICON MAPI property. |
+| [PR_BLOCK_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_block_status/) | The PR_BLOCK_STATUS MAPI property. |
+| [PR_CDO_RECURRENCEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_cdo_recurrenceid/) | The PR_CDO_RECURRENCEID MAPI property. |
+| [PR_OWA_URL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owa_url/) | The PR_OWA_URL MAPI property. |
+| [PR_DISABLE_FULL_FIDELITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disable_full_fidelity/) | The PR_DISABLE_FULL_FIDELITY MAPI property. |
+| [PR_ATTR_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attr_hidden/) | The PR_ATTR_HIDDEN MAPI property. |
+| [PR_ATTR_READONLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attr_readonly/) | The PR_ATTR_READONLY MAPI property. |
+| [PR_P1_CONTENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_p1_content/) | The PR_P1_CONTENT MAPI property. |
+| [PR_P1_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_p1_content_type/) | The PR_P1_CONTENT_TYPE MAPI property. |
+| [PR_ROWID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rowid/) | The PR_ROWID MAPI property. |
+| [PR_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_name/) | The PR_DISPLAY_NAME MAPI property. |
+| [PR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_addrtype/) | The PR_ADDRTYPE MAPI property. |
+| [PR_EMAIL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_email_address/) | The PR_EMAIL_ADDRESS MAPI property. |
+| [PR_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_comment/) | The PR_COMMENT MAPI property. |
+| [PR_DEPTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_depth/) | The PR_DEPTH MAPI property. |
+| [PR_PROVIDER_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_display/) | The PR_PROVIDER_DISPLAY MAPI property. |
+| [PR_CREATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creation_time/) | The PR_CREATION_TIME MAPI property. |
+| [PR_LAST_MODIFICATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modification_time/) | The PR_LAST_MODIFICATION_TIME MAPI property. |
+| [PR_RESOURCE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_flags/) | The PR_RESOURCE_FLAGS MAPI property. |
+| [PR_PROVIDER_DLL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_dll_name/) | The PR_PROVIDER_DLL_NAME MAPI property. |
+| [PR_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_search_key/) | The PR_SEARCH_KEY MAPI property. |
+| [PR_PROVIDER_UID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_uid/) | The PR_PROVIDER_UID MAPI property. |
+| [PR_PROVIDER_ORDINAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_provider_ordinal/) | The PR_PROVIDER_ORDINAL MAPI property. |
+| [PR_TARGET_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_target_entryid/) | The PR_TARGET_ENTRYID MAPI property. |
+| [PR_CONVERSATION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_id/) | The PR_CONVERSATION_ID MAPI property. |
+| [PR_CONVERSATION_INDEX_TRACKING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversation_index_tracking/) | The PR_CONVERSATION_INDEX_TRACKING MAPI property. |
+| [PR_ARCHIVE_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_tag/) | The PR_ARCHIVE_TAG MAPI property. |
+| [PR_POLICY_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_policy_tag/) | The PR_POLICY_TAG MAPI property. |
+| [PR_RETENTION_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_period/) | The PR_RETENTION_PERIOD MAPI property. |
+| [PR_START_DATE_ETC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_start_date_etc/) | The PR_START_DATE_ETC MAPI property. |
+| [PR_RETENTION_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_date/) | The PR_RETENTION_DATE MAPI property. |
+| [PR_RETENTION_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_flags/) | The PR_RETENTION_FLAGS MAPI property. |
+| [PR_ARCHIVE_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_period/) | The PR_ARCHIVE_PERIOD MAPI property. |
+| [PR_ARCHIVE_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_archive_date/) | The PR_ARCHIVE_DATE MAPI property. |
+| [PR_FORM_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_version/) | The PR_FORM_VERSION MAPI property. |
+| [PR_FORM_CLSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_clsid/) | The PR_FORM_CLSID MAPI property. |
+| [PR_FORM_CONTACT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_contact_name/) | The PR_FORM_CONTACT_NAME MAPI property. |
+| [PR_FORM_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_category/) | The PR_FORM_CATEGORY MAPI property. |
+| [PR_FORM_CATEGORY_SUB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_category_sub/) | The PR_FORM_CATEGORY_SUB MAPI property. |
+| [PR_FORM_HOST_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_host_map/) | The PR_FORM_HOST_MAP MAPI property. |
+| [PR_FORM_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_hidden/) | The PR_FORM_HIDDEN MAPI property. |
+| [PR_FORM_DESIGNER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_designer_name/) | The PR_FORM_DESIGNER_NAME MAPI property. |
+| [PR_FORM_DESIGNER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_designer_guid/) | The PR_FORM_DESIGNER_GUID MAPI property. |
+| [PR_FORM_MESSAGE_BEHAVIOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_form_message_behavior/) | The PR_FORM_MESSAGE_BEHAVIOR MAPI property. |
+| [PR_DEFAULT_STORE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_store/) | The PR_DEFAULT_STORE MAPI property. |
+| [PR_STORE_SUPPORT_MASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_support_mask/) | The PR_STORE_SUPPORT_MASK MAPI property. |
+| [PR_STORE_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_state/) | The PR_STORE_STATE MAPI property. |
+| [PR_IPM_SUBTREE_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_subtree_search_key/) | The PR_IPM_SUBTREE_SEARCH_KEY MAPI property. |
+| [PR_IPM_OUTBOX_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_outbox_search_key/) | The PR_IPM_OUTBOX_SEARCH_KEY MAPI property. |
+| [PR_IPM_WASTEBASKET_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_wastebasket_search_key/) | The PR_IPM_WASTEBASKET_SEARCH_KEY MAPI property. |
+| [PR_IPM_SENTMAIL_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_sentmail_search_key/) | The PR_IPM_SENTMAIL_SEARCH_KEY MAPI property. |
+| [PR_MDB_PROVIDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mdb_provider/) | The PR_MDB_PROVIDER MAPI property. |
+| [PR_RECEIVE_FOLDER_SETTINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_receive_folder_settings/) | The PR_RECEIVE_FOLDER_SETTINGS MAPI property. |
+| [PR_VALID_FOLDER_MASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_valid_folder_mask/) | The PR_VALID_FOLDER_MASK MAPI property. |
+| [PR_IPM_SUBTREE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_subtree_entryid/) | The PR_IPM_SUBTREE_ENTRYID MAPI property. |
+| [PR_IPM_OUTBOX_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_outbox_entryid/) | The PR_IPM_OUTBOX_ENTRYID MAPI property. |
+| [PR_IPM_WASTEBASKET_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_wastebasket_entryid/) | The PR_IPM_WASTEBASKET_ENTRYID MAPI property. |
+| [PR_IPM_SENTMAIL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_sentmail_entryid/) | The PR_IPM_SENTMAIL_ENTRYID MAPI property. |
+| [PR_VIEWS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_views_entryid/) | The PR_VIEWS_ENTRYID MAPI property. |
+| [PR_COMMON_VIEWS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_common_views_entryid/) | The PR_COMMON_VIEWS_ENTRYID MAPI property. |
+| [PR_FINDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_finder_entryid/) | The PR_FINDER_ENTRYID MAPI property. |
+| [PR_CONTAINER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_flags/) | The PR_CONTAINER_FLAGS MAPI property. |
+| [PR_FOLDER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_type/) | The PR_FOLDER_TYPE MAPI property. |
+| [PR_CONTENT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_count/) | The PR_CONTENT_COUNT MAPI property. |
+| [PR_CONTENT_UNREAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_unread/) | The PR_CONTENT_UNREAD MAPI property. |
+| [PR_CREATE_TEMPLATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_create_templates/) | The PR_CREATE_TEMPLATES MAPI property. |
+| [PR_DETAILS_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_details_table/) | The PR_DETAILS_TABLE MAPI property. |
+| [PR_SEARCH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_search/) | The PR_SEARCH MAPI property. |
+| [PR_SELECTABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_selectable/) | The PR_SELECTABLE MAPI property. |
+| [PR_SUBFOLDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subfolders/) | The PR_SUBFOLDERS MAPI property. |
+| [PR_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status/) | The PR_STATUS MAPI property. |
+| [PR_ANR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_anr/) | The PR_ANR MAPI property. |
+| [PR_CONTENTS_SORT_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contents_sort_order/) | The PR_CONTENTS_SORT_ORDER MAPI property. |
+| [PR_CONTAINER_HIERARCHY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_hierarchy/) | The PR_CONTAINER_HIERARCHY MAPI property. |
+| [PR_CONTAINER_CONTENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_contents/) | The PR_CONTAINER_CONTENTS MAPI property. |
+| [PR_FOLDER_ASSOCIATED_CONTENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_associated_contents/) | The PR_FOLDER_ASSOCIATED_CONTENTS MAPI property. |
+| [PR_DEF_CREATE_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_create_dl/) | The PR_DEF_CREATE_DL MAPI property. |
+| [PR_DEF_CREATE_MAILUSER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_create_mailuser/) | The PR_DEF_CREATE_MAILUSER MAPI property. |
+| [PR_CONTAINER_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_class/) | The PR_CONTAINER_CLASS MAPI property. |
+| [PR_CONTAINER_MODIFY_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_container_modify_version/) | The PR_CONTAINER_MODIFY_VERSION MAPI property. |
+| [PR_AB_PROVIDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_provider_id/) | The PR_AB_PROVIDER_ID MAPI property. |
+| [PR_DEFAULT_VIEW_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_view_entryid/) | The PR_DEFAULT_VIEW_ENTRYID MAPI property. |
+| [PR_ASSOC_CONTENT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_content_count/) | The PR_ASSOC_CONTENT_COUNT MAPI property. |
+| [PR_IPM_APPOINTMENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_appointment_entryid/) | The PR_IPM_APPOINTMENT_ENTRYID MAPI property. |
+| [PR_IPM_CONTACT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_contact_entryid/) | The PR_IPM_CONTACT_ENTRYID MAPI property. |
+| [PR_IPM_JOURNAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_journal_entryid/) | The PR_IPM_JOURNAL_ENTRYID MAPI property. |
+| [PR_IPM_NOTE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_note_entryid/) | The PR_IPM_NOTE_ENTRYID MAPI property. |
+| [PR_IPM_TASK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_task_entryid/) | The PR_IPM_TASK_ENTRYID MAPI property. |
+| [PR_REM_ONLINE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rem_online_entryid/) | The PR_REM_ONLINE_ENTRYID MAPI property. |
+| [PR_IPM_DRAFTS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_drafts_entryid/) | The PR_IPM_DRAFTS_ENTRYID MAPI property. |
+| [PR_ADDITIONAL_REN_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_additional_ren_entryids/) | The PR_ADDITIONAL_REN_ENTRYIDS MAPI property. |
+| [PR_ADDITIONAL_REN_ENTRYIDS_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_additional_ren_entryids_ex/) | The PR_ADDITIONAL_REN_ENTRYIDS_EX MAPI property. |
+| [PR_EXTENDED_FOLDER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_folder_flags/) | The PR_EXTENDED_FOLDER_FLAGS MAPI property. |
+| [PR_ORDINAL_MOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ordinal_most/) | The PR_ORDINAL_MOST MAPI property. |
+| [PR_FREEBUSY_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_entryids/) | The PR_FREEBUSY_ENTRYIDS MAPI property. |
+| [PR_DEF_POST_MSGCLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_def_post_msgclass/) | The PR_DEF_POST_MSGCLASS MAPI property. |
+| [PR_ATTACHMENT_X400_PARAMETERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_x400_parameters/) | The PR_ATTACHMENT_X400_PARAMETERS MAPI property. |
+| [PR_ATTACH_DATA_OBJ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_data_obj/) | The PR_ATTACH_DATA_OBJ MAPI property. |
+| [PR_ATTACH_DATA_BIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_data_bin/) | The PR_ATTACH_DATA_BIN MAPI property. |
+| [PR_ATTACH_ENCODING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_encoding/) | The PR_ATTACH_ENCODING MAPI property. |
+| [PR_ATTACH_EXTENSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_extension/) | The PR_ATTACH_EXTENSION MAPI property. |
+| [PR_ATTACH_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_filename/) | The PR_ATTACH_FILENAME MAPI property. |
+| [PR_ATTACH_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_method/) | The PR_ATTACH_METHOD MAPI property. |
+| [PR_ATTACH_LONG_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_long_filename/) | The PR_ATTACH_LONG_FILENAME MAPI property. |
+| [PR_ATTACH_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_pathname/) | The PR_ATTACH_PATHNAME MAPI property. |
+| [PR_ATTACH_RENDERING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_rendering/) | The PR_ATTACH_RENDERING MAPI property. |
+| [PR_ATTACH_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_tag/) | The PR_ATTACH_TAG MAPI property. |
+| [PR_RENDERING_POSITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rendering_position/) | The PR_RENDERING_POSITION MAPI property. |
+| [PR_ATTACH_TRANSPORT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_transport_name/) | The PR_ATTACH_TRANSPORT_NAME MAPI property. |
+| [PR_ATTACH_LONG_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_long_pathname/) | The PR_ATTACH_LONG_PATHNAME MAPI property. |
+| [PR_ATTACH_MIME_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_mime_tag/) | The PR_ATTACH_MIME_TAG MAPI property. |
+| [PR_ATTACH_ADDITIONAL_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_additional_info/) | The PR_ATTACH_ADDITIONAL_INFO MAPI property. |
+| [PR_ATTACH_CONTENT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_content_id/) | The PR_ATTACH_CONTENT_ID MAPI property. |
+| [PR_ATTACH_CONTENT_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_content_location/) | The PR_ATTACH_CONTENT_LOCATION MAPI property. |
+| [PR_ATTACH_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_flags/) | The PR_ATTACH_FLAGS MAPI property. |
+| [PR_ATTACH_PAYLOAD_PROV_GUID_STR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_payload_prov_guid_str/) | The PR_ATTACH_PAYLOAD_PROV_GUID_STR MAPI property. |
+| [PR_ATTACH_PAYLOAD_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_payload_class/) | The PR_ATTACH_PAYLOAD_CLASS MAPI property. |
+| [PR_DISPLAY_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_type/) | The PR_DISPLAY_TYPE MAPI property. |
+| [PR_TEMPLATEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_templateid/) | The PR_TEMPLATEID MAPI property. |
+| [PR_PRIMARY_CAPABILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_capability/) | The PR_PRIMARY_CAPABILITY MAPI property. |
+| [PR_DISPLAY_TYPE_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_type_ex/) | The PR_DISPLAY_TYPE_EX MAPI property. |
+| [PR_SMTP_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_smtp_address/) | The PR_SMTP_ADDRESS MAPI property. |
+| [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_printable/) | The PR_EMS_AB_DISPLAY_NAME_PRINTABLE MAPI property. |
+| [PR_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_account/) | The PR_ACCOUNT MAPI property. |
+| [PR_ALTERNATE_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_alternate_recipient/) | The PR_ALTERNATE_RECIPIENT MAPI property. |
+| [PR_CALLBACK_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_callback_telephone_number/) | The PR_CALLBACK_TELEPHONE_NUMBER MAPI property. |
+| [PR_CONVERSION_PROHIBITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conversion_prohibited/) | The PR_CONVERSION_PROHIBITED MAPI property. |
+| [PR_DISCLOSE_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disclose_recipients/) | The PR_DISCLOSE_RECIPIENTS MAPI property. |
+| [PR_GENERATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_generation/) | The PR_GENERATION MAPI property. |
+| [PR_GIVEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_given_name/) | The PR_GIVEN_NAME MAPI property. |
+| [PR_GOVERNMENT_ID_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_government_id_number/) | The PR_GOVERNMENT_ID_NUMBER MAPI property. |
+| [PR_BUSINESS_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_telephone_number/) | The PR_BUSINESS_TELEPHONE_NUMBER MAPI property. |
+| [PR_HOME_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_telephone_number/) | The PR_HOME_TELEPHONE_NUMBER MAPI property. |
+| [PR_INITIALS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_initials/) | The PR_INITIALS MAPI property. |
+| [PR_KEYWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_keyword/) | The PR_KEYWORD MAPI property. |
+| [PR_LANGUAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_language/) | The PR_LANGUAGE MAPI property. |
+| [PR_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_location/) | The PR_LOCATION MAPI property. |
+| [PR_MAIL_PERMISSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mail_permission/) | The PR_MAIL_PERMISSION MAPI property. |
+| [PR_MHS_COMMON_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mhs_common_name/) | The PR_MHS_COMMON_NAME MAPI property. |
+| [PR_ORGANIZATIONAL_ID_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_organizational_id_number/) | The PR_ORGANIZATIONAL_ID_NUMBER MAPI property. |
+| [PR_SURNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_surname/) | The PR_SURNAME MAPI property. |
+| [PR_ORIGINAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_entryid/) | The PR_ORIGINAL_ENTRYID MAPI property. |
+| [PR_ORIGINAL_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_display_name/) | The PR_ORIGINAL_DISPLAY_NAME MAPI property. |
+| [PR_ORIGINAL_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_search_key/) | The PR_ORIGINAL_SEARCH_KEY MAPI property. |
+| [PR_POSTAL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_postal_address/) | The PR_POSTAL_ADDRESS MAPI property. |
+| [PR_COMPANY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_company_name/) | The PR_COMPANY_NAME MAPI property. |
+| [PR_TITLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_title/) | The PR_TITLE MAPI property. |
+| [PR_DEPARTMENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_department_name/) | The PR_DEPARTMENT_NAME MAPI property. |
+| [PR_OFFICE_LOCATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_office_location/) | The PR_OFFICE_LOCATION MAPI property. |
+| [PR_PRIMARY_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_telephone_number/) | The PR_PRIMARY_TELEPHONE_NUMBER MAPI property. |
+| [PR_BUSINESS2_TELEPHONE_NUMBER_A](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business2_telephone_number_a/) | The PR_BUSINESS2_TELEPHONE_NUMBER_A MAPI property. |
+| [PR_BUSINESS2_TELEPHONE_NUMBER_A_MV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business2_telephone_number_a_mv/) | The PR_BUSINESS2_TELEPHONE_NUMBER_A_MV MAPI property. |
+| [PR_MOBILE_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mobile_telephone_number/) | The PR_MOBILE_TELEPHONE_NUMBER MAPI property. |
+| [PR_RADIO_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_radio_telephone_number/) | The PR_RADIO_TELEPHONE_NUMBER MAPI property. |
+| [PR_CAR_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_car_telephone_number/) | The PR_CAR_TELEPHONE_NUMBER MAPI property. |
+| [PR_OTHER_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_telephone_number/) | The PR_OTHER_TELEPHONE_NUMBER MAPI property. |
+| [PR_TRANSMITABLE_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transmitable_display_name/) | The PR_TRANSMITABLE_DISPLAY_NAME MAPI property. |
+| [PR_PAGER_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pager_telephone_number/) | The PR_PAGER_TELEPHONE_NUMBER MAPI property. |
+| [PR_USER_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_certificate/) | The PR_USER_CERTIFICATE MAPI property. |
+| [PR_PRIMARY_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_primary_fax_number/) | The PR_PRIMARY_FAX_NUMBER MAPI property. |
+| [PR_BUSINESS_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_fax_number/) | The PR_BUSINESS_FAX_NUMBER MAPI property. |
+| [PR_HOME_FAX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_fax_number/) | The PR_HOME_FAX_NUMBER MAPI property. |
+| [PR_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_country/) | The PR_COUNTRY MAPI property. |
+| [PR_LOCALITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_locality/) | The PR_LOCALITY MAPI property. |
+| [PR_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_state_or_province/) | The PR_STATE_OR_PROVINCE MAPI property. |
+| [PR_STREET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_street_address/) | The PR_STREET_ADDRESS MAPI property. |
+| [PR_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_postal_code/) | The PR_POSTAL_CODE MAPI property. |
+| [PR_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_post_office_box/) | The PR_POST_OFFICE_BOX MAPI property. |
+| [PR_TELEX_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_telex_number/) | The PR_TELEX_NUMBER MAPI property. |
+| [PR_ISDN_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_isdn_number/) | The PR_ISDN_NUMBER MAPI property. |
+| [PR_ASSISTANT_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assistant_telephone_number/) | The PR_ASSISTANT_TELEPHONE_NUMBER MAPI property. |
+| [PR_HOME2_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home2_telephone_number/) | The PR_HOME2_TELEPHONE_NUMBER MAPI property. |
+| [PR_HOME2_TELEPHONE_NUMBER_A_MV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home2_telephone_number_a_mv/) | The PR_HOME2_TELEPHONE_NUMBER_A_MV MAPI property. |
+| [PR_ASSISTANT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assistant/) | The PR_ASSISTANT MAPI property. |
+| [PR_SEND_RICH_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_send_rich_info/) | The PR_SEND_RICH_INFO MAPI property. |
+| [PR_WEDDING_ANNIVERSARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wedding_anniversary/) | The PR_WEDDING_ANNIVERSARY MAPI property. |
+| [PR_BIRTHDAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_birthday/) | The PR_BIRTHDAY MAPI property. |
+| [PR_HOBBIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hobbies/) | The PR_HOBBIES MAPI property. |
+| [PR_MIDDLE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_middle_name/) | The PR_MIDDLE_NAME MAPI property. |
+| [PR_DISPLAY_NAME_PREFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_display_name_prefix/) | The PR_DISPLAY_NAME_PREFIX MAPI property. |
+| [PR_PROFESSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profession/) | The PR_PROFESSION MAPI property. |
+| [PR_REFERRED_BY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_referred_by_name/) | The PR_REFERRED_BY_NAME MAPI property. |
+| [PR_SPOUSE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_spouse_name/) | The PR_SPOUSE_NAME MAPI property. |
+| [PR_COMPUTER_NETWORK_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_computer_network_name/) | The PR_COMPUTER_NETWORK_NAME MAPI property. |
+| [PR_CUSTOMER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_customer_id/) | The PR_CUSTOMER_ID MAPI property. |
+| [PR_TTYTDD_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ttytdd_phone_number/) | The PR_TTYTDD_PHONE_NUMBER MAPI property. |
+| [PR_FTP_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ftp_site/) | The PR_FTP_SITE MAPI property. |
+| [PR_GENDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gender/) | The PR_GENDER MAPI property. |
+| [PR_MANAGER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_manager_name/) | The PR_MANAGER_NAME MAPI property. |
+| [PR_NICKNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nickname/) | The PR_NICKNAME MAPI property. |
+| [PR_PERSONAL_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_personal_home_page/) | The PR_PERSONAL_HOME_PAGE MAPI property. |
+| [PR_BUSINESS_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_business_home_page/) | The PR_BUSINESS_HOME_PAGE MAPI property. |
+| [PR_CONTACT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_version/) | The PR_CONTACT_VERSION MAPI property. |
+| [PR_CONTACT_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_entryids/) | The PR_CONTACT_ENTRYIDS MAPI property. |
+| [PR_CONTACT_ADDRTYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_addrtypes/) | The PR_CONTACT_ADDRTYPES MAPI property. |
+| [PR_CONTACT_DEFAULT_ADDRESS_INDEX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_default_address_index/) | The PR_CONTACT_DEFAULT_ADDRESS_INDEX MAPI property. |
+| [PR_CONTACT_EMAIL_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_email_addresses/) | The PR_CONTACT_EMAIL_ADDRESSES MAPI property. |
+| [PR_COMPANY_MAIN_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_company_main_phone_number/) | The PR_COMPANY_MAIN_PHONE_NUMBER MAPI property. |
+| [PR_CHILDRENS_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_childrens_names/) | The PR_CHILDRENS_NAMES MAPI property. |
+| [PR_HOME_ADDRESS_CITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_city/) | The PR_HOME_ADDRESS_CITY MAPI property. |
+| [PR_HOME_ADDRESS_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_country/) | The PR_HOME_ADDRESS_COUNTRY MAPI property. |
+| [PR_HOME_ADDRESS_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_postal_code/) | The PR_HOME_ADDRESS_POSTAL_CODE MAPI property. |
+| [PR_HOME_ADDRESS_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_state_or_province/) | The PR_HOME_ADDRESS_STATE_OR_PROVINCE MAPI property. |
+| [PR_HOME_ADDRESS_STREET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_street/) | The PR_HOME_ADDRESS_STREET MAPI property. |
+| [PR_HOME_ADDRESS_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_home_address_post_office_box/) | The PR_HOME_ADDRESS_POST_OFFICE_BOX MAPI property. |
+| [PR_OTHER_ADDRESS_CITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_city/) | The PR_OTHER_ADDRESS_CITY MAPI property. |
+| [PR_OTHER_ADDRESS_COUNTRY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_country/) | The PR_OTHER_ADDRESS_COUNTRY MAPI property. |
+| [PR_OTHER_ADDRESS_POSTAL_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_postal_code/) | The PR_OTHER_ADDRESS_POSTAL_CODE MAPI property. |
+| [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_state_or_province/) | The PR_OTHER_ADDRESS_STATE_OR_PROVINCE MAPI property. |
+| [PR_OTHER_ADDRESS_STREET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_street/) | The PR_OTHER_ADDRESS_STREET MAPI property. |
+| [PR_OTHER_ADDRESS_POST_OFFICE_BOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_other_address_post_office_box/) | The PR_OTHER_ADDRESS_POST_OFFICE_BOX MAPI property. |
+| [PR_USER_X509_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_x509_certificate/) | The PR_USER_X509_CERTIFICATE MAPI property. |
+| [PR_SEND_INTERNET_ENCODING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_send_internet_encoding/) | The PR_SEND_INTERNET_ENCODING MAPI property. |
+| [PR_STORE_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_providers/) | The PR_STORE_PROVIDERS MAPI property. |
+| [PR_AB_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_providers/) | The PR_AB_PROVIDERS MAPI property. |
+| [PR_TRANSPORT_PROVIDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transport_providers/) | The PR_TRANSPORT_PROVIDERS MAPI property. |
+| [PR_DEFAULT_PROFILE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_default_profile/) | The PR_DEFAULT_PROFILE MAPI property. |
+| [PR_AB_SEARCH_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_search_path/) | The PR_AB_SEARCH_PATH MAPI property. |
+| [PR_AB_DEFAULT_DIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_default_dir/) | The PR_AB_DEFAULT_DIR MAPI property. |
+| [PR_AB_DEFAULT_PAB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_default_pab/) | The PR_AB_DEFAULT_PAB MAPI property. |
+| [PR_FILTERING_HOOKS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_filtering_hooks/) | The PR_FILTERING_HOOKS MAPI property. |
+| [PR_SERVICE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_name/) | The PR_SERVICE_NAME MAPI property. |
+| [PR_SERVICE_DLL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_dll_name/) | The PR_SERVICE_DLL_NAME MAPI property. |
+| [PR_SERVICE_ENTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_entry_name/) | The PR_SERVICE_ENTRY_NAME MAPI property. |
+| [PR_SERVICE_UID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_uid/) | The PR_SERVICE_UID MAPI property. |
+| [PR_SERVICE_EXTRA_UIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_extra_uids/) | The PR_SERVICE_EXTRA_UIDS MAPI property. |
+| [PR_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_services/) | The PR_SERVICES MAPI property. |
+| [PR_SERVICE_SUPPORT_FILES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_support_files/) | The PR_SERVICE_SUPPORT_FILES MAPI property. |
+| [PR_SERVICE_DELETE_FILES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_service_delete_files/) | The PR_SERVICE_DELETE_FILES MAPI property. |
+| [PR_AB_SEARCH_PATH_UPDATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ab_search_path_update/) | The PR_AB_SEARCH_PATH_UPDATE MAPI property. |
+| [PR_PROFILE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_name/) | The PR_PROFILE_NAME MAPI property. |
+| [PR_IDENTITY_DISPLAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_display/) | The PR_IDENTITY_DISPLAY MAPI property. |
+| [PR_IDENTITY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_entryid/) | The PR_IDENTITY_ENTRYID MAPI property. |
+| [PR_RESOURCE_METHODS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_methods/) | The PR_RESOURCE_METHODS MAPI property. |
+| [PR_RESOURCE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_type/) | The PR_RESOURCE_TYPE MAPI property. |
+| [PR_STATUS_CODE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status_code/) | The PR_STATUS_CODE MAPI property. |
+| [PR_IDENTITY_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_identity_search_key/) | The PR_IDENTITY_SEARCH_KEY MAPI property. |
+| [PR_OWN_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_own_store_entryid/) | The PR_OWN_STORE_ENTRYID MAPI property. |
+| [PR_RESOURCE_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resource_path/) | The PR_RESOURCE_PATH MAPI property. |
+| [PR_STATUS_STRING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_status_string/) | The PR_STATUS_STRING MAPI property. |
+| [PR_X400_DEFERRED_DELIVERY_CANCEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_deferred_delivery_cancel/) | The PR_X400_DEFERRED_DELIVERY_CANCEL MAPI property. |
+| [PR_HEADER_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_header_folder_entryid/) | The PR_HEADER_FOLDER_ENTRYID MAPI property. |
+| [PR_REMOTE_PROGRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_progress/) | The PR_REMOTE_PROGRESS MAPI property. |
+| [PR_REMOTE_PROGRESS_TEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_progress_text/) | The PR_REMOTE_PROGRESS_TEXT MAPI property. |
+| [PR_REMOTE_VALIDATE_OK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_remote_validate_ok/) | The PR_REMOTE_VALIDATE_OK MAPI property. |
+| [PR_CONTROL_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_flags/) | The PR_CONTROL_FLAGS MAPI property. |
+| [PR_CONTROL_STRUCTURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_structure/) | The PR_CONTROL_STRUCTURE MAPI property. |
+| [PR_CONTROL_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_type/) | The PR_CONTROL_TYPE MAPI property. |
+| [PR_DELTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deltax/) | The PR_DELTAX MAPI property. |
+| [PR_DELTAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deltay/) | The PR_DELTAY MAPI property. |
+| [PR_XPOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_xpos/) | The PR_XPOS MAPI property. |
+| [PR_YPOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ypos/) | The PR_YPOS MAPI property. |
+| [PR_CONTROL_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_control_id/) | The PR_CONTROL_ID MAPI property. |
+| [PR_INITIAL_DETAILS_PANE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_initial_details_pane/) | The PR_INITIAL_DETAILS_PANE MAPI property. |
+| [PR_PREVIEW_UNREAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preview_unread/) | The PR_PREVIEW_UNREAD MAPI property. |
+| [PR_PREVIEW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preview/) | The PR_PREVIEW MAPI property. |
+| [PR_ABSTRACT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_abstract/) | The PR_ABSTRACT MAPI property. |
+| [PR_DL_REPORT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dl_report_flags/) | The PR_DL_REPORT_FLAGS MAPI property. |
+| [PR_BILATERAL_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_bilateral_info/) | The PR_BILATERAL_INFO MAPI property. |
+| [PR_MSG_BODY_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_body_id/) | The PR_MSG_BODY_ID MAPI property. |
+| [PR_INTERNET_CPID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_cpid/) | The PR_INTERNET_CPID MAPI property. |
+| [PR_AUTO_RESPONSE_SUPPRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_response_suppress/) | The PR_AUTO_RESPONSE_SUPPRESS MAPI property. |
+| [PR_ACL_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_acl_data/) | The PR_ACL_DATA MAPI property. |
+| [PR_RULES_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rules_table/) | The PR_RULES_TABLE MAPI property. |
+| [PR_RULES_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rules_data/) | The PR_RULES_DATA MAPI property. |
+| [PR_FOLDER_DESIGN_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_design_flags/) | The PR_FOLDER_DESIGN_FLAGS MAPI property. |
+| [PR_DELEGATED_BY_RULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegated_by_rule/) | The PR_DELEGATED_BY_RULE MAPI property. |
+| [PR_DESIGN_IN_PROGRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_design_in_progress/) | The PR_DESIGN_IN_PROGRESS MAPI property. |
+| [PR_SECURE_ORIGINATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_secure_origination/) | The PR_SECURE_ORIGINATION MAPI property. |
+| [PR_PUBLISH_IN_ADDRESS_BOOK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_publish_in_address_book/) | The PR_PUBLISH_IN_ADDRESS_BOOK MAPI property. |
+| [PR_RESOLVE_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_resolve_method/) | The PR_RESOLVE_METHOD MAPI property. |
+| [PR_ADDRESS_BOOK_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_address_book_display_name/) | The PR_ADDRESS_BOOK_DISPLAY_NAME MAPI property. |
+| [PR_EFORMS_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_locale_id/) | The PR_EFORMS_LOCALE_ID MAPI property. |
+| [PR_HAS_DAMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_dams/) | The PR_HAS_DAMS MAPI property. |
+| [PR_DEFERRED_SEND_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_number/) | The PR_DEFERRED_SEND_NUMBER MAPI property. |
+| [PR_DEFERRED_SEND_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_units/) | The PR_DEFERRED_SEND_UNITS MAPI property. |
+| [PR_EXPIRY_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_number/) | The PR_EXPIRY_NUMBER MAPI property. |
+| [PR_EXPIRY_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_expiry_units/) | The PR_EXPIRY_UNITS MAPI property. |
+| [PR_DEFERRED_SEND_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deferred_send_time/) | The PR_DEFERRED_SEND_TIME MAPI property. |
+| [PR_CONFLICT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_conflict_entryid/) | The PR_CONFLICT_ENTRYID MAPI property. |
+| [PR_MESSAGE_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_locale_id/) | The PR_MESSAGE_LOCALE_ID MAPI property. |
+| [PR_RULE_TRIGGER_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_trigger_history/) | The PR_RULE_TRIGGER_HISTORY MAPI property. |
+| [PR_MOVE_TO_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_move_to_store_entryid/) | The PR_MOVE_TO_STORE_ENTRYID MAPI property. |
+| [PR_MOVE_TO_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_move_to_folder_entryid/) | The PR_MOVE_TO_FOLDER_ENTRYID MAPI property. |
+| [PR_STORAGE_QUOTA_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_storage_quota_limit/) | The PR_STORAGE_QUOTA_LIMIT MAPI property. |
+| [PR_EXCESS_STORAGE_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_excess_storage_used/) | The PR_EXCESS_STORAGE_USED MAPI property. |
+| [PR_SVR_GENERATING_QUOTA_MSG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_svr_generating_quota_msg/) | The PR_SVR_GENERATING_QUOTA_MSG MAPI property. |
+| [PR_CREATOR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creator_name/) | The PR_CREATOR_NAME MAPI property. |
+| [PR_CREATOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_creator_entryid/) | The PR_CREATOR_ENTRYID MAPI property. |
+| [PR_LAST_MODIFIER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modifier_name/) | The PR_LAST_MODIFIER_NAME MAPI property. |
+| [PR_LAST_MODIFIER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_modifier_entryid/) | The PR_LAST_MODIFIER_ENTRYID MAPI property. |
+| [PR_REPLY_RECIPIENT_SMTP_PROXIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_recipient_smtp_proxies/) | The PR_REPLY_RECIPIENT_SMTP_PROXIES MAPI property. |
+| [PR_MESSAGE_CODEPAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_codepage/) | The PR_MESSAGE_CODEPAGE MAPI property. |
+| [PR_EXTENDED_ACL_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_extended_acl_data/) | The PR_EXTENDED_ACL_DATA MAPI property. |
+| [PR_CONTENT_FILTER_SCL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_filter_scl/) | The PR_CONTENT_FILTER_SCL MAPI property. |
+| [PR_SENDER_ID_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sender_id_status/) | The PR_SENDER_ID_STATUS MAPI property. |
+| [PR_HIER_REV](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hier_rev/) | The PR_HIER_REV MAPI property. |
+| [PR_PURPORTED_SENDER_DOMAIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_purported_sender_domain/) | The PR_PURPORTED_SENDER_DOMAIN MAPI property. |
+| [PR_INETMAIL_OVERRIDE_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_inetmail_override_format/) | The PR_INETMAIL_OVERRIDE_FORMAT MAPI property. |
+| [PR_MSG_EDITOR_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_msg_editor_format/) | The PR_MSG_EDITOR_FORMAT MAPI property. |
+| [PR_SENT_REPRESENTING_SMTP_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sent_representing_smtp_address/) | The PR_SENT_REPRESENTING_SMTP_ADDRESS MAPI property. |
+| [PR_RECIPIENT_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_order/) | The PR_RECIPIENT_ORDER MAPI property. |
+| [PR_RECIPIENT_PROPOSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposed/) | The PR_RECIPIENT_PROPOSED MAPI property. |
+| [PR_RECIPIENT_PROPOSEDSTARTTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposedstarttime/) | The PR_RECIPIENT_PROPOSEDSTARTTIME MAPI property. |
+| [PR_RECIPIENT_PROPOSEDENDTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_proposedendtime/) | The PR_RECIPIENT_PROPOSEDENDTIME MAPI property. |
+| [PR_RECIPIENT_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_display_name/) | The PR_RECIPIENT_DISPLAY_NAME MAPI property. |
+| [PR_RECIPIENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_entryid/) | The PR_RECIPIENT_ENTRYID MAPI property. |
+| [PR_RECIPIENT_TRACKSTATUS_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_trackstatus_time/) | The PR_RECIPIENT_TRACKSTATUS_TIME MAPI property. |
+| [PR_RECIPIENT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_flags/) | The PR_RECIPIENT_FLAGS MAPI property. |
+| [PR_RECIPIENT_TRACKSTATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_trackstatus/) | The PR_RECIPIENT_TRACKSTATUS MAPI property. |
+| [PR_JUNK_INCLUDE_CONTACTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_include_contacts/) | The PR_JUNK_INCLUDE_CONTACTS MAPI property. |
+| [PR_JUNK_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_threshold/) | The PR_JUNK_THRESHOLD MAPI property. |
+| [OBJECT_URI](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/object_uri/) | The ObjectUri MAPI property. |
+| [PR_JUNK_PERMANENTLY_DELETE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_permanently_delete/) | The PR_JUNK_PERMANENTLY_DELETE MAPI property. |
+| [CONTACT_ETAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/contact_etag/) | The contactEtag MAPI property. |
+| [PR_JUNK_ADD_RECIPS_TO_SSL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_add_recips_to_ssl/) | The PR_JUNK_ADD_RECIPS_TO_SSL MAPI property. |
+| [PHOTO_ETAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/photo_etag/) | The photoEtag MAPI property. |
+| [PR_JUNK_PHISHING_ENABLE_LINKS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_junk_phishing_enable_links/) | The PR_JUNK_PHISHING_ENABLE_LINKS MAPI property. |
+| [PR_REPLY_TEMPLATE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_reply_template_id/) | The PR_REPLY_TEMPLATE_ID MAPI property. |
+| [PR_SOURCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_source_key/) | The PR_SOURCE_KEY MAPI property. |
+| [PR_PARENT_SOURCE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_parent_source_key/) | The PR_PARENT_SOURCE_KEY MAPI property. |
+| [PR_CHANGE_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_key/) | The PR_CHANGE_KEY MAPI property. |
+| [PR_PREDECESSOR_CHANGE_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_predecessor_change_list/) | The PR_PREDECESSOR_CHANGE_LIST MAPI property. |
+| [PR_SYNCHRONIZE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_synchronize_flags/) | The PR_SYNCHRONIZE_FLAGS MAPI property. |
+| [PR_AUTO_ADD_NEW_SUBS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_auto_add_new_subs/) | The PR_AUTO_ADD_NEW_SUBS MAPI property. |
+| [PR_NEW_SUBS_GET_AUTO_ADD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_new_subs_get_auto_add/) | The PR_NEW_SUBS_GET_AUTO_ADD MAPI property. |
+| [PR_MESSAGE_SITE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_site_name/) | The PR_MESSAGE_SITE_NAME MAPI property. |
+| [PR_MESSAGE_PROCESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_message_processed/) | The PR_MESSAGE_PROCESSED MAPI property. |
+| [PR_RULE_MSG_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_state/) | The PR_RULE_MSG_STATE MAPI property. |
+| [PR_RULE_MSG_USER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_user_flags/) | The PR_RULE_MSG_USER_FLAGS MAPI property. |
+| [PR_RULE_MSG_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_level/) | The PR_RULE_MSG_LEVEL MAPI property. |
+| [PR_RULE_MSG_PROVIDER_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_provider_data/) | The PR_RULE_MSG_PROVIDER_DATA MAPI property. |
+| [PR_RULE_MSG_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_msg_sequence/) | The PR_RULE_MSG_SEQUENCE MAPI property. |
+| [PR_PREVENT_MSG_CREATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prevent_msg_create/) | The PR_PREVENT_MSG_CREATE MAPI property. |
+| [PR_IMAP_INTERNAL_DATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_imap_internal_date/) | The PR_IMAP_INTERNAL_DATE MAPI property. |
+| [PR_PROFILE_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_version/) | The PR_PROFILE_VERSION MAPI property. |
+| [PR_PROFILE_CONFIG_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_config_flags/) | The PR_PROFILE_CONFIG_FLAGS MAPI property. |
+| [PR_PROFILE_HOME_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server/) | The PR_PROFILE_HOME_SERVER MAPI property. |
+| [PR_PROFILE_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_user/) | The PR_PROFILE_USER MAPI property. |
+| [PR_PROFILE_CONNECT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_connect_flags/) | The PR_PROFILE_CONNECT_FLAGS MAPI property. |
+| [PR_PROFILE_TRANSPORT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_transport_flags/) | The PR_PROFILE_TRANSPORT_FLAGS MAPI property. |
+| [PR_PROFILE_UI_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_ui_state/) | The PR_PROFILE_UI_STATE MAPI property. |
+| [PR_PROFILE_UNRESOLVED_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_unresolved_name/) | The PR_PROFILE_UNRESOLVED_NAME MAPI property. |
+| [PR_PROFILE_UNRESOLVED_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_unresolved_server/) | The PR_PROFILE_UNRESOLVED_SERVER MAPI property. |
+| [PR_PROFILE_OPEN_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_open_flags/) | The PR_PROFILE_OPEN_FLAGS MAPI property. |
+| [PR_PROFILE_BINDING_ORDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_binding_order/) | The PR_PROFILE_BINDING_ORDER MAPI property. |
+| [PR_PROFILE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_type/) | The PR_PROFILE_TYPE MAPI property. |
+| [PR_PROFILE_MAILBOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_mailbox/) | The PR_PROFILE_MAILBOX MAPI property. |
+| [PR_PROFILE_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_server/) | The PR_PROFILE_SERVER MAPI property. |
+| [PR_PROFILE_MAX_RESTRICT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_max_restrict/) | The PR_PROFILE_MAX_RESTRICT MAPI property. |
+| [PR_PROFILE_AB_FILES_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_ab_files_path/) | The PR_PROFILE_AB_FILES_PATH MAPI property. |
+| [PR_PROFILE_FAVFLD_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_favfld_display_name/) | The PR_PROFILE_FAVFLD_DISPLAY_NAME MAPI property. |
+| [PR_PROFILE_OFFLINE_STORE_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_offline_store_path/) | The PR_PROFILE_OFFLINE_STORE_PATH MAPI property. |
+| [PR_PROFILE_OFFLINE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_offline_info/) | The PR_PROFILE_OFFLINE_INFO MAPI property. |
+| [PR_PROFILE_HOME_SERVER_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server_dn/) | The PR_PROFILE_HOME_SERVER_DN MAPI property. |
+| [PR_PROFILE_HOME_SERVER_ADDRS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_home_server_addrs/) | The PR_PROFILE_HOME_SERVER_ADDRS MAPI property. |
+| [PR_PROFILE_SERVER_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_server_dn/) | The PR_PROFILE_SERVER_DN MAPI property. |
+| [PR_PROFILE_FAVFLD_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_favfld_comment/) | The PR_PROFILE_FAVFLD_COMMENT MAPI property. |
+| [PR_PROFILE_ALLPUB_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_allpub_display_name/) | The PR_PROFILE_ALLPUB_DISPLAY_NAME MAPI property. |
+| [PR_PROFILE_ALLPUB_COMMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_allpub_comment/) | The PR_PROFILE_ALLPUB_COMMENT MAPI property. |
+| [PR_DISABLE_WINSOCK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_disable_winsock/) | The PR_DISABLE_WINSOCK MAPI property. |
+| [PR_IN_TRANSIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_transit/) | The PR_IN_TRANSIT MAPI property. |
+| [PR_USER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_entryid/) | The PR_USER_ENTRYID MAPI property. |
+| [PR_USER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_user_name/) | The PR_USER_NAME MAPI property. |
+| [PR_MAILBOX_OWNER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mailbox_owner_entryid/) | The PR_MAILBOX_OWNER_ENTRYID MAPI property. |
+| [PR_MAILBOX_OWNER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mailbox_owner_name/) | The PR_MAILBOX_OWNER_NAME MAPI property. |
+| [PR_OOF_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oof_state/) | The PR_OOF_STATE MAPI property. |
+| [PR_SCHEDULE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schedule_folder_entryid/) | The PR_SCHEDULE_FOLDER_ENTRYID MAPI property. |
+| [PR_IPM_DAF_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_daf_entryid/) | The PR_IPM_DAF_ENTRYID MAPI property. |
+| [PR_NON_IPM_SUBTREE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_non_ipm_subtree_entryid/) | The PR_NON_IPM_SUBTREE_ENTRYID MAPI property. |
+| [PR_EFORMS_REGISTRY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_registry_entryid/) | The PR_EFORMS_REGISTRY_ENTRYID MAPI property. |
+| [PR_SPLUS_FREE_BUSY_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_splus_free_busy_entryid/) | The PR_SPLUS_FREE_BUSY_ENTRYID MAPI property. |
+| [PR_HIERARCHY_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_server/) | The PR_HIERARCHY_SERVER MAPI property. |
+| [PR_OFFLINE_ADDRBOOK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_addrbook_entryid/) | The PR_OFFLINE_ADDRBOOK_ENTRYID MAPI property. |
+| [PR_EFORMS_FOR_LOCALE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_eforms_for_locale_entryid/) | The PR_EFORMS_FOR_LOCALE_ENTRYID MAPI property. |
+| [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_free_busy_for_local_site_entryid/) | The PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID MAPI property. |
+| [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_addrbook_for_local_site_entryid/) | The PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID MAPI property. |
+| [PR_OFFLINE_MESSAGE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_message_entryid/) | The PR_OFFLINE_MESSAGE_ENTRYID MAPI property. |
+| [PR_GW_MTSIN_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_mtsin_entryid/) | The PR_GW_MTSIN_ENTRYID MAPI property. |
+| [PR_GW_MTSOUT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_mtsout_entryid/) | The PR_GW_MTSOUT_ENTRYID MAPI property. |
+| [PR_TRANSFER_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transfer_enabled/) | The PR_TRANSFER_ENABLED MAPI property. |
+| [PR_TEST_LINE_SPEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_test_line_speed/) | The PR_TEST_LINE_SPEED MAPI property. |
+| [PR_HIERARCHY_SYNCHRONIZER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_synchronizer/) | The PR_HIERARCHY_SYNCHRONIZER MAPI property. |
+| [PR_CONTENTS_SYNCHRONIZER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contents_synchronizer/) | The PR_CONTENTS_SYNCHRONIZER MAPI property. |
+| [PR_COLLECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_collector/) | The PR_COLLECTOR MAPI property. |
+| [PR_FAST_TRANSFER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_fast_transfer/) | The PR_FAST_TRANSFER MAPI property. |
+| [PR_IPM_FAVORITES_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_favorites_entryid/) | The PR_IPM_FAVORITES_ENTRYID MAPI property. |
+| [PR_IPM_PUBLIC_FOLDERS_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ipm_public_folders_entryid/) | The PR_IPM_PUBLIC_FOLDERS_ENTRYID MAPI property. |
+| [PR_STORE_OFFLINE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_offline/) | The PR_STORE_OFFLINE MAPI property. |
+| [PR_CHANGE_ADVISOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_advisor/) | The PR_CHANGE_ADVISOR MAPI property. |
+| [PR_FAVORITES_DEFAULT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_favorites_default_name/) | The PR_FAVORITES_DEFAULT_NAME MAPI property. |
+| [PR_SYS_CONFIG_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sys_config_folder_entryid/) | The PR_SYS_CONFIG_FOLDER_ENTRYID MAPI property. |
+| [PR_CHANGE_NOTIFICATION_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_change_notification_guid/) | The PR_CHANGE_NOTIFICATION_GUID MAPI property. |
+| [PR_FOLDER_CHILD_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_child_count/) | The PR_FOLDER_CHILD_COUNT MAPI property. |
+| [PR_RIGHTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rights/) | The PR_RIGHTS MAPI property. |
+| [PR_HAS_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_rules/) | The PR_HAS_RULES MAPI property. |
+| [PR_ADDRESS_BOOK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_address_book_entryid/) | The PR_ADDRESS_BOOK_ENTRYID MAPI property. |
+| [PR_PUBLIC_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_public_folder_entryid/) | The PR_PUBLIC_FOLDER_ENTRYID MAPI property. |
+| [PR_OFFLINE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_offline_flags/) | The PR_OFFLINE_FLAGS MAPI property. |
+| [PR_HIERARCHY_CHANGE_NUM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hierarchy_change_num/) | The PR_HIERARCHY_CHANGE_NUM MAPI property. |
+| [PR_HAS_MODERATOR_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_moderator_rules/) | The PR_HAS_MODERATOR_RULES MAPI property. |
+| [PR_DELETED_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_msg_count/) | The PR_DELETED_MSG_COUNT MAPI property. |
+| [PR_DELETED_FOLDER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_folder_count/) | The PR_DELETED_FOLDER_COUNT MAPI property. |
+| [PR_OLDEST_DELETED_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oldest_deleted_on/) | The PR_OLDEST_DELETED_ON MAPI property. |
+| [PR_DELETED_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_assoc_msg_count/) | The PR_DELETED_ASSOC_MSG_COUNT MAPI property. |
+| [PR_REPLICA_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_server/) | The PR_REPLICA_SERVER MAPI property. |
+| [PR_CLIENT_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_client_actions/) | The PR_CLIENT_ACTIONS MAPI property. |
+| [PR_DAM_ORIGINAL_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_original_entryid/) | The PR_DAM_ORIGINAL_ENTRYID MAPI property. |
+| [PR_DAM_BACK_PATCHED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_back_patched/) | The PR_DAM_BACK_PATCHED MAPI property. |
+| [PR_RULE_ERROR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_error/) | The PR_RULE_ERROR MAPI property. |
+| [PR_RULE_ACTION_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_action_type/) | The PR_RULE_ACTION_TYPE MAPI property. |
+| [PR_HAS_NAMED_PROPERTIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_has_named_properties/) | The PR_HAS_NAMED_PROPERTIES MAPI property. |
+| [PR_REPLICA_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_version/) | The PR_REPLICA_VERSION MAPI property. |
+| [PR_RULE_ACTION_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_action_number/) | The PR_RULE_ACTION_NUMBER MAPI property. |
+| [PR_RULE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_folder_entryid/) | The PR_RULE_FOLDER_ENTRYID MAPI property. |
+| [PR_ACTIVE_USER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_active_user_entryid/) | The PR_ACTIVE_USER_ENTRYID MAPI property. |
+| [PR_X400_ENVELOPE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_x400_envelope_type/) | The PR_X400_ENVELOPE_TYPE MAPI property. |
+| [PR_GW_ADMIN_OPERATIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gw_admin_operations/) | The PR_GW_ADMIN_OPERATIONS MAPI property. |
+| [PR_ORIGINATOR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_name/) | The PR_ORIGINATOR_NAME MAPI property. |
+| [PR_ORIGINATOR_ADDR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_addr/) | The PR_ORIGINATOR_ADDR MAPI property. |
+| [PR_ORIGINATOR_ADDRTYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_addrtype/) | The PR_ORIGINATOR_ADDRTYPE MAPI property. |
+| [PR_ORIGINATOR_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_originator_entryid/) | The PR_ORIGINATOR_ENTRYID MAPI property. |
+| [PR_ARRIVAL_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_arrival_time/) | The PR_ARRIVAL_TIME MAPI property. |
+| [PR_TRACE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_trace_info/) | The PR_TRACE_INFO MAPI property. |
+| [PR_SUBJECT_TRACE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subject_trace_info/) | The PR_SUBJECT_TRACE_INFO MAPI property. |
+| [PR_RECIPIENT_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_number/) | The PR_RECIPIENT_NUMBER MAPI property. |
+| [PR_MTS_SUBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_mts_subject_id/) | The PR_MTS_SUBJECT_ID MAPI property. |
+| [PR_REPORT_DESTINATION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_destination_name/) | The PR_REPORT_DESTINATION_NAME MAPI property. |
+| [PR_REPORT_DESTINATION_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_destination_entryid/) | The PR_REPORT_DESTINATION_ENTRYID MAPI property. |
+| [PR_CONTENT_SEARCH_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_content_search_key/) | The PR_CONTENT_SEARCH_KEY MAPI property. |
+| [PR_FOREIGN_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_id/) | The PR_FOREIGN_ID MAPI property. |
+| [PR_FOREIGN_REPORT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_report_id/) | The PR_FOREIGN_REPORT_ID MAPI property. |
+| [PR_FOREIGN_SUBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_foreign_subject_id/) | The PR_FOREIGN_SUBJECT_ID MAPI property. |
+| [PR_PROHIBIT_RECEIVE_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prohibit_receive_quota/) | The PR_PROHIBIT_RECEIVE_QUOTA MAPI property. |
+| [PR_IN_CONFLICT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_in_conflict/) | The PR_IN_CONFLICT MAPI property. |
+| [PR_MAX_SUBMIT_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_max_submit_message_size/) | The PR_MAX_SUBMIT_MESSAGE_SIZE MAPI property. |
+| [PR_PROHIBIT_SEND_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_prohibit_send_quota/) | The PR_PROHIBIT_SEND_QUOTA MAPI property. |
+| [PR_LONGTERM_ENTRYID_FROM_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_longterm_entryid_from_table/) | The PR_LONGTERM_ENTRYID_FROM_TABLE MAPI property. |
+| [PR_MEMBER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_id/) | The PR_MEMBER_ID MAPI property. |
+| [PR_MEMBER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_name/) | The PR_MEMBER_NAME MAPI property. |
+| [PR_MEMBER_RIGHTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_member_rights/) | The PR_MEMBER_RIGHTS MAPI property. |
+| [PR_RULE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_id/) | The PR_RULE_ID MAPI property. |
+| [PR_RULE_IDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_ids/) | The PR_RULE_IDS MAPI property. |
+| [PR_RULE_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_sequence/) | The PR_RULE_SEQUENCE MAPI property. |
+| [PR_RULE_STATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_state/) | The PR_RULE_STATE MAPI property. |
+| [PR_RULE_USER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_user_flags/) | The PR_RULE_USER_FLAGS MAPI property. |
+| [PR_RULE_CONDITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_condition/) | The PR_RULE_CONDITION MAPI property. |
+| [PR_PROFILE_MOAB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab/) | The PR_PROFILE_MOAB MAPI property. |
+| [PR_PROFILE_MOAB_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab_guid/) | The PR_PROFILE_MOAB_GUID MAPI property. |
+| [PR_PROFILE_MOAB_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab_seq/) | The PR_PROFILE_MOAB_SEQ MAPI property. |
+| [PR_RULE_ACTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_actions/) | The PR_RULE_ACTIONS MAPI property. |
+| [PR_RULE_PROVIDER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_provider/) | The PR_RULE_PROVIDER MAPI property. |
+| [PR_RULE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_name/) | The PR_RULE_NAME MAPI property. |
+| [PR_RULE_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_level/) | The PR_RULE_LEVEL MAPI property. |
+| [PR_RULE_PROVIDER_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rule_provider_data/) | The PR_RULE_PROVIDER_DATA MAPI property. |
+| [PR_LAST_FULL_BACKUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_full_backup/) | The PR_LAST_FULL_BACKUP MAPI property. |
+| [PR_PROFILE_ADDR_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_addr_info/) | The PR_PROFILE_ADDR_INFO MAPI property. |
+| [PR_PROFILE_OPTIONS_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_options_data/) | The PR_PROFILE_OPTIONS_DATA MAPI property. |
+| [PR_NNTP_ARTICLE_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_article_folder_entryid/) | The PR_NNTP_ARTICLE_FOLDER_ENTRYID MAPI property. |
+| [PR_NNTP_CONTROL_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nntp_control_folder_entryid/) | The PR_NNTP_CONTROL_FOLDER_ENTRYID MAPI property. |
+| [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_root_folder_entryid/) | The PR_NEWSGROUP_ROOT_FOLDER_ENTRYID MAPI property. |
+| [PR_INBOUND_NEWSFEED_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_inbound_newsfeed_dn/) | The PR_INBOUND_NEWSFEED_DN MAPI property. |
+| [PR_OUTBOUND_NEWSFEED_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_outbound_newsfeed_dn/) | The PR_OUTBOUND_NEWSFEED_DN MAPI property. |
+| [PR_DELETED_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_on/) | The PR_DELETED_ON MAPI property. |
+| [PR_REPLICATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_style/) | The PR_REPLICATION_STYLE MAPI property. |
+| [PR_REPLICATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_schedule/) | The PR_REPLICATION_SCHEDULE MAPI property. |
+| [PR_REPLICATION_MESSAGE_PRIORITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_message_priority/) | The PR_REPLICATION_MESSAGE_PRIORITY MAPI property. |
+| [PR_OVERALL_MSG_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_overall_msg_age_limit/) | The PR_OVERALL_MSG_AGE_LIMIT MAPI property. |
+| [PR_REPLICATION_ALWAYS_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_always_interval/) | The PR_REPLICATION_ALWAYS_INTERVAL MAPI property. |
+| [PR_REPLICATION_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replication_msg_size/) | The PR_REPLICATION_MSG_SIZE MAPI property. |
+| [PR_IS_NEWSGROUP_ANCHOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_is_newsgroup_anchor/) | The PR_IS_NEWSGROUP_ANCHOR MAPI property. |
+| [PR_IS_NEWSGROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_is_newsgroup/) | The PR_IS_NEWSGROUP MAPI property. |
+| [PR_REPLICA_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_replica_list/) | The PR_REPLICA_LIST MAPI property. |
+| [PR_OVERALL_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_overall_age_limit/) | The PR_OVERALL_AGE_LIMIT MAPI property. |
+| [PR_INTERNET_CHARSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_charset/) | The PR_INTERNET_CHARSET MAPI property. |
+| [PR_DELETED_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_message_size_extended/) | The PR_DELETED_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_normal_message_size_extended/) | The PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_assoc_message_size_extended/) | The PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_SECURE_IN_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_secure_in_site/) | The PR_SECURE_IN_SITE MAPI property. |
+| [PR_NT_USER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nt_user_name/) | The PR_NT_USER_NAME MAPI property. |
+| [PR_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_locale_id/) | The PR_LOCALE_ID MAPI property. |
+| [PR_LAST_LOGON_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_logon_time/) | The PR_LAST_LOGON_TIME MAPI property. |
+| [PR_LAST_LOGOFF_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_logoff_time/) | The PR_LAST_LOGOFF_TIME MAPI property. |
+| [PR_STORAGE_LIMIT_INFORMATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_storage_limit_information/) | The PR_STORAGE_LIMIT_INFORMATION MAPI property. |
+| [PR_NEWSGROUP_COMPONENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsgroup_component/) | The PR_NEWSGROUP_COMPONENT MAPI property. |
+| [PR_NEWSFEED_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_newsfeed_info/) | The PR_NEWSFEED_INFO MAPI property. |
+| [PR_INTERNET_NEWSGROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_newsgroup_name/) | The PR_INTERNET_NEWSGROUP_NAME MAPI property. |
+| [PR_FOLDER_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_flags/) | The PR_FOLDER_FLAGS MAPI property. |
+| [PR_LAST_ACCESS_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_access_time/) | The PR_LAST_ACCESS_TIME MAPI property. |
+| [PR_RESTRICTION_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_restriction_count/) | The PR_RESTRICTION_COUNT MAPI property. |
+| [PR_CATEG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_categ_count/) | The PR_CATEG_COUNT MAPI property. |
+| [PR_CACHED_COLUMN_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_cached_column_count/) | The PR_CACHED_COLUMN_COUNT MAPI property. |
+| [PR_NORMAL_MSG_W_ATTACH_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_msg_w_attach_count/) | The PR_NORMAL_MSG_W_ATTACH_COUNT MAPI property. |
+| [PR_ASSOC_MSG_W_ATTACH_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_msg_w_attach_count/) | The PR_ASSOC_MSG_W_ATTACH_COUNT MAPI property. |
+| [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_on_normal_msg_count/) | The PR_RECIPIENT_ON_NORMAL_MSG_COUNT MAPI property. |
+| [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_recipient_on_assoc_msg_count/) | The PR_RECIPIENT_ON_ASSOC_MSG_COUNT MAPI property. |
+| [PR_ATTACH_ON_NORMAL_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_on_normal_msg_count/) | The PR_ATTACH_ON_NORMAL_MSG_COUNT MAPI property. |
+| [PR_ATTACH_ON_ASSOC_MSG_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attach_on_assoc_msg_count/) | The PR_ATTACH_ON_ASSOC_MSG_COUNT MAPI property. |
+| [PR_NORMAL_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_message_size/) | The PR_NORMAL_MESSAGE_SIZE MAPI property. |
+| [PR_NORMAL_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_normal_message_size_extended/) | The PR_NORMAL_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_ASSOC_MESSAGE_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_message_size/) | The PR_ASSOC_MESSAGE_SIZE MAPI property. |
+| [PR_ASSOC_MESSAGE_SIZE_EXTENDED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_assoc_message_size_extended/) | The PR_ASSOC_MESSAGE_SIZE_EXTENDED MAPI property. |
+| [PR_FOLDER_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_folder_pathname/) | The PR_FOLDER_PATHNAME MAPI property. |
+| [PR_OWNER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_owner_count/) | The PR_OWNER_COUNT MAPI property. |
+| [PR_CONTACT_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_contact_count/) | The PR_CONTACT_COUNT MAPI property. |
+| [PR_CODE_PAGE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_code_page_id/) | The PR_CODE_PAGE_ID MAPI property. |
+| [PR_RETENTION_AGE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_retention_age_limit/) | The PR_RETENTION_AGE_LIMIT MAPI property. |
+| [PR_PST_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_path/) | The PR_PST_PATH MAPI property. |
+| [PR_PST_REMEMBER_PW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_remember_pw/) | The PR_PST_REMEMBER_PW MAPI property. |
+| [PR_PST_ENCRYPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_encryption/) | The PR_PST_ENCRYPTION MAPI property. |
+| [PR_PST_PW_SZ_OLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_pst_pw_sz_old/) | The PR_PST_PW_SZ_OLD MAPI property. |
+| [PR_EMS_AB_MANAGE_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manage_dl/) | The PR_EMS_AB_MANAGE_DL MAPI property. |
+| [PR_SORT_LOCALE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_sort_locale_id/) | The PR_SORT_LOCALE_ID MAPI property. |
+| [PR_LOCAL_COMMIT_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_local_commit_time/) | The PR_LOCAL_COMMIT_TIME MAPI property. |
+| [PR_LOCAL_COMMIT_TIME_MAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_local_commit_time_max/) | The PR_LOCAL_COMMIT_TIME_MAX MAPI property. |
+| [PR_DELETED_COUNT_TOTAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_deleted_count_total/) | The PR_DELETED_COUNT_TOTAL MAPI property. |
+| [PR_FLAT_URL_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_flat_url_name/) | The PR_FLAT_URL_NAME MAPI property. |
+| [PR_DAM_ORIG_MSG_SVREID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_dam_orig_msg_svreid/) | The PR_DAM_ORIG_MSG_SVREID MAPI property. |
+| [PR_PROFILE_SECURE_MAILBOX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_secure_mailbox/) | The PR_PROFILE_SECURE_MAILBOX MAPI property. |
+| [PR_OAB_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_name/) | The PR_OAB_NAME MAPI property. |
+| [PR_OAB_SEQUENCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_sequence/) | The PR_OAB_SEQUENCE MAPI property. |
+| [PR_OAB_CONTAINER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_container_guid/) | The PR_OAB_CONTAINER_GUID MAPI property. |
+| [PR_RW_RULES_STREAM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rw_rules_stream/) | The PR_RW_RULES_STREAM MAPI property. |
+| [PR_OAB_MESSAGE_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_message_class/) | The PR_OAB_MESSAGE_CLASS MAPI property. |
+| [PR_OAB_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_dn/) | The PR_OAB_DN MAPI property. |
+| [PR_OAB_TRUNCATED_PROPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_oab_truncated_props/) | The PR_OAB_TRUNCATED_PROPS MAPI property. |
+| [PR_WB_SF_LAST_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_last_used/) | The PR_WB_SF_LAST_USED MAPI property. |
+| [PR_WB_SF_EXPIRATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_expiration/) | The PR_WB_SF_EXPIRATION MAPI property. |
+| [PR_WB_SF_TEMPLATE_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_template_id/) | The PR_WB_SF_TEMPLATE_ID MAPI property. |
+| [PR_SCHDINFO_BOSS_WANTS_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_boss_wants_copy/) | The PR_SCHDINFO_BOSS_WANTS_COPY MAPI property. |
+| [PR_WB_SF_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_id/) | The PR_WB_SF_ID MAPI property. |
+| [PR_SCHDINFO_DONT_MAIL_DELEGATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_dont_mail_delegates/) | The PR_SCHDINFO_DONT_MAIL_DELEGATES MAPI property. |
+| [PR_WB_SF_RECREATE_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_recreate_info/) | The PR_WB_SF_RECREATE_INFO MAPI property. |
+| [PR_SCHDINFO_DELEGATE_NAMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_names/) | The PR_SCHDINFO_DELEGATE_NAMES MAPI property. |
+| [PR_WB_SF_DEFINITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_definition/) | The PR_WB_SF_DEFINITION MAPI property. |
+| [PR_SCHDINFO_DELEGATE_ENTRYIDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_entryids/) | The PR_SCHDINFO_DELEGATE_ENTRYIDS MAPI property. |
+| [PR_WB_SF_STORAGE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_storage_type/) | The PR_WB_SF_STORAGE_TYPE MAPI property. |
+| [PR_GATEWAY_NEEDS_TO_REFRESH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_gateway_needs_to_refresh/) | The PR_GATEWAY_NEEDS_TO_REFRESH MAPI property. |
+| [PR_WB_SF_TAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wb_sf_tag/) | The PR_WB_SF_TAG MAPI property. |
+| [PR_FREEBUSY_PUBLISH_END](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_publish_end/) | The PR_FREEBUSY_PUBLISH_END MAPI property. |
+| [PR_WLINK_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_type/) | The PR_WLINK_TYPE MAPI property. |
+| [PR_FREEBUSY_EMA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_ema/) | The PR_FREEBUSY_EMA MAPI property. |
+| [PR_WLINK_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_flags/) | The PR_WLINK_FLAGS MAPI property. |
+| [PR_SCHDINFO_DELEGATE_NAMES_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_names_w/) | The PR_SCHDINFO_DELEGATE_NAMES_W MAPI property. |
+| [PR_SCHDINFO_BOSS_WANTS_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_boss_wants_info/) | The PR_SCHDINFO_BOSS_WANTS_INFO MAPI property. |
+| [PR_WLINK_ORDINAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ordinal/) | The PR_WLINK_ORDINAL MAPI property. |
+| [PR_WLINK_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_entryid/) | The PR_WLINK_ENTRYID MAPI property. |
+| [PR_WLINK_RECKEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_reckey/) | The PR_WLINK_RECKEY MAPI property. |
+| [PR_WLINK_STORE_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_store_entryid/) | The PR_WLINK_STORE_ENTRYID MAPI property. |
+| [PR_WLINK_FOLDER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_folder_type/) | The PR_WLINK_FOLDER_TYPE MAPI property. |
+| [PR_SCHDINFO_MONTHS_MERGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_merged/) | The PR_SCHDINFO_MONTHS_MERGED MAPI property. |
+| [PR_WLINK_GROUP_CLSID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_group_clsid/) | The PR_WLINK_GROUP_CLSID MAPI property. |
+| [PR_SCHDINFO_FREEBUSY_MERGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_merged/) | The PR_SCHDINFO_FREEBUSY_MERGED MAPI property. |
+| [PR_WLINK_GROUP_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_group_name/) | The PR_WLINK_GROUP_NAME MAPI property. |
+| [PR_SCHDINFO_MONTHS_TENTATIVE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_tentative/) | The PR_SCHDINFO_MONTHS_TENTATIVE MAPI property. |
+| [PR_WLINK_SECTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_section/) | The PR_WLINK_SECTION MAPI property. |
+| [PR_SCHDINFO_FREEBUSY_TENTATIVE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_tentative/) | The PR_SCHDINFO_FREEBUSY_TENTATIVE MAPI property. |
+| [PR_WLINK_CALENDAR_COLOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_calendar_color/) | The PR_WLINK_CALENDAR_COLOR MAPI property. |
+| [PR_SCHDINFO_MONTHS_BUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_busy/) | The PR_SCHDINFO_MONTHS_BUSY MAPI property. |
+| [PR_WLINK_ABEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_abeid/) | The PR_WLINK_ABEID MAPI property. |
+| [PR_SCHDINFO_FREEBUSY_BUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_busy/) | The PR_SCHDINFO_FREEBUSY_BUSY MAPI property. |
+| [PR_SCHDINFO_MONTHS_OOF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_months_oof/) | The PR_SCHDINFO_MONTHS_OOF MAPI property. |
+| [PR_SCHDINFO_FREEBUSY_OOF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy_oof/) | The PR_SCHDINFO_FREEBUSY_OOF MAPI property. |
+| [PR_FREEBUSY_RANGE_TIMESTAMP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_range_timestamp/) | The PR_FREEBUSY_RANGE_TIMESTAMP MAPI property. |
+| [PR_FREEBUSY_COUNT_MONTHS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_freebusy_count_months/) | The PR_FREEBUSY_COUNT_MONTHS MAPI property. |
+| [PR_SCHDINFO_APPT_TOMBSTONE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_appt_tombstone/) | The PR_SCHDINFO_APPT_TOMBSTONE MAPI property. |
+| [PR_DELEGATE_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_delegate_flags/) | The PR_DELEGATE_FLAGS MAPI property. |
+| [PR_SCHDINFO_FREEBUSY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_freebusy/) | The PR_SCHDINFO_FREEBUSY MAPI property. |
+| [PR_SCHDINFO_AUTO_ACCEPT_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_auto_accept_appts/) | The PR_SCHDINFO_AUTO_ACCEPT_APPTS MAPI property. |
+| [PR_SCHDINFO_DISALLOW_RECURRING_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_disallow_recurring_appts/) | The PR_SCHDINFO_DISALLOW_RECURRING_APPTS MAPI property. |
+| [PR_SCHDINFO_DISALLOW_OVERLAPPING_APPTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_disallow_overlapping_appts/) | The PR_SCHDINFO_DISALLOW_OVERLAPPING_APPTS MAPI property. |
+| [PR_WLINK_CLIENTID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_clientid/) | The PR_WLINK_CLIENTID MAPI property. |
+| [PR_WLINK_AB_EXSTOREEID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ab_exstoreeid/) | The PR_WLINK_AB_EXSTOREEID MAPI property. |
+| [PR_WLINK_RO_GROUP_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_wlink_ro_group_type/) | The PR_WLINK_RO_GROUP_TYPE MAPI property. |
+| [PR_VD_BINARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_binary/) | The PR_VD_BINARY MAPI property. |
+| [PR_VD_STRINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_strings/) | The PR_VD_STRINGS MAPI property. |
+| [PR_VD_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_name/) | The PR_VD_NAME MAPI property. |
+| [PR_VD_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_vd_version/) | The PR_VD_VERSION MAPI property. |
+| [PR_ROAMING_DATATYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_datatypes/) | The PR_ROAMING_DATATYPES MAPI property. |
+| [PR_ROAMING_DICTIONARY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_dictionary/) | The PR_ROAMING_DICTIONARY MAPI property. |
+| [PR_ROAMING_XMLSTREAM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_roaming_xmlstream/) | The PR_ROAMING_XMLSTREAM MAPI property. |
+| [PR_STORE_SLOWLINK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_store_slowlink/) | The PR_STORE_SLOWLINK MAPI property. |
+| [PR_OSC_SYNC_ENABLEDONSERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_osc_sync_enabledonserver/) | The PR_OSC_SYNC_ENABLEDONSERVER MAPI property. |
+| [PR_PROCESSED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_processed/) | The PR_PROCESSED MAPI property. |
+| [PR_EXCEPTION_REPLACETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_replacetime/) | The PR_EXCEPTION_REPLACETIME MAPI property. |
+| [PR_ATTACHMENT_LINKID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_linkid/) | The PR_ATTACHMENT_LINKID MAPI property. |
+| [PR_EXCEPTION_STARTTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_starttime/) | The PR_EXCEPTION_STARTTIME MAPI property. |
+| [PR_EXCEPTION_ENDTIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_exception_endtime/) | The PR_EXCEPTION_ENDTIME MAPI property. |
+| [PR_ATTACHMENT_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_flags/) | The PR_ATTACHMENT_FLAGS MAPI property. |
+| [PR_ATTACHMENT_HIDDEN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_hidden/) | The PR_ATTACHMENT_HIDDEN MAPI property. |
+| [PR_ATTACHMENT_CONTACTPHOTO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_attachment_contactphoto/) | The PR_ATTACHMENT_CONTACTPHOTO MAPI property. |
+| [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_override/) | The PR_EMS_AB_DISPLAY_NAME_OVERRIDE MAPI property. |
+| [PR_EMS_AB_CA_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ca_certificate/) | The PR_EMS_AB_CA_CERTIFICATE MAPI property. |
+| [PR_EMS_AB_FOLDER_PATHNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folder_pathname/) | The PR_EMS_AB_FOLDER_PATHNAME MAPI property. |
+| [PR_EMS_AB_MANAGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manager/) | The PR_EMS_AB_MANAGER MAPI property. |
+| [PR_EMS_AB_MANAGER_T](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_manager_t/) | The PR_EMS_AB_MANAGER_T MAPI property. |
+| [PR_EMS_AB_HOME_MDB](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb/) | The PR_EMS_AB_HOME_MDB MAPI property. |
+| [PR_EMS_AB_HOME_MTA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mta_o/) | The PR_EMS_AB_HOME_MTA_O MAPI property. |
+| [PR_EMS_AB_HOME_MTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mta/) | The PR_EMS_AB_HOME_MTA MAPI property. |
+| [PR_EMS_AB_IS_MEMBER_OF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_member_of_dl/) | The PR_EMS_AB_IS_MEMBER_OF_DL MAPI property. |
+| [PR_EMS_AB_MEMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_member/) | The PR_EMS_AB_MEMBER MAPI property. |
+| [PR_EMS_AB_AUTOREPLY_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply_message/) | The PR_EMS_AB_AUTOREPLY_MESSAGE MAPI property. |
+| [PR_EMS_AB_AUTOREPLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply/) | The PR_EMS_AB_AUTOREPLY MAPI property. |
+| [PR_EMS_AB_OWNER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owner_o/) | The PR_EMS_AB_OWNER_O MAPI property. |
+| [PR_EMS_AB_KM_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_km_server_o/) | The PR_EMS_AB_KM_SERVER_O MAPI property. |
+| [PR_EMS_AB_KM_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_km_server/) | The PR_EMS_AB_KM_SERVER MAPI property. |
+| [PR_EMS_AB_REPORTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_reports/) | The PR_EMS_AB_REPORTS MAPI property. |
+| [PR_EMS_AB_PROXY_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_addresses/) | The PR_EMS_AB_PROXY_ADDRESSES MAPI property. |
+| [PR_EMS_AB_HELP_DATA32](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_data32/) | The PR_EMS_AB_HELP_DATA32 MAPI property. |
+| [PR_EMS_AB_TARGET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_target_address/) | The PR_EMS_AB_TARGET_ADDRESS MAPI property. |
+| [PR_EMS_AB_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_telephone_number/) | The PR_EMS_AB_TELEPHONE_NUMBER MAPI property. |
+| [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nt_security_descriptor/) | The PR_EMS_AB_NT_SECURITY_DESCRIPTOR MAPI property. |
+| [PR_EMS_AB_HOME_MDB_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb_bl_o/) | The PR_EMS_AB_HOME_MDB_BL_O MAPI property. |
+| [PR_EMS_AB_HOME_MDB_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_mdb_bl/) | The PR_EMS_AB_HOME_MDB_BL MAPI property. |
+| [PR_EMS_AB_PUBLIC_DELEGATES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates/) | The PR_EMS_AB_PUBLIC_DELEGATES MAPI property. |
+| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list/) | The PR_EMS_AB_CERTIFICATE_REVOCATION_LIST MAPI property. |
+| [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_entry_display_table/) | The PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE MAPI property. |
+| [PR_EMS_AB_ADDRESS_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_syntax/) | The PR_EMS_AB_ADDRESS_SYNTAX MAPI property. |
+| [PR_EMS_AB_BUSINESS_ROLES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_business_roles/) | The PR_EMS_AB_BUSINESS_ROLES MAPI property. |
+| [PR_EMS_AB_OWNER_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owner_bl_o/) | The PR_EMS_AB_OWNER_BL_O MAPI property. |
+| [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cross_certificate_pair/) | The PR_EMS_AB_CROSS_CERTIFICATE_PAIR MAPI property. |
+| [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authority_revocation_list/) | The PR_EMS_AB_AUTHORITY_REVOCATION_LIST MAPI property. |
+| [PR_EMS_AB_ASSOC_NT_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_nt_account/) | The PR_EMS_AB_ASSOC_NT_ACCOUNT MAPI property. |
+| [PR_EMS_AB_EXPIRATION_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_expiration_time/) | The PR_EMS_AB_EXPIRATION_TIME MAPI property. |
+| [PR_EMS_AB_USN_CHANGED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_changed/) | The PR_EMS_AB_USN_CHANGED MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_1/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_1 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_2/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_2 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_3/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_3 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_4/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_4 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_5/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_5 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_6/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_6 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_7/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_7 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_8/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_8 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_9/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_9 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_10/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_10 MAPI property. |
+| [PR_EMS_AB_SECURITY_PROTOCOL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_security_protocol/) | The PR_EMS_AB_SECURITY_PROTOCOL MAPI property. |
+| [PR_EMS_AB_PF_CONTACTS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pf_contacts_o/) | The PR_EMS_AB_PF_CONTACTS_O MAPI property. |
+| [PR_EMS_AB_PF_CONTACTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pf_contacts/) | The PR_EMS_AB_PF_CONTACTS MAPI property. |
+| [PR_EMS_AB_HELP_DATA16](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_data16/) | The PR_EMS_AB_HELP_DATA16 MAPI property. |
+| [PR_EMS_AB_HELP_FILE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_help_file_name/) | The PR_EMS_AB_HELP_FILE_NAME MAPI property. |
+| [PR_EMS_AB_OBJ_DIST_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_dist_name/) | The PR_EMS_AB_OBJ_DIST_NAME MAPI property. |
+| [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_selected_other/) | The PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER MAPI property. |
+| [PR_EMS_AB_AUTOREPLY_SUBJECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_autoreply_subject/) | The PR_EMS_AB_AUTOREPLY_SUBJECT MAPI property. |
+| [PR_EMS_AB_HOME_PUBLIC_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_public_server_o/) | The PR_EMS_AB_HOME_PUBLIC_SERVER_O MAPI property. |
+| [PR_EMS_AB_HOME_PUBLIC_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_home_public_server/) | The PR_EMS_AB_HOME_PUBLIC_SERVER MAPI property. |
+| [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_list_na/) | The PR_EMS_AB_ENCRYPT_ALG_LIST_NA MAPI property. |
+| [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_list_other/) | The PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER MAPI property. |
+| [PR_EMS_AB_IMPORTED_FROM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_imported_from/) | The PR_EMS_AB_IMPORTED_FROM MAPI property. |
+| [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt_alg_selected_na/) | The PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA MAPI property. |
+| [PR_EMS_AB_ACCESS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_access_category/) | The PR_EMS_AB_ACCESS_CATEGORY MAPI property. |
+| [PR_EMS_AB_ACTIVATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_activation_schedule/) | The PR_EMS_AB_ACTIVATION_SCHEDULE MAPI property. |
+| [PR_EMS_AB_ACTIVATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_activation_style/) | The PR_EMS_AB_ACTIVATION_STYLE MAPI property. |
+| [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_entry_display_table_msdos/) | The PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS MAPI property. |
+| [PR_EMS_AB_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_address_type/) | The PR_EMS_AB_ADDRESS_TYPE MAPI property. |
+| [PR_EMS_AB_ADMD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admd/) | The PR_EMS_AB_ADMD MAPI property. |
+| [PR_EMS_AB_ADMIN_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_description/) | The PR_EMS_AB_ADMIN_DESCRIPTION MAPI property. |
+| [PR_EMS_AB_ADMIN_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_display_name/) | The PR_EMS_AB_ADMIN_DISPLAY_NAME MAPI property. |
+| [PR_EMS_AB_ADMIN_EXTENSION_DLL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_admin_extension_dll/) | The PR_EMS_AB_ADMIN_EXTENSION_DLL MAPI property. |
+| [PR_EMS_AB_ALIASED_OBJECT_NAME_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_aliased_object_name_o/) | The PR_EMS_AB_ALIASED_OBJECT_NAME_O MAPI property. |
+| [PR_EMS_AB_ALIASED_OBJECT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_aliased_object_name/) | The PR_EMS_AB_ALIASED_OBJECT_NAME MAPI property. |
+| [PR_EMS_AB_ALT_RECIPIENT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_o/) | The PR_EMS_AB_ALT_RECIPIENT_O MAPI property. |
+| [PR_EMS_AB_ALT_RECIPIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient/) | The PR_EMS_AB_ALT_RECIPIENT MAPI property. |
+| [PR_EMS_AB_ALT_RECIPIENT_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_bl_o/) | The PR_EMS_AB_ALT_RECIPIENT_BL_O MAPI property. |
+| [PR_EMS_AB_ALT_RECIPIENT_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_alt_recipient_bl/) | The PR_EMS_AB_ALT_RECIPIENT_BL MAPI property. |
+| [PR_EMS_AB_ANCESTOR_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ancestor_id/) | The PR_EMS_AB_ANCESTOR_ID MAPI property. |
+| [PR_EMS_AB_ASSOC_REMOTE_DXA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_remote_dxa_o/) | The PR_EMS_AB_ASSOC_REMOTE_DXA_O MAPI property. |
+| [PR_EMS_AB_ASSOC_REMOTE_DXA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_remote_dxa/) | The PR_EMS_AB_ASSOC_REMOTE_DXA MAPI property. |
+| [PR_EMS_AB_ASSOCIATION_LIFETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_association_lifetime/) | The PR_EMS_AB_ASSOCIATION_LIFETIME MAPI property. |
+| [PR_EMS_AB_AUTH_ORIG_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig_bl_o/) | The PR_EMS_AB_AUTH_ORIG_BL_O MAPI property. |
+| [PR_EMS_AB_AUTH_ORIG_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig_bl/) | The PR_EMS_AB_AUTH_ORIG_BL MAPI property. |
+| [PR_EMS_AB_AUTHORIZED_DOMAIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_domain/) | The PR_EMS_AB_AUTHORIZED_DOMAIN MAPI property. |
+| [PR_EMS_AB_AUTHORIZED_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_password/) | The PR_EMS_AB_AUTHORIZED_PASSWORD MAPI property. |
+| [PR_EMS_AB_AUTHORIZED_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_user/) | The PR_EMS_AB_AUTHORIZED_USER MAPI property. |
+| [PR_EMS_AB_BUSINESS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_business_category/) | The PR_EMS_AB_BUSINESS_CATEGORY MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_o/) | The PR_EMS_AB_CAN_CREATE_PF_O MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf/) | The PR_EMS_AB_CAN_CREATE_PF MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_bl_o/) | The PR_EMS_AB_CAN_CREATE_PF_BL_O MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_bl/) | The PR_EMS_AB_CAN_CREATE_PF_BL MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_DL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_o/) | The PR_EMS_AB_CAN_CREATE_PF_DL_O MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl/) | The PR_EMS_AB_CAN_CREATE_PF_DL MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_bl_o/) | The PR_EMS_AB_CAN_CREATE_PF_DL_BL_O MAPI property. |
+| [PR_EMS_AB_CAN_CREATE_PF_DL_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_create_pf_dl_bl/) | The PR_EMS_AB_CAN_CREATE_PF_DL_BL MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_o/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_O MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf/) | The PR_EMS_AB_CAN_NOT_CREATE_PF MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_bl_o/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_bl/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_BL MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_o/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_DL MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_bl_o/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O MAPI property. |
+| [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_not_create_pf_dl_bl/) | The PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL MAPI property. |
+| [PR_EMS_AB_CAN_PRESERVE_DNS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_can_preserve_dns/) | The PR_EMS_AB_CAN_PRESERVE_DNS MAPI property. |
+| [PR_EMS_AB_CLOCK_ALERT_OFFSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_alert_offset/) | The PR_EMS_AB_CLOCK_ALERT_OFFSET MAPI property. |
+| [PR_EMS_AB_CLOCK_ALERT_REPAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_alert_repair/) | The PR_EMS_AB_CLOCK_ALERT_REPAIR MAPI property. |
+| [PR_EMS_AB_CLOCK_WARNING_OFFSET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_warning_offset/) | The PR_EMS_AB_CLOCK_WARNING_OFFSET MAPI property. |
+| [PR_EMS_AB_CLOCK_WARNING_REPAIR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_clock_warning_repair/) | The PR_EMS_AB_CLOCK_WARNING_REPAIR MAPI property. |
+| [PR_EMS_AB_COMPUTER_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_computer_name/) | The PR_EMS_AB_COMPUTER_NAME MAPI property. |
+| [PR_EMS_AB_CONNECTED_DOMAINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connected_domains/) | The PR_EMS_AB_CONNECTED_DOMAINS MAPI property. |
+| [PR_EMS_AB_CONTAINER_INFO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_container_info/) | The PR_EMS_AB_CONTAINER_INFO MAPI property. |
+| [PR_EMS_AB_COST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cost/) | The PR_EMS_AB_COST MAPI property. |
+| [PR_EMS_AB_COUNTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_country_name/) | The PR_EMS_AB_COUNTRY_NAME MAPI property. |
+| [PR_EMS_AB_DELIV_CONT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_cont_length/) | The PR_EMS_AB_DELIV_CONT_LENGTH MAPI property. |
+| [PR_EMS_AB_DELIV_EITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_eits/) | The PR_EMS_AB_DELIV_EITS MAPI property. |
+| [PR_EMS_AB_DELIV_EXT_CONT_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliv_ext_cont_types/) | The PR_EMS_AB_DELIV_EXT_CONT_TYPES MAPI property. |
+| [PR_EMS_AB_DELIVER_AND_REDIRECT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_deliver_and_redirect/) | The PR_EMS_AB_DELIVER_AND_REDIRECT MAPI property. |
+| [PR_EMS_AB_DELIVERY_MECHANISM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delivery_mechanism/) | The PR_EMS_AB_DELIVERY_MECHANISM MAPI property. |
+| [PR_EMS_AB_DESCRIPTION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_description/) | The PR_EMS_AB_DESCRIPTION MAPI property. |
+| [PR_EMS_AB_DESTINATION_INDICATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_destination_indicator/) | The PR_EMS_AB_DESTINATION_INDICATOR MAPI property. |
+| [PR_EMS_AB_DIAGNOSTIC_REG_KEY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_diagnostic_reg_key/) | The PR_EMS_AB_DIAGNOSTIC_REG_KEY MAPI property. |
+| [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms_bl_o/) | The PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O MAPI property. |
+| [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms_bl/) | The PR_EMS_AB_DL_MEM_REJECT_PERMS_BL MAPI property. |
+| [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_submit_perms_bl_o/) | The PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O MAPI property. |
+| [PR_EMS_AB_DL_MEMBER_RULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_member_rule/) | The PR_EMS_AB_DL_MEMBER_RULE MAPI property. |
+| [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_def_alt_recip_o/) | The PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O MAPI property. |
+| [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_def_alt_recip/) | The PR_EMS_AB_DOMAIN_DEF_ALT_RECIP MAPI property. |
+| [PR_EMS_AB_DOMAIN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_domain_name/) | The PR_EMS_AB_DOMAIN_NAME MAPI property. |
+| [PR_EMS_AB_DSA_SIGNATURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dsa_signature/) | The PR_EMS_AB_DSA_SIGNATURE MAPI property. |
+| [PR_EMS_AB_DXA_ADMIN_COPY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_copy/) | The PR_EMS_AB_DXA_ADMIN_COPY MAPI property. |
+| [PR_EMS_AB_DXA_ADMIN_FORWARD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_forward/) | The PR_EMS_AB_DXA_ADMIN_FORWARD MAPI property. |
+| [PR_EMS_AB_DXA_ADMIN_UPDATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_admin_update/) | The PR_EMS_AB_DXA_ADMIN_UPDATE MAPI property. |
+| [PR_EMS_AB_DXA_APPEND_REQCN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_append_reqcn/) | The PR_EMS_AB_DXA_APPEND_REQCN MAPI property. |
+| [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_container_list_o/) | The PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O MAPI property. |
+| [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_container_list/) | The PR_EMS_AB_DXA_CONF_CONTAINER_LIST MAPI property. |
+| [PR_EMS_AB_DXA_CONF_REQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_req_time/) | The PR_EMS_AB_DXA_CONF_REQ_TIME MAPI property. |
+| [PR_EMS_AB_DXA_CONF_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_seq/) | The PR_EMS_AB_DXA_CONF_SEQ MAPI property. |
+| [PR_EMS_AB_DXA_CONF_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_conf_seq_usn/) | The PR_EMS_AB_DXA_CONF_SEQ_USN MAPI property. |
+| [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_exchange_options/) | The PR_EMS_AB_DXA_EXCHANGE_OPTIONS MAPI property. |
+| [PR_EMS_AB_DXA_EXPORT_NOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_export_now/) | The PR_EMS_AB_DXA_EXPORT_NOW MAPI property. |
+| [PR_EMS_AB_DXA_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_flags/) | The PR_EMS_AB_DXA_FLAGS MAPI property. |
+| [PR_EMS_AB_DXA_IMP_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq/) | The PR_EMS_AB_DXA_IMP_SEQ MAPI property. |
+| [PR_EMS_AB_DXA_IMP_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq_time/) | The PR_EMS_AB_DXA_IMP_SEQ_TIME MAPI property. |
+| [PR_EMS_AB_DXA_IMP_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq_usn/) | The PR_EMS_AB_DXA_IMP_SEQ_USN MAPI property. |
+| [PR_EMS_AB_DXA_IMPORT_NOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_import_now/) | The PR_EMS_AB_DXA_IMPORT_NOW MAPI property. |
+| [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_in_template_map/) | The PR_EMS_AB_DXA_IN_TEMPLATE_MAP MAPI property. |
+| [PR_EMS_AB_DXA_LOCAL_ADMIN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_local_admin_o/) | The PR_EMS_AB_DXA_LOCAL_ADMIN_O MAPI property. |
+| [PR_EMS_AB_DXA_LOCAL_ADMIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_local_admin/) | The PR_EMS_AB_DXA_LOCAL_ADMIN MAPI property. |
+| [PR_EMS_AB_DXA_LOGGING_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_logging_level/) | The PR_EMS_AB_DXA_LOGGING_LEVEL MAPI property. |
+| [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_native_address_type/) | The PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE MAPI property. |
+| [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_out_template_map/) | The PR_EMS_AB_DXA_OUT_TEMPLATE_MAP MAPI property. |
+| [PR_EMS_AB_DXA_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_password/) | The PR_EMS_AB_DXA_PASSWORD MAPI property. |
+| [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_exchange_options/) | The PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS MAPI property. |
+| [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_export_native_only/) | The PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY MAPI property. |
+| [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_in_exchange_sensitivity/) | The PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY MAPI property. |
+| [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_remote_entries_o/) | The PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O MAPI property. |
+| [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_remote_entries/) | The PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES MAPI property. |
+| [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_replication_sensitivity/) | The PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY MAPI property. |
+| [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_template_options/) | The PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS MAPI property. |
+| [PR_EMS_AB_DXA_PREV_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_prev_types/) | The PR_EMS_AB_DXA_PREV_TYPES MAPI property. |
+| [PR_EMS_AB_DXA_RECIPIENT_CP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_recipient_cp/) | The PR_EMS_AB_DXA_RECIPIENT_CP MAPI property. |
+| [PR_EMS_AB_DXA_REMOTE_CLIENT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_remote_client_o/) | The PR_EMS_AB_DXA_REMOTE_CLIENT_O MAPI property. |
+| [PR_EMS_AB_DXA_REMOTE_CLIENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_remote_client/) | The PR_EMS_AB_DXA_REMOTE_CLIENT MAPI property. |
+| [PR_EMS_AB_DXA_REQ_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq/) | The PR_EMS_AB_DXA_REQ_SEQ MAPI property. |
+| [PR_EMS_AB_DXA_REQ_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq_time/) | The PR_EMS_AB_DXA_REQ_SEQ_TIME MAPI property. |
+| [PR_EMS_AB_DXA_REQ_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_req_seq_usn/) | The PR_EMS_AB_DXA_REQ_SEQ_USN MAPI property. |
+| [PR_EMS_AB_DXA_REQNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_reqname/) | The PR_EMS_AB_DXA_REQNAME MAPI property. |
+| [PR_EMS_AB_DXA_SVR_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq/) | The PR_EMS_AB_DXA_SVR_SEQ MAPI property. |
+| [PR_EMS_AB_DXA_SVR_SEQ_TIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq_time/) | The PR_EMS_AB_DXA_SVR_SEQ_TIME MAPI property. |
+| [PR_EMS_AB_DXA_SVR_SEQ_USN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_svr_seq_usn/) | The PR_EMS_AB_DXA_SVR_SEQ_USN MAPI property. |
+| [PR_EMS_AB_DXA_TASK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_task/) | The PR_EMS_AB_DXA_TASK MAPI property. |
+| [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_template_options/) | The PR_EMS_AB_DXA_TEMPLATE_OPTIONS MAPI property. |
+| [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_template_timestamp/) | The PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP MAPI property. |
+| [PR_EMS_AB_DXA_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_types/) | The PR_EMS_AB_DXA_TYPES MAPI property. |
+| [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_unconf_container_list_o/) | The PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O MAPI property. |
+| [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_unconf_container_list/) | The PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST MAPI property. |
+| [PR_EMS_AB_ENCAPSULATION_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encapsulation_method/) | The PR_EMS_AB_ENCAPSULATION_METHOD MAPI property. |
+| [PR_EMS_AB_ENCRYPT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_encrypt/) | The PR_EMS_AB_ENCRYPT MAPI property. |
+| [PR_EMS_AB_EXPAND_DLS_LOCALLY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_expand_dls_locally/) | The PR_EMS_AB_EXPAND_DLS_LOCALLY MAPI property. |
+| [PR_EMS_AB_EXPORT_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_containers_o/) | The PR_EMS_AB_EXPORT_CONTAINERS_O MAPI property. |
+| [PR_EMS_AB_EXPORT_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_containers/) | The PR_EMS_AB_EXPORT_CONTAINERS MAPI property. |
+| [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_export_custom_recipients/) | The PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS MAPI property. |
+| [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extended_chars_allowed/) | The PR_EMS_AB_EXTENDED_CHARS_ALLOWED MAPI property. |
+| [PR_EMS_AB_EXTENSION_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_data/) | The PR_EMS_AB_EXTENSION_DATA MAPI property. |
+| [PR_EMS_AB_EXTENSION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_name/) | The PR_EMS_AB_EXTENSION_NAME MAPI property. |
+| [PR_EMS_AB_EXTENSION_NAME_INHERITED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_name_inherited/) | The PR_EMS_AB_EXTENSION_NAME_INHERITED MAPI property. |
+| [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_facsimile_telephone_number/) | The PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER MAPI property. |
+| [PR_EMS_AB_FILE_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_file_version/) | The PR_EMS_AB_FILE_VERSION MAPI property. |
+| [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_filter_local_addresses/) | The PR_EMS_AB_FILTER_LOCAL_ADDRESSES MAPI property. |
+| [PR_EMS_AB_FOLDERS_CONTAINER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folders_container_o/) | The PR_EMS_AB_FOLDERS_CONTAINER_O MAPI property. |
+| [PR_EMS_AB_FOLDERS_CONTAINER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_folders_container/) | The PR_EMS_AB_FOLDERS_CONTAINER MAPI property. |
+| [PR_EMS_AB_GARBAGE_COLL_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_garbage_coll_period/) | The PR_EMS_AB_GARBAGE_COLL_PERIOD MAPI property. |
+| [PR_EMS_AB_GATEWAY_LOCAL_CRED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_local_cred/) | The PR_EMS_AB_GATEWAY_LOCAL_CRED MAPI property. |
+| [PR_EMS_AB_GATEWAY_LOCAL_DESIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_local_desig/) | The PR_EMS_AB_GATEWAY_LOCAL_DESIG MAPI property. |
+| [PR_EMS_AB_GATEWAY_PROXY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_proxy/) | The PR_EMS_AB_GATEWAY_PROXY MAPI property. |
+| [PR_EMS_AB_GATEWAY_ROUTING_TREE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_routing_tree/) | The PR_EMS_AB_GATEWAY_ROUTING_TREE MAPI property. |
+| [PR_EMS_AB_GWART_LAST_MODIFIED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gwart_last_modified/) | The PR_EMS_AB_GWART_LAST_MODIFIED MAPI property. |
+| [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_full_replica_ncs_o/) | The PR_EMS_AB_HAS_FULL_REPLICA_NCS_O MAPI property. |
+| [PR_EMS_AB_HAS_FULL_REPLICA_NCS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_full_replica_ncs/) | The PR_EMS_AB_HAS_FULL_REPLICA_NCS MAPI property. |
+| [PR_EMS_AB_HAS_MASTER_NCS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_master_ncs_o/) | The PR_EMS_AB_HAS_MASTER_NCS_O MAPI property. |
+| [PR_EMS_AB_HAS_MASTER_NCS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_has_master_ncs/) | The PR_EMS_AB_HAS_MASTER_NCS MAPI property. |
+| [PR_EMS_AB_HEURISTICS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_heuristics/) | The PR_EMS_AB_HEURISTICS MAPI property. |
+| [PR_EMS_AB_HIDE_DL_MEMBERSHIP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hide_dl_membership/) | The PR_EMS_AB_HIDE_DL_MEMBERSHIP MAPI property. |
+| [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hide_from_address_book/) | The PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK MAPI property. |
+| [PR_EMS_AB_IMPORT_CONTAINER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_container_o/) | The PR_EMS_AB_IMPORT_CONTAINER_O MAPI property. |
+| [PR_EMS_AB_IMPORT_CONTAINER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_container/) | The PR_EMS_AB_IMPORT_CONTAINER MAPI property. |
+| [PR_EMS_AB_IMPORT_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_import_sensitivity/) | The PR_EMS_AB_IMPORT_SENSITIVITY MAPI property. |
+| [PR_EMS_AB_INBOUND_SITES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_sites_o/) | The PR_EMS_AB_INBOUND_SITES_O MAPI property. |
+| [PR_EMS_AB_INBOUND_SITES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_sites/) | The PR_EMS_AB_INBOUND_SITES MAPI property. |
+| [PR_EMS_AB_INSTANCE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_instance_type/) | The PR_EMS_AB_INSTANCE_TYPE MAPI property. |
+| [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_international_isdn_number/) | The PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER MAPI property. |
+| [PR_EMS_AB_INVOCATION_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_invocation_id/) | The PR_EMS_AB_INVOCATION_ID MAPI property. |
+| [PR_EMS_AB_IS_DELETED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_deleted/) | The PR_EMS_AB_IS_DELETED MAPI property. |
+| [PR_EMS_AB_IS_SINGLE_VALUED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_single_valued/) | The PR_EMS_AB_IS_SINGLE_VALUED MAPI property. |
+| [PR_EMS_AB_KCC_STATUS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_kcc_status/) | The PR_EMS_AB_KCC_STATUS MAPI property. |
+| [PR_EMS_AB_KNOWLEDGE_INFORMATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_knowledge_information/) | The PR_EMS_AB_KNOWLEDGE_INFORMATION MAPI property. |
+| [PR_EMS_AB_LINE_WRAP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_line_wrap/) | The PR_EMS_AB_LINE_WRAP MAPI property. |
+| [PR_EMS_AB_LINK_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_link_id/) | The PR_EMS_AB_LINK_ID MAPI property. |
+| [PR_EMS_AB_LOCAL_BRIDGE_HEAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_bridge_head/) | The PR_EMS_AB_LOCAL_BRIDGE_HEAD MAPI property. |
+| [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_bridge_head_address/) | The PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS MAPI property. |
+| [PR_EMS_AB_LOCAL_INITIAL_TURN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_initial_turn/) | The PR_EMS_AB_LOCAL_INITIAL_TURN MAPI property. |
+| [PR_EMS_AB_LOCAL_SCOPE_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_scope_o/) | The PR_EMS_AB_LOCAL_SCOPE_O MAPI property. |
+| [PR_EMS_AB_LOCAL_SCOPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_local_scope/) | The PR_EMS_AB_LOCAL_SCOPE MAPI property. |
+| [PR_EMS_AB_LOG_FILENAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_log_filename/) | The PR_EMS_AB_LOG_FILENAME MAPI property. |
+| [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_log_rollover_interval/) | The PR_EMS_AB_LOG_ROLLOVER_INTERVAL MAPI property. |
+| [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_maintain_autoreply_history/) | The PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY MAPI property. |
+| [PR_EMS_AB_MAPI_DISPLAY_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mapi_display_type/) | The PR_EMS_AB_MAPI_DISPLAY_TYPE MAPI property. |
+| [PR_EMS_AB_MAPI_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mapi_id/) | The PR_EMS_AB_MAPI_ID MAPI property. |
+| [PR_EMS_AB_MDB_BACKOFF_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_backoff_interval/) | The PR_EMS_AB_MDB_BACKOFF_INTERVAL MAPI property. |
+| [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_msg_time_out_period/) | The PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD MAPI property. |
+| [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_over_quota_limit/) | The PR_EMS_AB_MDB_OVER_QUOTA_LIMIT MAPI property. |
+| [PR_EMS_AB_MDB_STORAGE_QUOTA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_storage_quota/) | The PR_EMS_AB_MDB_STORAGE_QUOTA MAPI property. |
+| [PR_EMS_AB_MDB_UNREAD_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_unread_limit/) | The PR_EMS_AB_MDB_UNREAD_LIMIT MAPI property. |
+| [PR_EMS_AB_MDB_USE_DEFAULTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mdb_use_defaults/) | The PR_EMS_AB_MDB_USE_DEFAULTS MAPI property. |
+| [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_message_tracking_enabled/) | The PR_EMS_AB_MESSAGE_TRACKING_ENABLED MAPI property. |
+| [PR_EMS_AB_MONITOR_CLOCK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_clock/) | The PR_EMS_AB_MONITOR_CLOCK MAPI property. |
+| [PR_EMS_AB_MONITOR_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_servers/) | The PR_EMS_AB_MONITOR_SERVERS MAPI property. |
+| [PR_EMS_AB_MONITOR_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitor_services/) | The PR_EMS_AB_MONITOR_SERVICES MAPI property. |
+| [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_configurations_o/) | The PR_EMS_AB_MONITORED_CONFIGURATIONS_O MAPI property. |
+| [PR_EMS_AB_MONITORED_CONFIGURATIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_configurations/) | The PR_EMS_AB_MONITORED_CONFIGURATIONS MAPI property. |
+| [PR_EMS_AB_MONITORED_SERVERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_servers_o/) | The PR_EMS_AB_MONITORED_SERVERS_O MAPI property. |
+| [PR_EMS_AB_MONITORED_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_servers/) | The PR_EMS_AB_MONITORED_SERVERS MAPI property. |
+| [PR_EMS_AB_MONITORED_SERVICES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitored_services/) | The PR_EMS_AB_MONITORED_SERVICES MAPI property. |
+| [PR_EMS_AB_MONITORING_ALERT_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_alert_delay/) | The PR_EMS_AB_MONITORING_ALERT_DELAY MAPI property. |
+| [PR_EMS_AB_MONITORING_ALERT_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_alert_units/) | The PR_EMS_AB_MONITORING_ALERT_UNITS MAPI property. |
+| [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_availability_style/) | The PR_EMS_AB_MONITORING_AVAILABILITY_STYLE MAPI property. |
+| [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_availability_window/) | The PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW MAPI property. |
+| [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_mail_o/) | The PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O MAPI property. |
+| [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_mail/) | The PR_EMS_AB_MONITORING_CACHED_VIA_MAIL MAPI property. |
+| [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_rpc_o/) | The PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O MAPI property. |
+| [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_cached_via_rpc/) | The PR_EMS_AB_MONITORING_CACHED_VIA_RPC MAPI property. |
+| [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_escalation_procedure/) | The PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE MAPI property. |
+| [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_hotsite_poll_interval/) | The PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL MAPI property. |
+| [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_hotsite_poll_units/) | The PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS MAPI property. |
+| [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_mail_update_interval/) | The PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL MAPI property. |
+| [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_mail_update_units/) | The PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS MAPI property. |
+| [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_normal_poll_interval/) | The PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL MAPI property. |
+| [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_normal_poll_units/) | The PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS MAPI property. |
+| [PR_EMS_AB_MONITORING_RECIPIENTS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_o/) | The PR_EMS_AB_MONITORING_RECIPIENTS_O MAPI property. |
+| [PR_EMS_AB_MONITORING_RECIPIENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients/) | The PR_EMS_AB_MONITORING_RECIPIENTS MAPI property. |
+| [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_ndr_o/) | The PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O MAPI property. |
+| [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_recipients_ndr/) | The PR_EMS_AB_MONITORING_RECIPIENTS_NDR MAPI property. |
+| [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_rpc_update_interval/) | The PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL MAPI property. |
+| [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_rpc_update_units/) | The PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS MAPI property. |
+| [PR_EMS_AB_MONITORING_WARNING_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_warning_delay/) | The PR_EMS_AB_MONITORING_WARNING_DELAY MAPI property. |
+| [PR_EMS_AB_MONITORING_WARNING_UNITS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_monitoring_warning_units/) | The PR_EMS_AB_MONITORING_WARNING_UNITS MAPI property. |
+| [PR_EMS_AB_MTA_LOCAL_CRED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mta_local_cred/) | The PR_EMS_AB_MTA_LOCAL_CRED MAPI property. |
+| [PR_EMS_AB_MTA_LOCAL_DESIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mta_local_desig/) | The PR_EMS_AB_MTA_LOCAL_DESIG MAPI property. |
+| [PR_EMS_AB_N_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_n_address/) | The PR_EMS_AB_N_ADDRESS MAPI property. |
+| [PR_EMS_AB_N_ADDRESS_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_n_address_type/) | The PR_EMS_AB_N_ADDRESS_TYPE MAPI property. |
+| [PR_EMS_AB_NT_MACHINE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nt_machine_name/) | The PR_EMS_AB_NT_MACHINE_NAME MAPI property. |
+| [PR_EMS_AB_NUM_OF_OPEN_RETRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_num_of_open_retries/) | The PR_EMS_AB_NUM_OF_OPEN_RETRIES MAPI property. |
+| [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_num_of_transfer_retries/) | The PR_EMS_AB_NUM_OF_TRANSFER_RETRIES MAPI property. |
+| [PR_EMS_AB_OBJECT_CLASS_CATEGORY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_class_category/) | The PR_EMS_AB_OBJECT_CLASS_CATEGORY MAPI property. |
+| [PR_EMS_AB_OBJECT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_version/) | The PR_EMS_AB_OBJECT_VERSION MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_containers_o/) | The PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_containers/) | The PR_EMS_AB_OFF_LINE_AB_CONTAINERS MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_schedule/) | The PR_EMS_AB_OFF_LINE_AB_SCHEDULE MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_server_o/) | The PR_EMS_AB_OFF_LINE_AB_SERVER_O MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_server/) | The PR_EMS_AB_OFF_LINE_AB_SERVER MAPI property. |
+| [PR_EMS_AB_OFF_LINE_AB_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_off_line_ab_style/) | The PR_EMS_AB_OFF_LINE_AB_STYLE MAPI property. |
+| [PR_EMS_AB_OID_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_oid_type/) | The PR_EMS_AB_OID_TYPE MAPI property. |
+| [PR_EMS_AB_OM_OBJECT_CLASS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_om_object_class/) | The PR_EMS_AB_OM_OBJECT_CLASS MAPI property. |
+| [PR_EMS_AB_OM_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_om_syntax/) | The PR_EMS_AB_OM_SYNTAX MAPI property. |
+| [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_oof_reply_to_originator/) | The PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR MAPI property. |
+| [PR_EMS_AB_OPEN_RETRY_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_open_retry_interval/) | The PR_EMS_AB_OPEN_RETRY_INTERVAL MAPI property. |
+| [PR_EMS_AB_ORGANIZATION_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_organization_name/) | The PR_EMS_AB_ORGANIZATION_NAME MAPI property. |
+| [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_organizational_unit_name/) | The PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME MAPI property. |
+| [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_original_display_table/) | The PR_EMS_AB_ORIGINAL_DISPLAY_TABLE MAPI property. |
+| [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_original_display_table_msdos/) | The PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS MAPI property. |
+| [PR_EMS_AB_OUTBOUND_SITES_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_sites_o/) | The PR_EMS_AB_OUTBOUND_SITES_O MAPI property. |
+| [PR_EMS_AB_OUTBOUND_SITES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_sites/) | The PR_EMS_AB_OUTBOUND_SITES MAPI property. |
+| [PR_EMS_AB_P_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_p_selector/) | The PR_EMS_AB_P_SELECTOR MAPI property. |
+| [PR_EMS_AB_P_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_p_selector_inbound/) | The PR_EMS_AB_P_SELECTOR_INBOUND MAPI property. |
+| [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_per_msg_dialog_display_table/) | The PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE MAPI property. |
+| [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_per_recip_dialog_display_table/) | The PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE MAPI property. |
+| [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_period_rep_sync_times/) | The PR_EMS_AB_PERIOD_REP_SYNC_TIMES MAPI property. |
+| [PR_EMS_AB_PERIOD_REPL_STAGGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_period_repl_stagger/) | The PR_EMS_AB_PERIOD_REPL_STAGGER MAPI property. |
+| [PR_EMS_AB_POSTAL_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_postal_address/) | The PR_EMS_AB_POSTAL_ADDRESS MAPI property. |
+| [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_preferred_delivery_method/) | The PR_EMS_AB_PREFERRED_DELIVERY_METHOD MAPI property. |
+| [PR_EMS_AB_PRMD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_prmd/) | The PR_EMS_AB_PRMD MAPI property. |
+| [PR_EMS_AB_PROXY_GENERATOR_DLL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_generator_dll/) | The PR_EMS_AB_PROXY_GENERATOR_DLL MAPI property. |
+| [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates_bl_o/) | The PR_EMS_AB_PUBLIC_DELEGATES_BL_O MAPI property. |
+| [PR_EMS_AB_PUBLIC_DELEGATES_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_public_delegates_bl/) | The PR_EMS_AB_PUBLIC_DELEGATES_BL MAPI property. |
+| [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_quota_notification_schedule/) | The PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE MAPI property. |
+| [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_quota_notification_style/) | The PR_EMS_AB_QUOTA_NOTIFICATION_STYLE MAPI property. |
+| [PR_EMS_AB_RANGE_LOWER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_range_lower/) | The PR_EMS_AB_RANGE_LOWER MAPI property. |
+| [PR_EMS_AB_RANGE_UPPER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_range_upper/) | The PR_EMS_AB_RANGE_UPPER MAPI property. |
+| [PR_EMS_AB_RAS_CALLBACK_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_callback_number/) | The PR_EMS_AB_RAS_CALLBACK_NUMBER MAPI property. |
+| [PR_EMS_AB_RAS_PHONE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_phone_number/) | The PR_EMS_AB_RAS_PHONE_NUMBER MAPI property. |
+| [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_phonebook_entry_name/) | The PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME MAPI property. |
+| [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_remote_srvr_name/) | The PR_EMS_AB_RAS_REMOTE_SRVR_NAME MAPI property. |
+| [PR_EMS_AB_REGISTERED_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_registered_address/) | The PR_EMS_AB_REGISTERED_ADDRESS MAPI property. |
+| [PR_EMS_AB_REMOTE_BRIDGE_HEAD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_bridge_head/) | The PR_EMS_AB_REMOTE_BRIDGE_HEAD MAPI property. |
+| [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_bridge_head_address/) | The PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS MAPI property. |
+| [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_out_bh_server_o/) | The PR_EMS_AB_REMOTE_OUT_BH_SERVER_O MAPI property. |
+| [PR_EMS_AB_REMOTE_OUT_BH_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_out_bh_server/) | The PR_EMS_AB_REMOTE_OUT_BH_SERVER MAPI property. |
+| [PR_EMS_AB_REMOTE_SITE_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_site_o/) | The PR_EMS_AB_REMOTE_SITE_O MAPI property. |
+| [PR_EMS_AB_REMOTE_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_remote_site/) | The PR_EMS_AB_REMOTE_SITE MAPI property. |
+| [PR_EMS_AB_REPLICATION_SENSITIVITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_sensitivity/) | The PR_EMS_AB_REPLICATION_SENSITIVITY MAPI property. |
+| [PR_EMS_AB_REPLICATION_STAGGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_stagger/) | The PR_EMS_AB_REPLICATION_STAGGER MAPI property. |
+| [PR_EMS_AB_REPORT_TO_ORIGINATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_report_to_originator/) | The PR_EMS_AB_REPORT_TO_ORIGINATOR MAPI property. |
+| [PR_EMS_AB_REPORT_TO_OWNER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_report_to_owner/) | The PR_EMS_AB_REPORT_TO_OWNER MAPI property. |
+| [PR_EMS_AB_REQ_SEQ](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_req_seq/) | The PR_EMS_AB_REQ_SEQ MAPI property. |
+| [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_responsible_local_dxa_o/) | The PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O MAPI property. |
+| [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_responsible_local_dxa/) | The PR_EMS_AB_RESPONSIBLE_LOCAL_DXA MAPI property. |
+| [PR_EMS_AB_RID_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rid_server_o/) | The PR_EMS_AB_RID_SERVER_O MAPI property. |
+| [PR_EMS_AB_RID_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rid_server/) | The PR_EMS_AB_RID_SERVER MAPI property. |
+| [PR_EMS_AB_ROLE_OCCUPANT_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_role_occupant_o/) | The PR_EMS_AB_ROLE_OCCUPANT_O MAPI property. |
+| [PR_EMS_AB_ROLE_OCCUPANT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_role_occupant/) | The PR_EMS_AB_ROLE_OCCUPANT MAPI property. |
+| [PR_EMS_AB_ROUTING_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_routing_list/) | The PR_EMS_AB_ROUTING_LIST MAPI property. |
+| [PR_EMS_AB_RTS_CHECKPOINT_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_checkpoint_size/) | The PR_EMS_AB_RTS_CHECKPOINT_SIZE MAPI property. |
+| [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_recovery_timeout/) | The PR_EMS_AB_RTS_RECOVERY_TIMEOUT MAPI property. |
+| [PR_EMS_AB_RTS_WINDOW_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_rts_window_size/) | The PR_EMS_AB_RTS_WINDOW_SIZE MAPI property. |
+| [PR_EMS_AB_RUNS_ON_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_runs_on_o/) | The PR_EMS_AB_RUNS_ON_O MAPI property. |
+| [PR_EMS_AB_RUNS_ON](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_runs_on/) | The PR_EMS_AB_RUNS_ON MAPI property. |
+| [PR_EMS_AB_S_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_s_selector/) | The PR_EMS_AB_S_SELECTOR MAPI property. |
+| [PR_EMS_AB_S_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_s_selector_inbound/) | The PR_EMS_AB_S_SELECTOR_INBOUND MAPI property. |
+| [PR_EMS_AB_SEARCH_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_search_flags/) | The PR_EMS_AB_SEARCH_FLAGS MAPI property. |
+| [PR_EMS_AB_SEARCH_GUIDE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_search_guide/) | The PR_EMS_AB_SEARCH_GUIDE MAPI property. |
+| [PR_EMS_AB_SEE_ALSO_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_see_also_o/) | The PR_EMS_AB_SEE_ALSO_O MAPI property. |
+| [PR_EMS_AB_SEE_ALSO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_see_also/) | The PR_EMS_AB_SEE_ALSO MAPI property. |
+| [PR_EMS_AB_SERIAL_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_serial_number/) | The PR_EMS_AB_SERIAL_NUMBER MAPI property. |
+| [PR_EMS_AB_SERVICE_ACTION_FIRST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_first/) | The PR_EMS_AB_SERVICE_ACTION_FIRST MAPI property. |
+| [PR_EMS_AB_SERVICE_ACTION_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_other/) | The PR_EMS_AB_SERVICE_ACTION_OTHER MAPI property. |
+| [PR_EMS_AB_SERVICE_ACTION_SECOND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_action_second/) | The PR_EMS_AB_SERVICE_ACTION_SECOND MAPI property. |
+| [PR_EMS_AB_SERVICE_RESTART_DELAY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_restart_delay/) | The PR_EMS_AB_SERVICE_RESTART_DELAY MAPI property. |
+| [PR_EMS_AB_SERVICE_RESTART_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_service_restart_message/) | The PR_EMS_AB_SERVICE_RESTART_MESSAGE MAPI property. |
+| [PR_EMS_AB_SESSION_DISCONNECT_TIMER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_session_disconnect_timer/) | The PR_EMS_AB_SESSION_DISCONNECT_TIMER MAPI property. |
+| [PR_EMS_AB_SITE_AFFINITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_affinity/) | The PR_EMS_AB_SITE_AFFINITY MAPI property. |
+| [PR_EMS_AB_SITE_PROXY_SPACE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_proxy_space/) | The PR_EMS_AB_SITE_PROXY_SPACE MAPI property. |
+| [PR_EMS_AB_SPACE_LAST_COMPUTED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_space_last_computed/) | The PR_EMS_AB_SPACE_LAST_COMPUTED MAPI property. |
+| [PR_EMS_AB_STREET_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_street_address/) | The PR_EMS_AB_STREET_ADDRESS MAPI property. |
+| [PR_EMS_AB_SUB_REFS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_refs_o/) | The PR_EMS_AB_SUB_REFS_O MAPI property. |
+| [PR_EMS_AB_SUB_REFS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_refs/) | The PR_EMS_AB_SUB_REFS MAPI property. |
+| [PR_EMS_AB_SUBMISSION_CONT_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_submission_cont_length/) | The PR_EMS_AB_SUBMISSION_CONT_LENGTH MAPI property. |
+| [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supported_application_context/) | The PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT MAPI property. |
+| [PR_EMS_AB_SUPPORTING_STACK_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_o/) | The PR_EMS_AB_SUPPORTING_STACK_O MAPI property. |
+| [PR_EMS_AB_SUPPORTING_STACK](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack/) | The PR_EMS_AB_SUPPORTING_STACK MAPI property. |
+| [PR_EMS_AB_SUPPORTING_STACK_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_bl_o/) | The PR_EMS_AB_SUPPORTING_STACK_BL_O MAPI property. |
+| [PR_EMS_AB_SUPPORTING_STACK_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supporting_stack_bl/) | The PR_EMS_AB_SUPPORTING_STACK_BL MAPI property. |
+| [PR_EMS_AB_T_SELECTOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_t_selector/) | The PR_EMS_AB_T_SELECTOR MAPI property. |
+| [PR_EMS_AB_T_SELECTOR_INBOUND](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_t_selector_inbound/) | The PR_EMS_AB_T_SELECTOR_INBOUND MAPI property. |
+| [PR_EMS_AB_TARGET_MTAS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_target_mtas/) | The PR_EMS_AB_TARGET_MTAS MAPI property. |
+| [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_teletex_terminal_identifier/) | The PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER MAPI property. |
+| [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_temp_assoc_threshold/) | The PR_EMS_AB_TEMP_ASSOC_THRESHOLD MAPI property. |
+| [PR_EMS_AB_TOMBSTONE_LIFETIME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_tombstone_lifetime/) | The PR_EMS_AB_TOMBSTONE_LIFETIME MAPI property. |
+| [PR_EMS_AB_TRACKING_LOG_PATH_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_tracking_log_path_name/) | The PR_EMS_AB_TRACKING_LOG_PATH_NAME MAPI property. |
+| [PR_EMS_AB_TRANS_RETRY_MINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trans_retry_mins/) | The PR_EMS_AB_TRANS_RETRY_MINS MAPI property. |
+| [PR_EMS_AB_TRANS_TIMEOUT_MINS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trans_timeout_mins/) | The PR_EMS_AB_TRANS_TIMEOUT_MINS MAPI property. |
+| [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_retry_interval/) | The PR_EMS_AB_TRANSFER_RETRY_INTERVAL MAPI property. |
+| [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_non_urgent/) | The PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT MAPI property. |
+| [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_normal/) | The PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL MAPI property. |
+| [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transfer_timeout_urgent/) | The PR_EMS_AB_TRANSFER_TIMEOUT_URGENT MAPI property. |
+| [PR_EMS_AB_TRANSLATION_TABLE_USED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_translation_table_used/) | The PR_EMS_AB_TRANSLATION_TABLE_USED MAPI property. |
+| [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_transport_expedited_data/) | The PR_EMS_AB_TRANSPORT_EXPEDITED_DATA MAPI property. |
+| [PR_EMS_AB_TRUST_LEVEL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_trust_level/) | The PR_EMS_AB_TRUST_LEVEL MAPI property. |
+| [PR_EMS_AB_TURN_REQUEST_THRESHOLD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_turn_request_threshold/) | The PR_EMS_AB_TURN_REQUEST_THRESHOLD MAPI property. |
+| [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_two_way_alternate_facility/) | The PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY MAPI property. |
+| [PR_EMS_AB_UNAUTH_ORIG_BL_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig_bl_o/) | The PR_EMS_AB_UNAUTH_ORIG_BL_O MAPI property. |
+| [PR_EMS_AB_UNAUTH_ORIG_BL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig_bl/) | The PR_EMS_AB_UNAUTH_ORIG_BL MAPI property. |
+| [PR_EMS_AB_USER_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_user_password/) | The PR_EMS_AB_USER_PASSWORD MAPI property. |
+| [PR_EMS_AB_USN_CREATED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_created/) | The PR_EMS_AB_USN_CREATED MAPI property. |
+| [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_dsa_last_obj_removed/) | The PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED MAPI property. |
+| [PR_EMS_AB_USN_LAST_OBJ_REM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_last_obj_rem/) | The PR_EMS_AB_USN_LAST_OBJ_REM MAPI property. |
+| [PR_EMS_AB_USN_SOURCE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_source/) | The PR_EMS_AB_USN_SOURCE MAPI property. |
+| [PR_EMS_AB_X121_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x121_address/) | The PR_EMS_AB_X121_ADDRESS MAPI property. |
+| [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_call_user_data_incoming/) | The PR_EMS_AB_X25_CALL_USER_DATA_INCOMING MAPI property. |
+| [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_call_user_data_outgoing/) | The PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING MAPI property. |
+| [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_facilities_data_incoming/) | The PR_EMS_AB_X25_FACILITIES_DATA_INCOMING MAPI property. |
+| [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_facilities_data_outgoing/) | The PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING MAPI property. |
+| [PR_EMS_AB_X25_LEASED_LINE_PORT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_leased_line_port/) | The PR_EMS_AB_X25_LEASED_LINE_PORT MAPI property. |
+| [PR_EMS_AB_X25_LEASED_OR_SWITCHED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_leased_or_switched/) | The PR_EMS_AB_X25_LEASED_OR_SWITCHED MAPI property. |
+| [PR_EMS_AB_X25_REMOTE_MTA_PHONE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x25_remote_mta_phone/) | The PR_EMS_AB_X25_REMOTE_MTA_PHONE MAPI property. |
+| [PR_EMS_AB_X400_ATTACHMENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x400_attachment_type/) | The PR_EMS_AB_X400_ATTACHMENT_TYPE MAPI property. |
+| [PR_EMS_AB_X400_SELECTOR_SYNTAX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x400_selector_syntax/) | The PR_EMS_AB_X400_SELECTOR_SYNTAX MAPI property. |
+| [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_access_control_list/) | The PR_EMS_AB_X500_ACCESS_CONTROL_LIST MAPI property. |
+| [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_non_urgent/) | The PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT MAPI property. |
+| [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_normal/) | The PR_EMS_AB_XMIT_TIMEOUT_NORMAL MAPI property. |
+| [PR_EMS_AB_XMIT_TIMEOUT_URGENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_xmit_timeout_urgent/) | The PR_EMS_AB_XMIT_TIMEOUT_URGENT MAPI property. |
+| [PR_EMS_AB_SITE_FOLDER_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_guid/) | The PR_EMS_AB_SITE_FOLDER_GUID MAPI property. |
+| [PR_EMS_AB_SITE_FOLDER_SERVER_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_server_o/) | The PR_EMS_AB_SITE_FOLDER_SERVER_O MAPI property. |
+| [PR_EMS_AB_SITE_FOLDER_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_site_folder_server/) | The PR_EMS_AB_SITE_FOLDER_SERVER MAPI property. |
+| [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replication_mail_msg_size/) | The PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE MAPI property. |
+| [PR_EMS_AB_MAXIMUM_OBJECT_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_maximum_object_id/) | The PR_EMS_AB_MAXIMUM_OBJECT_ID MAPI property. |
+| [PR_EMS_AB_NETWORK_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_network_address/) | The PR_EMS_AB_NETWORK_ADDRESS MAPI property. |
+| [PR_EMS_AB_LDAP_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ldap_display_name/) | The PR_EMS_AB_LDAP_DISPLAY_NAME MAPI property. |
+| [PR_EMS_AB_SCHEMA_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_schema_flags/) | The PR_EMS_AB_SCHEMA_FLAGS MAPI property. |
+| [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_bridgehead_servers_o/) | The PR_EMS_AB_BRIDGEHEAD_SERVERS_O MAPI property. |
+| [PR_EMS_AB_BRIDGEHEAD_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_bridgehead_servers/) | The PR_EMS_AB_BRIDGEHEAD_SERVERS MAPI property. |
+| [PR_EMS_AB_WWW_HOME_PAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_www_home_page/) | The PR_EMS_AB_WWW_HOME_PAGE MAPI property. |
+| [PR_EMS_AB_NNTP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_content_format/) | The PR_EMS_AB_NNTP_CONTENT_FORMAT MAPI property. |
+| [PR_EMS_AB_POP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pop_content_format/) | The PR_EMS_AB_POP_CONTENT_FORMAT MAPI property. |
+| [PR_EMS_AB_LANGUAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_language/) | The PR_EMS_AB_LANGUAGE MAPI property. |
+| [PR_EMS_AB_POP_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_pop_character_set/) | The PR_EMS_AB_POP_CHARACTER_SET MAPI property. |
+| [PR_EMS_AB_USN_INTERSITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usn_intersite/) | The PR_EMS_AB_USN_INTERSITE MAPI property. |
+| [PR_EMS_AB_SUB_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_sub_site/) | The PR_EMS_AB_SUB_SITE MAPI property. |
+| [PR_EMS_AB_SCHEMA_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_schema_version/) | The PR_EMS_AB_SCHEMA_VERSION MAPI property. |
+| [PR_EMS_AB_NNTP_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_character_set/) | The PR_EMS_AB_NNTP_CHARACTER_SET MAPI property. |
+| [PR_EMS_AB_USE_SERVER_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_use_server_values/) | The PR_EMS_AB_USE_SERVER_VALUES MAPI property. |
+| [PR_EMS_AB_ENABLED_PROTOCOLS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_protocols/) | The PR_EMS_AB_ENABLED_PROTOCOLS MAPI property. |
+| [PR_EMS_AB_CONNECTION_LIST_FILTER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_list_filter/) | The PR_EMS_AB_CONNECTION_LIST_FILTER MAPI property. |
+| [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_available_authorization_packages/) | The PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES MAPI property. |
+| [PR_EMS_AB_CHARACTER_SET_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_character_set_list/) | The PR_EMS_AB_CHARACTER_SET_LIST MAPI property. |
+| [PR_EMS_AB_USE_SITE_VALUES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_use_site_values/) | The PR_EMS_AB_USE_SITE_VALUES MAPI property. |
+| [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_authorization_packages/) | The PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES MAPI property. |
+| [PR_EMS_AB_CHARACTER_SET](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_character_set/) | The PR_EMS_AB_CHARACTER_SET MAPI property. |
+| [PR_EMS_AB_CONTENT_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_content_type/) | The PR_EMS_AB_CONTENT_TYPE MAPI property. |
+| [PR_EMS_AB_ANONYMOUS_ACCESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_anonymous_access/) | The PR_EMS_AB_ANONYMOUS_ACCESS MAPI property. |
+| [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_control_msg_folder_id/) | The PR_EMS_AB_CONTROL_MSG_FOLDER_ID MAPI property. |
+| [PR_EMS_AB_USENET_SITE_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_usenet_site_name/) | The PR_EMS_AB_USENET_SITE_NAME MAPI property. |
+| [PR_EMS_AB_CONTROL_MSG_RULES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_control_msg_rules/) | The PR_EMS_AB_CONTROL_MSG_RULES MAPI property. |
+| [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_available_distributions/) | The PR_EMS_AB_AVAILABLE_DISTRIBUTIONS MAPI property. |
+| [PR_EMS_AB_OUTBOUND_HOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_host/) | The PR_EMS_AB_OUTBOUND_HOST MAPI property. |
+| [PR_EMS_AB_INBOUND_HOST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_host/) | The PR_EMS_AB_INBOUND_HOST MAPI property. |
+| [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outgoing_msg_size_limit/) | The PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT MAPI property. |
+| [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_incoming_msg_size_limit/) | The PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT MAPI property. |
+| [PR_EMS_AB_SEND_TNEF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_send_tnef/) | The PR_EMS_AB_SEND_TNEF MAPI property. |
+| [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authorized_password_confirm/) | The PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM MAPI property. |
+| [PR_EMS_AB_INBOUND_NEWSFEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_newsfeed/) | The PR_EMS_AB_INBOUND_NEWSFEED MAPI property. |
+| [PR_EMS_AB_NEWSFEED_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsfeed_type/) | The PR_EMS_AB_NEWSFEED_TYPE MAPI property. |
+| [PR_EMS_AB_OUTBOUND_NEWSFEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_newsfeed/) | The PR_EMS_AB_OUTBOUND_NEWSFEED MAPI property. |
+| [PR_EMS_AB_NEWSGROUP_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsgroup_list/) | The PR_EMS_AB_NEWSGROUP_LIST MAPI property. |
+| [PR_EMS_AB_NNTP_DISTRIBUTIONS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_distributions/) | The PR_EMS_AB_NNTP_DISTRIBUTIONS MAPI property. |
+| [PR_EMS_AB_NEWSGROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_newsgroup/) | The PR_EMS_AB_NEWSGROUP MAPI property. |
+| [PR_EMS_AB_MODERATOR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_moderator/) | The PR_EMS_AB_MODERATOR MAPI property. |
+| [PR_EMS_AB_AUTHENTICATION_TO_USE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_authentication_to_use/) | The PR_EMS_AB_AUTHENTICATION_TO_USE MAPI property. |
+| [PR_EMS_AB_HTTP_PUB_GAL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_gal/) | The PR_EMS_AB_HTTP_PUB_GAL MAPI property. |
+| [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_gal_limit/) | The PR_EMS_AB_HTTP_PUB_GAL_LIMIT MAPI property. |
+| [PR_EMS_AB_HTTP_PUB_PF](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_pf/) | The PR_EMS_AB_HTTP_PUB_PF MAPI property. |
+| [PR_EMS_AB_X500_RDN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_rdn/) | The PR_EMS_AB_X500_RDN MAPI property. |
+| [PR_EMS_AB_X500_NC](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x500_nc/) | The PR_EMS_AB_X500_NC MAPI property. |
+| [PR_EMS_AB_REFERRAL_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_referral_list/) | The PR_EMS_AB_REFERRAL_LIST MAPI property. |
+| [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_distributions_flag/) | The PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG MAPI property. |
+| [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_protocol_cfg_nntp_o/) | The PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O MAPI property. |
+| [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_assoc_protocol_cfg_nntp/) | The PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP MAPI property. |
+| [PR_EMS_AB_NNTP_NEWSFEEDS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_newsfeeds_o/) | The PR_EMS_AB_NNTP_NEWSFEEDS_O MAPI property. |
+| [PR_EMS_AB_NNTP_NEWSFEEDS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_nntp_newsfeeds/) | The PR_EMS_AB_NNTP_NEWSFEEDS MAPI property. |
+| [PR_EMS_AB_ENABLED_PROTOCOL_CFG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled_protocol_cfg/) | The PR_EMS_AB_ENABLED_PROTOCOL_CFG MAPI property. |
+| [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_pub_ab_attributes/) | The PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES MAPI property. |
+| [PR_EMS_AB_HTTP_SERVERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_http_servers/) | The PR_EMS_AB_HTTP_SERVERS MAPI property. |
+| [PR_EMS_AB_MODERATED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_moderated/) | The PR_EMS_AB_MODERATED MAPI property. |
+| [PR_EMS_AB_RAS_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_account/) | The PR_EMS_AB_RAS_ACCOUNT MAPI property. |
+| [PR_EMS_AB_RAS_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ras_password/) | The PR_EMS_AB_RAS_PASSWORD MAPI property. |
+| [PR_EMS_AB_INCOMING_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_incoming_password/) | The PR_EMS_AB_INCOMING_PASSWORD MAPI property. |
+| [PR_EMS_AB_OUTBOUND_HOST_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_outbound_host_type/) | The PR_EMS_AB_OUTBOUND_HOST_TYPE MAPI property. |
+| [PR_EMS_AB_PROXY_GENERATION_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_proxy_generation_enabled/) | The PR_EMS_AB_PROXY_GENERATION_ENABLED MAPI property. |
+| [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_root_newsgroups_folder_id/) | The PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID MAPI property. |
+| [PR_EMS_AB_CONNECTION_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_type/) | The PR_EMS_AB_CONNECTION_TYPE MAPI property. |
+| [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_connection_list_filter_type/) | The PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE MAPI property. |
+| [PR_EMS_AB_PORT_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_port_number/) | The PR_EMS_AB_PORT_NUMBER MAPI property. |
+| [PR_EMS_AB_PROTOCOL_SETTINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_protocol_settings/) | The PR_EMS_AB_PROTOCOL_SETTINGS MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_1/) | The PR_EMS_AB_GROUP_BY_ATTR_1 MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_2/) | The PR_EMS_AB_GROUP_BY_ATTR_2 MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_3/) | The PR_EMS_AB_GROUP_BY_ATTR_3 MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_4](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_4/) | The PR_EMS_AB_GROUP_BY_ATTR_4 MAPI property. |
+| [PR_EMS_AB_VIEW_SITE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_site/) | The PR_EMS_AB_VIEW_SITE MAPI property. |
+| [PR_EMS_AB_VIEW_CONTAINER_1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_1/) | The PR_EMS_AB_VIEW_CONTAINER_1 MAPI property. |
+| [PR_EMS_AB_VIEW_CONTAINER_2](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_2/) | The PR_EMS_AB_VIEW_CONTAINER_2 MAPI property. |
+| [PR_EMS_AB_VIEW_CONTAINER_3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_container_3/) | The PR_EMS_AB_VIEW_CONTAINER_3 MAPI property. |
+| [PR_EMS_AB_PROMO_EXPIRATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_promo_expiration/) | The PR_EMS_AB_PROMO_EXPIRATION MAPI property. |
+| [PR_EMS_AB_DISABLED_GATEWAY_PROXY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_disabled_gateway_proxy/) | The PR_EMS_AB_DISABLED_GATEWAY_PROXY MAPI property. |
+| [PR_EMS_AB_COMPROMISED_KEY_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_compromised_key_list/) | The PR_EMS_AB_COMPROMISED_KEY_LIST MAPI property. |
+| [PR_EMS_AB_INSADMIN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_insadmin_o/) | The PR_EMS_AB_INSADMIN_O MAPI property. |
+| [PR_EMS_AB_INSADMIN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_insadmin/) | The PR_EMS_AB_INSADMIN MAPI property. |
+| [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_override_nntp_content_format/) | The PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT MAPI property. |
+| [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_view_containers_o/) | The PR_EMS_AB_OBJ_VIEW_CONTAINERS_O MAPI property. |
+| [PR_EMS_AB_OBJ_VIEW_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_obj_view_containers/) | The PR_EMS_AB_OBJ_VIEW_CONTAINERS MAPI property. |
+| [PR_EMS_AB_VIEW_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_flags/) | The PR_EMS_AB_VIEW_FLAGS MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_str/) | The PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_dn_o/) | The PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O MAPI property. |
+| [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_group_by_attr_value_dn/) | The PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN MAPI property. |
+| [PR_EMS_AB_VIEW_DEFINITION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_view_definition/) | The PR_EMS_AB_VIEW_DEFINITION MAPI property. |
+| [PR_EMS_AB_MIME_TYPES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mime_types/) | The PR_EMS_AB_MIME_TYPES MAPI property. |
+| [PR_EMS_AB_LDAP_SEARCH_CFG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_ldap_search_cfg/) | The PR_EMS_AB_LDAP_SEARCH_CFG MAPI property. |
+| [PR_EMS_AB_INBOUND_DN_O](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_dn_o/) | The PR_EMS_AB_INBOUND_DN_O MAPI property. |
+| [PR_EMS_AB_INBOUND_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_dn/) | The PR_EMS_AB_INBOUND_DN MAPI property. |
+| [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_newsfeed_type/) | The PR_EMS_AB_INBOUND_NEWSFEED_TYPE MAPI property. |
+| [PR_EMS_AB_INBOUND_ACCEPT_ALL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_inbound_accept_all/) | The PR_EMS_AB_INBOUND_ACCEPT_ALL MAPI property. |
+| [PR_EMS_AB_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enabled/) | The PR_EMS_AB_ENABLED MAPI property. |
+| [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_preserve_internet_content/) | The PR_EMS_AB_PRESERVE_INTERNET_CONTENT MAPI property. |
+| [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_disable_deferred_commit/) | The PR_EMS_AB_DISABLE_DEFERRED_COMMIT MAPI property. |
+| [PR_EMS_AB_CLIENT_ACCESS_ENABLED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_client_access_enabled/) | The PR_EMS_AB_CLIENT_ACCESS_ENABLED MAPI property. |
+| [PR_EMS_AB_REQUIRE_SSL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_require_ssl/) | The PR_EMS_AB_REQUIRE_SSL MAPI property. |
+| [PR_EMS_AB_ANONYMOUS_ACCOUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_anonymous_account/) | The PR_EMS_AB_ANONYMOUS_ACCOUNT MAPI property. |
+| [PR_EMS_AB_CERTIFICATE_CHAIN_V3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_chain_v3/) | The PR_EMS_AB_CERTIFICATE_CHAIN_V3 MAPI property. |
+| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list_v3/) | The PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3 MAPI property. |
+| [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_certificate_revocation_list_v1/) | The PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1 MAPI property. |
+| [PR_EMS_AB_CROSS_CERTIFICATE_CRL](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_cross_certificate_crl/) | The PR_EMS_AB_CROSS_CERTIFICATE_CRL MAPI property. |
+| [PR_EMS_AB_SEND_EMAIL_MESSAGE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_send_email_message/) | The PR_EMS_AB_SEND_EMAIL_MESSAGE MAPI property. |
+| [PR_EMS_AB_ENABLE_COMPATIBILITY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enable_compatibility/) | The PR_EMS_AB_ENABLE_COMPATIBILITY MAPI property. |
+| [PR_EMS_AB_SMIME_ALG_LIST_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_list_na/) | The PR_EMS_AB_SMIME_ALG_LIST_NA MAPI property. |
+| [PR_EMS_AB_SMIME_ALG_LIST_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_list_other/) | The PR_EMS_AB_SMIME_ALG_LIST_OTHER MAPI property. |
+| [PR_EMS_AB_SMIME_ALG_SELECTED_NA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_selected_na/) | The PR_EMS_AB_SMIME_ALG_SELECTED_NA MAPI property. |
+| [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_smime_alg_selected_other/) | The PR_EMS_AB_SMIME_ALG_SELECTED_OTHER MAPI property. |
+| [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_default_message_format/) | The PR_EMS_AB_DEFAULT_MESSAGE_FORMAT MAPI property. |
+| [PR_EMS_AB_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_type/) | The PR_EMS_AB_TYPE MAPI property. |
+| [PR_EMS_AB_DO_OAB_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_do_oab_version/) | The PR_EMS_AB_DO_OAB_VERSION MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_system_guid/) | The PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_USER_ID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_user_id/) | The PR_EMS_AB_VOICE_MAIL_USER_ID MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_PASSWORD](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_password/) | The PR_EMS_AB_VOICE_MAIL_PASSWORD MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_recorded_name/) | The PR_EMS_AB_VOICE_MAIL_RECORDED_NAME MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_GREETINGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_greetings/) | The PR_EMS_AB_VOICE_MAIL_GREETINGS MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_FLAGS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_flags/) | The PR_EMS_AB_VOICE_MAIL_FLAGS MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_VOLUME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_volume/) | The PR_EMS_AB_VOICE_MAIL_VOLUME MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_SPEED](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_speed/) | The PR_EMS_AB_VOICE_MAIL_SPEED MAPI property. |
+| [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_voice_mail_recording_length/) | The PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH MAPI property. |
+| [PR_EMS_AB_DISPLAY_NAME_SUFFIX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_name_suffix/) | The PR_EMS_AB_DISPLAY_NAME_SUFFIX MAPI property. |
+| [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_attribute_certificate/) | The PR_EMS_AB_ATTRIBUTE_CERTIFICATE MAPI property. |
+| [PR_EMS_AB_DELTA_REVOCATION_LIST](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delta_revocation_list/) | The PR_EMS_AB_DELTA_REVOCATION_LIST MAPI property. |
+| [PR_EMS_AB_SECURITY_POLICY](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_security_policy/) | The PR_EMS_AB_SECURITY_POLICY MAPI property. |
+| [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_support_smime_signatures/) | The PR_EMS_AB_SUPPORT_SMIME_SIGNATURES MAPI property. |
+| [PR_EMS_AB_DELEGATE_USER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_delegate_user/) | The PR_EMS_AB_DELEGATE_USER MAPI property. |
+| [PR_EMS_AB_LIST_PUBLIC_FOLDERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_list_public_folders/) | The PR_EMS_AB_LIST_PUBLIC_FOLDERS MAPI property. |
+| [PR_EMS_AB_LABELEDURI](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_labeleduri/) | The PR_EMS_AB_LABELEDURI MAPI property. |
+| [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_return_exact_msg_size/) | The PR_EMS_AB_RETURN_EXACT_MSG_SIZE MAPI property. |
+| [PR_EMS_AB_GENERATION_QUALIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_generation_qualifier/) | The PR_EMS_AB_GENERATION_QUALIFIER MAPI property. |
+| [PR_EMS_AB_HOUSE_IDENTIFIER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_house_identifier/) | The PR_EMS_AB_HOUSE_IDENTIFIER MAPI property. |
+| [PR_EMS_AB_SUPPORTED_ALGORITHMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_supported_algorithms/) | The PR_EMS_AB_SUPPORTED_ALGORITHMS MAPI property. |
+| [PR_EMS_AB_DMD_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dmd_name/) | The PR_EMS_AB_DMD_NAME MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_11/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_11 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_12/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_12 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_13/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_13 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_14/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_14 MAPI property. |
+| [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_extension_attribute_15/) | The PR_EMS_AB_EXTENSION_ATTRIBUTE_15 MAPI property. |
+| [PR_EMS_AB_REPLICATED_OBJECT_VERSION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_replicated_object_version/) | The PR_EMS_AB_REPLICATED_OBJECT_VERSION MAPI property. |
+| [PR_EMS_AB_MAIL_DROP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_mail_drop/) | The PR_EMS_AB_MAIL_DROP MAPI property. |
+| [PR_EMS_AB_FORWARDING_ADDRESS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_forwarding_address/) | The PR_EMS_AB_FORWARDING_ADDRESS MAPI property. |
+| [PR_EMS_AB_FORM_DATA](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_form_data/) | The PR_EMS_AB_FORM_DATA MAPI property. |
+| [PR_EMS_AB_OWA_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_owa_server/) | The PR_EMS_AB_OWA_SERVER MAPI property. |
+| [PR_EMS_AB_EMPLOYEE_NUMBER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_employee_number/) | The PR_EMS_AB_EMPLOYEE_NUMBER MAPI property. |
+| [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_telephone_personal_pager/) | The PR_EMS_AB_TELEPHONE_PERSONAL_PAGER MAPI property. |
+| [PR_EMS_AB_EMPLOYEE_TYPE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_employee_type/) | The PR_EMS_AB_EMPLOYEE_TYPE MAPI property. |
+| [PR_EMS_AB_X509_CERT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_x509_cert/) | The PR_EMS_AB_X509_CERT MAPI property. |
+| [PR_EMS_AB_PERSONAL_TITLE](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_personal_title/) | The PR_EMS_AB_PERSONAL_TITLE MAPI property. |
+| [PR_EMS_AB_LANGUAGE_ISO639](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_language_iso639/) | The PR_EMS_AB_LANGUAGE_ISO639 MAPI property. |
+| [PR_EMS_AB_OBJECT_GUID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_guid/) | The PR_EMS_AB_OBJECT_GUID MAPI property. |
+| [PR_EMS_AB_PHONETIC_GIVEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_given_name/) | The PR_EMS_AB_PHONETIC_GIVEN_NAME MAPI property. |
+| [PR_EMS_AB_PHONETIC_SURNAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_surname/) | The PR_EMS_AB_PHONETIC_SURNAME MAPI property. |
+| [PR_EMS_AB_PHONETIC_DEPARTMENT_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_department_name/) | The PR_EMS_AB_PHONETIC_DEPARTMENT_NAME MAPI property. |
+| [PR_EMS_AB_PHONETIC_COMPANY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_company_name/) | The PR_EMS_AB_PHONETIC_COMPANY_NAME MAPI property. |
+| [PR_EMS_AB_PHONETIC_DISPLAY_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_phonetic_display_name/) | The PR_EMS_AB_PHONETIC_DISPLAY_NAME MAPI property. |
+| [PR_EMS_AB_DISPLAY_TYPE_EX](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_display_type_ex/) | The PR_EMS_AB_DISPLAY_TYPE_EX MAPI property. |
+| [PR_EMS_AB_HAB_SHOW_IN_DEPARTMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_show_in_departments/) | The PR_EMS_AB_HAB_SHOW_IN_DEPARTMENTS MAPI property. |
+| [PR_EMS_AB_ROOM_CONTAINERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_room_containers/) | The PR_EMS_AB_ROOM_CONTAINERS MAPI property. |
+| [PR_EMS_AB_HAB_DEPARTMENT_MEMBERS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_department_members/) | The PR_EMS_AB_HAB_DEPARTMENT_MEMBERS MAPI property. |
+| [PR_EMS_AB_HAB_ROOT_DEPARTMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_root_department/) | The PR_EMS_AB_HAB_ROOT_DEPARTMENT MAPI property. |
+| [PR_EMS_AB_HAB_PARENT_DEPARTMENT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_parent_department/) | The PR_EMS_AB_HAB_PARENT_DEPARTMENT MAPI property. |
+| [PR_EMS_AB_HAB_CHILD_DEPARTMENTS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_child_departments/) | The PR_EMS_AB_HAB_CHILD_DEPARTMENTS MAPI property. |
+| [PR_EMS_AB_THUMBNAIL_PHOTO](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_thumbnail_photo/) | The PR_EMS_AB_THUMBNAIL_PHOTO MAPI property. |
+| [PR_EMS_AB_ORG_UNIT_ROOT_DN](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_org_unit_root_dn/) | The PR_EMS_AB_ORG_UNIT_ROOT_DN MAPI property. |
+| [PR_EMS_AB_DL_SENDER_HINT_TRANSLATIONS_W](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_sender_hint_translations_w/) | The PR_EMS_AB_DL_SENDER_HINT_TRANSLATIONS_W MAPI property. |
+| [PR_EMS_AB_ENABLE_MODERATION](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_enable_moderation/) | The PR_EMS_AB_ENABLE_MODERATION MAPI property. |
+| [PR_EMS_AB_UM_SPOKEN_NAME](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_um_spoken_name/) | The PR_EMS_AB_UM_SPOKEN_NAME MAPI property. |
+| [PR_EMS_AB_AUTH_ORIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_auth_orig/) | The PR_EMS_AB_AUTH_ORIG MAPI property. |
+| [PR_EMS_AB_UNAUTH_ORIG](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_unauth_orig/) | The PR_EMS_AB_UNAUTH_ORIG MAPI property. |
+| [PR_EMS_AB_DL_MEM_SUBMIT_PERMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_submit_perms/) | The PR_EMS_AB_DL_MEM_SUBMIT_PERMS MAPI property. |
+| [PR_EMS_AB_DL_MEM_REJECT_PERMS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_mem_reject_perms/) | The PR_EMS_AB_DL_MEM_REJECT_PERMS MAPI property. |
+| [PR_EMS_AB_HAB_IS_HIERARCHICAL_GROUP](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hab_is_hierarchical_group/) | The PR_EMS_AB_HAB_IS_HIERARCHICAL_GROUP MAPI property. |
+| [PR_EMS_AB_DL_TOTAL_MEMBER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_total_member_count/) | The PR_EMS_AB_DL_TOTAL_MEMBER_COUNT MAPI property. |
+| [PR_EMS_AB_DL_EXTERNAL_MEMBER_COUNT](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dl_external_member_count/) | The PR_EMS_AB_DL_EXTERNAL_MEMBER_COUNT MAPI property. |
+| [PR_EMS_AB_OTHER_RECIPS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_other_recips/) | The PR_EMS_AB_OTHER_RECIPS MAPI property. |
+| [PR_EMS_AB_CHILD_RDNS](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_child_rdns/) | The PR_EMS_AB_CHILD_RDNS MAPI property. |
+| [PR_EMS_AB_HIERARCHY_PATH](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_hierarchy_path/) | The PR_EMS_AB_HIERARCHY_PATH MAPI property. |
+| [PR_EMS_AB_OBJECT_OID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_object_oid/) | The PR_EMS_AB_OBJECT_OID MAPI property. |
+| [PR_EMS_AB_IS_MASTER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_is_master/) | The PR_EMS_AB_IS_MASTER MAPI property. |
+| [PR_EMS_AB_PARENT_ENTRYID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_parent_entryid/) | The PR_EMS_AB_PARENT_ENTRYID MAPI property. |
+| [PR_EMS_AB_CONTAINERID](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_containerid/) | The PR_EMS_AB_CONTAINERID MAPI property. |
+| [PR_EMS_AB_SERVER](/metadata/python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_server/) | The PR_EMS_AB_SERVER MAPI property. |
 
 ### See Also
 * module [`groupdocs.metadata.formats.email`](/metadata/python-net/groupdocs.metadata.formats.email/)

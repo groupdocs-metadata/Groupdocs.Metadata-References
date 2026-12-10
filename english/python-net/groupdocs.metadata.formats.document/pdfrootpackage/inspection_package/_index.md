@@ -13,9 +13,6 @@ weight: 2030
 
 The metadata package containing inspection results for the document.
 
-Learn more:
-- Working with metadata in PDF documents (https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+PDF+documents)
-
 ### Definition:
 ```python
 @property

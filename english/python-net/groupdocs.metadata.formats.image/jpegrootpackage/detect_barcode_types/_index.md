@@ -13,9 +13,6 @@ weight: 1010
 
 Extracts the types of the barcodes presented in the image.
 
-Learn more:
-- [Working with metadata in JPEG images](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+JPEG+images)
-
 ```python
 def detect_barcode_types(self):
     ...
@@ -26,10 +23,11 @@ def detect_barcode_types(self):
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, Constants, JpegRootPackage
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.formats.image import JpegRootPackage
 
-with Metadata(Constants.JpegWithBarcodes) as metadata:
-    root = metadata.get_root_package(JpegRootPackage)
+with Metadata("barcodes.jpg") as metadata:
+    root = metadata.get_root_package()
     barcode_types = root.detect_barcode_types()
     for barcode_type in barcode_types:
         print(barcode_type)

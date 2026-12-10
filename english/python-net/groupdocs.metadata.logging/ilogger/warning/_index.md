@@ -5,15 +5,13 @@ description: "Writes a warning log message."
 type: docs
 url: /python-net/groupdocs.metadata.logging/ilogger/warning/
 is_root: false
-weight: 1070
+weight: 1030
 ---
 
 
 ## warning {#message}
 
-Writes a warning log message.
-
-Warning log messages provide information about unexpected and recoverable events in the application flow.
+Writes a warning log message. Warning log messages provide information about unexpected and recoverable events in the application flow.
 
 ```python
 def warning(self, message):
@@ -23,6 +21,15 @@ def warning(self, message):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | message | `str` | The error message. |
+
+### Aliases
+
+These names call `warning` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `warning_file` | `warning_file(message)` |
+| `warning_string` | `warning_string(message)` |
 
 ### See Also
 * class [`ILogger`](/metadata/python-net/groupdocs.metadata.logging/ilogger/)

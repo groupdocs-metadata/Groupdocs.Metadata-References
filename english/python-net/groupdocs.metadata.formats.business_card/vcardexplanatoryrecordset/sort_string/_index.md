@@ -1,7 +1,7 @@
 ---
 title: sort_string property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The family name or given name text to be used for national-language-specific sorting of the VCardIdentificationRecordset.formattednames and VCardIdentificationRecordset.name types."
+description: "The family name or given name text to be used for national-language-specific sorting of the VCardIdentificationRecordset.formatted_names and VCardIdentificationRecordset.name types."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/vcardexplanatoryrecordset/sort_string/
 is_root: false

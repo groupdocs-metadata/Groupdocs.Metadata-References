@@ -5,16 +5,13 @@ description: "Gets the root package providing access to all metadata properties 
 type: docs
 url: /python-net/groupdocs.metadata/metadata/get_root_package/
 is_root: false
-weight: 1110
+weight: 1070
 ---
 
 
 ## get_root_package
 
 Gets the root package providing access to all metadata properties extracted from the file.
-
-Learn more
-- [Traverse a whole metadata tree](https://docs.groupdocs.com/display/metadatanet/Traverse+a+whole+metadata+tree)
 
 ```python
 def get_root_package(self):

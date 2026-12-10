@@ -13,10 +13,6 @@ weight: 2010
 
 The MSG metadata package.
 
-Learn more
-
-- Working with saved Emails (https://docs.groupdocs.com/display/metadatanet/Working+with+saved+Emails)
-
 ### Definition:
 ```python
 @property

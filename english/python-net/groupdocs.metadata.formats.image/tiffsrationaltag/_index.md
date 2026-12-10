@@ -5,7 +5,7 @@ description: "Represents a TIFF SRational tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffsrationaltag/
 is_root: false
-weight: 490
+weight: 500
 ---
 
 

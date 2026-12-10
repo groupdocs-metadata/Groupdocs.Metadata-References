@@ -1,7 +1,7 @@
 ---
 title: PR_SEND_RICH_INFO field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_SEND_RICH_INFO — GroupDocs.Metadata for Python via .NET."
+description: "The PR_SEND_RICH_INFO MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_send_rich_info/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7380
 
 
 ## PR_SEND_RICH_INFO field
+
+The PR_SEND_RICH_INFO MAPI property.
 
 ### Value
 `977272843`

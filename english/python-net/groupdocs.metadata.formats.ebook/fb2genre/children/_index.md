@@ -1,7 +1,7 @@
 ---
 title: CHILDREN field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.CHILDREN — GroupDocs.Metadata for Python via .NET."
+description: "Children's literature."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/children/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3500
 
 
 ## CHILDREN field
+
+Children's literature.
 
 ### Value
 `49`

@@ -14,7 +14,7 @@ weight: 190
 Provides common information about a document page (slide, worksheet, etc).
 
 Learn more
-- https://docs.groupdocs.com/display/metadatanet/Get+document+info
+- https://docs.groupdocs.com/metadata/python-net/get-document-info/
 
 The PageInfo type exposes the following members:
 

@@ -5,7 +5,7 @@ description: "Performs application-defined tasks associated with freeing, releas
 type: docs
 url: /python-net/groupdocs.metadata/metadata/dispose/
 is_root: false
-weight: 1050
+weight: 1030
 ---
 
 

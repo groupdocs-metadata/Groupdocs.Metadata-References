@@ -5,7 +5,7 @@ description: "PreviewFormats enum — GroupDocs.Metadata for Python via .NET API
 type: docs
 url: /python-net/groupdocs.metadata.options/previewformats/
 is_root: false
-weight: 30
+weight: 40
 ---
 
 

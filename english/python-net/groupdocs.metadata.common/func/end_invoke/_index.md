@@ -20,5 +20,13 @@ def end_invoke(self, result):
 | :- | :- | :- |
 | result | `System.IAsyncResult` |  |
 
+### Aliases
+
+These names call `end_invoke` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `end_invoke_iasync_result` | `end_invoke_iasync_result(result)` |
+
 ### See Also
 * class [`Func`](/metadata/python-net/groupdocs.metadata.common/func/)

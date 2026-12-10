@@ -5,7 +5,7 @@ description: "Creates a list of dataSets from the package."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/to_data_set_list/
 is_root: false
-weight: 1110
+weight: 1070
 ---
 
 

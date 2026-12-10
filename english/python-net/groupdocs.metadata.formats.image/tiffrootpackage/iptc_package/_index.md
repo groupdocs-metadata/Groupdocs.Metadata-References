@@ -15,7 +15,7 @@ The IPTC metadata package.
 
 Learn more
 
-- https://docs.groupdocs.com/display/metadatanet/Working+with+IPTC+IIM+metadata
+- https://docs.groupdocs.com/metadata/python-net/working-with-iptc-iim-metadata/
 
 ### Definition:
 ```python

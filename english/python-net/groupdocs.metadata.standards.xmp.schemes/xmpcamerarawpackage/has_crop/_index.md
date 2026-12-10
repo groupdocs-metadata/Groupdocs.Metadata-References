@@ -1,7 +1,7 @@
 ---
 title: has_crop property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The hascrop property indicates whether the image has a cropping rectangle."
+description: "The has_crop property indicates whether the image has a cropping rectangle."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp.schemes/xmpcamerarawpackage/has_crop/
 is_root: false

@@ -5,7 +5,7 @@ description: "Represents a Raw SRational tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawsrationaltag/
 is_root: false
-weight: 800
+weight: 820
 ---
 
 
@@ -24,7 +24,6 @@ The RawSRationalTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawsrationaltag/equals/#obj) | Determines whether the current tag equals the specified object. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawsrationaltag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawsrationaltag/get_hash_code/) | Gets the hash code for the tag. |
 
 ### Properties

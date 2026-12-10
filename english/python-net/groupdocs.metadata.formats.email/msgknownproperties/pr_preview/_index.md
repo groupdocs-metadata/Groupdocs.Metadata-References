@@ -1,7 +1,7 @@
 ---
 title: PR_PREVIEW field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_PREVIEW — GroupDocs.Metadata for Python via .NET."
+description: "The PR_PREVIEW MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_preview/
 is_root: false
@@ -10,6 +10,8 @@ weight: 8190
 
 
 ## PR_PREVIEW field
+
+The PR_PREVIEW MAPI property.
 
 ### Value
 `1071185950`

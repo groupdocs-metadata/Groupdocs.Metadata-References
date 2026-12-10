@@ -13,9 +13,6 @@ weight: 120
 
 Represents an ID3v2 tag.
 
-Learn more
-- Handling the ID3v2 tag: https://docs.groupdocs.com/display/metadatanet/Handling+the+ID3v2+tag
-
 The ID3V2Tag type exposes the following members:
 
 ### Constructors
@@ -27,34 +24,20 @@ The ID3V2Tag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [add](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/add/#frame) | Adds a frame to the tag. |
-| [add_id3v2_tag_frame](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/add_id3v2_tag_frame/) |  |
 | [clear](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/clear/#frame_id) | Removes all frames with the specified id. |
-| [clear_file](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/clear_file/) |  |
-| [clear_string](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/clear_string/) |  |
 | [get](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/get/#frame_id) | Gets an array of frames with the specified id. |
-| [get_file](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/get_file/) |  |
-| [get_string](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/get_string/) |  |
 | [remove](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/remove/#frame) | Removes the specified frame from the tag. |
 | [remove_attached_pictures](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/remove_attached_pictures/) | Removes all attached pictures stored in APIC frames. |
-| [remove_id3v2_tag_frame](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/remove_id3v2_tag_frame/) |  |
 | [set](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/set/#frame) | Removes all frames having the same id as the specified one and adds the new frame to the tag. |
-| [set_id3v2_tag_frame](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/set_id3v2_tag_frame/) |  |
 | [to_list](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/to_list/) | Creates a list from the package. |
-| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate. The operation is recursive so it affects all nested packages as well. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [add_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [contains](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains/) | Returns True if the package contains a metadata property with the specified name; otherwise, False. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_file](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_file/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_string](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_string/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds metadata properties that satisfy the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds the metadata properties satisfying the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [get_enumerator](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_enumerator/) | Returns an enumerator that iterates through the collection. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [remove_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties/) | Removes metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [remove_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package recursively, affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [set_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties/) | Sets known metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [set_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [update_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties/) | Updates known metadata properties that satisfy the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [update_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 
 ### Properties
 | Property | Description |
@@ -68,7 +51,7 @@ The ID3V2Tag type exposes the following members:
 | [composers](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/composers/) | The composers. The names are separated with the "/" character. |
 | [content_type](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/content_type/) | The content type of the ID3v2 tag. This value is represented by the TCON frame. |
 | [copyright](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/copyright/) | The copyright message, represented by the TCOP frame. |
-| [date](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/date/) | The recording date as a four‑character numeric string in DDMM format. Represented by the TDAT frame. |
+| [date](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/date/) | The date of the recording as a numeric string in DDMM format. |
 | [encoded_by](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/encoded_by/) | The name of the person or organization that encoded the audio file. |
 | [isrc](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/isrc/) | The International Standard Recording Code (ISRC) (12 characters) represented by the TSRC frame. |
 | [length_in_milliseconds](/metadata/python-net/groupdocs.metadata.formats.audio/id3v2tag/length_in_milliseconds/) | The length of the audio file in milliseconds, represented as a numeric string. |
@@ -94,28 +77,24 @@ The ID3V2Tag type exposes the following members:
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata, MP3RootPackage
+from groupdocs.metadata import Metadata
 
-with Metadata(Constants.MP3WithID3V2) as metadata:
-    root = metadata.get_root_package(MP3RootPackage)
-
-    if root.ID3V2 is not None:
-        print(root.ID3V2.Album)
-        print(root.ID3V2.Artist)
-        print(root.ID3V2.Band)
-        print(root.ID3V2.Title)
-        print(root.ID3V2.Composers)
-        print(root.ID3V2.Copyright)
-        print(root.ID3V2.Publisher)
-        print(root.ID3V2.OriginalAlbum)
-        print(root.ID3V2.MusicalKey)
-
-        if root.ID3V2.AttachedPictures:
-            for picture in root.ID3V2.AttachedPictures:
-                print(picture.AttachedPictureType)
-                print(picture.MimeType)
-                print(picture.Description)
-                # ...
+with Metadata("id3v2.mp3") as metadata:
+    root = metadata.get_root_package()
+    if root.id3v2 is not None:
+        print(root.id3v2.album)
+        print(root.id3v2.artist)
+        print(root.id3v2.band)
+        print(root.id3v2.title)
+        print(root.id3v2.composers)
+        print(root.id3v2.copyright)
+        print(root.id3v2.publisher)
+        print(root.id3v2.original_album)
+        print(root.id3v2.musical_key)
+        for picture in root.id3v2.attached_pictures or []:
+            print(picture.attached_picture_type)
+            print(picture.mime_type)
+            print(picture.description)
 ```
 
 ### See Also

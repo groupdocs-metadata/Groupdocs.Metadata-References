@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.standards.iptc."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/
 is_root: false
-weight: 280
+weight: 270
 ---
 
 

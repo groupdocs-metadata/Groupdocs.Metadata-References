@@ -13,9 +13,6 @@ weight: 2030
 
 The metadata package containing inspection results for the document. The package contains information about document parts that can be considered as metadata in some cases.
 
-Learn more:
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Presentations
-
 ### Definition:
 ```python
 @property

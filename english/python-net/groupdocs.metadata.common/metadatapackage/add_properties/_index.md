@@ -1,7 +1,7 @@
 ---
 title: add_properties method
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Adds known metadata properties satisfying the specified predicate."
+description: "Adds known metadata properties satisfying the specified predicate, recursively affecting all nested packages."
 type: docs
 url: /python-net/groupdocs.metadata.common/metadatapackage/add_properties/
 is_root: false
@@ -11,10 +11,10 @@ weight: 1010
 
 ## add_properties {#predicate-value}
 
-Adds known metadata properties satisfying the specified predicate. The operation is recursive so it affects all nested packages as well.
+Adds known metadata properties satisfying the specified predicate, recursively affecting all nested packages.
 
-Learn more:
-- More examples demonstrating usages of this method: https://docs.groupdocs.com/display/metadatanet/Adding+metadata
+Learn more
+- More examples demonstrating usages of this method: https://docs.groupdocs.com/metadata/python-net/adding-metadata/
 
 ```python
 def add_properties(self, predicate, value):
@@ -23,7 +23,7 @@ def add_properties(self, predicate, value):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| predicate | `Func[MetadataProperty, bool]` | Callable[[MetadataProperty], bool] – A function to test each metadata property for a condition. |
+| predicate | `Func[MetadataProperty, bool]` | Callable – A function to test each metadata property for a condition. |
 | value | `PropertyValue` | PropertyValue – A value for the picked properties. |
 
 **Returns:** int – The number of affected properties.
@@ -47,6 +47,14 @@ def adding_metadata():
         print(f"Affected properties: {affected}")
         metadata.save("output.docx")
 ```
+
+### Aliases
+
+These names call `add_properties` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `add_properties_func` | `add_properties_func(predicate, value)` |
 
 ### See Also
 * class [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)

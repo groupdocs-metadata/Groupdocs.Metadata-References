@@ -1,7 +1,7 @@
 ---
 title: PR_PROFILE_MOAB_SEQ field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_PROFILE_MOAB_SEQ — GroupDocs.Metadata for Python via .NET."
+description: "The PR_PROFILE_MOAB_SEQ MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_profile_moab_seq/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10130
 
 
 ## PR_PROFILE_MOAB_SEQ field
+
+The PR_PROFILE_MOAB_SEQ MAPI property.
 
 ### Value
 `1719468035`

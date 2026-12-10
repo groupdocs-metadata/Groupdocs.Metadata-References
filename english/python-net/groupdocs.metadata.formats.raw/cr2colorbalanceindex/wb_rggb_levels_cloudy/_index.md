@@ -1,7 +1,7 @@
 ---
 title: WB_RGGB_LEVELS_CLOUDY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBRGGBLevelsCloudy."
+description: "Indicates the WB_RGGBLevelsCloudy."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2colorbalanceindex/wb_rggb_levels_cloudy/
 is_root: false

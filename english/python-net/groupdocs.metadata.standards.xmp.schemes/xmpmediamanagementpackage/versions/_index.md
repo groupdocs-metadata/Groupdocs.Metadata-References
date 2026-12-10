@@ -11,7 +11,9 @@ weight: 2150
 
 ## versions property
 
-The version history associated with this resource. Entry [0] is the oldest known version for this document, entry [Versions.Length - 1] is the most recent version.
+The version history associated with this resource.
+
+Entry [0] is the oldest known version for this document, entry [Versions.Length - 1] is the most recent version.
 
 ### Definition:
 ```python

@@ -5,7 +5,7 @@ description: "Removes all records from the collection."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/clear/
 is_root: false
-weight: 1040
+weight: 1030
 ---
 
 

@@ -5,7 +5,7 @@ description: "IptcRecordSet.append method — GroupDocs.Metadata for Python via 
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/append/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 

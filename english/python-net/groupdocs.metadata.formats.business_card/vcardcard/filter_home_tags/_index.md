@@ -5,7 +5,7 @@ description: "Filters all vCard records marked with the HOME tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/vcardcard/filter_home_tags/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 title: PR_HOBBIES field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_HOBBIES — GroupDocs.Metadata for Python via .NET."
+description: "The PR_HOBBIES MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_hobbies/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7410
 
 
 ## PR_HOBBIES field
+
+The PR_HOBBIES MAPI property.
 
 ### Value
 `977469471`

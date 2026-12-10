@@ -1,7 +1,7 @@
 ---
 title: WB_GRBG_LEVELS_FLUOR_HIGH field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBGRBGLevelsFluorHigh."
+description: "Indicates the WB_GRBGLevelsFluorHigh."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfoindex/wb_grbg_levels_fluor_high/
 is_root: false

@@ -5,7 +5,7 @@ description: "Represents a Raw Rational tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawrationaltag/
 is_root: false
-weight: 770
+weight: 790
 ---
 
 
@@ -24,7 +24,6 @@ The RawRationalTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawrationaltag/equals/#obj) | Equals method. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawrationaltag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawrationaltag/get_hash_code/) | Gets the hash code for the RawRationalTag. |
 
 ### Properties

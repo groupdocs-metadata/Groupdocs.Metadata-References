@@ -1,7 +1,7 @@
 ---
 title: format property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The thumbnail format, defined as the image format (default JPEG)."
+description: "The thumbnail image format (defined value: JPEG)."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmpthumbnail/format/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2010
 
 ## format property
 
-The thumbnail format, defined as the image format (default JPEG).
+The thumbnail image format (defined value: JPEG).
 
 ### Definition:
 ```python

@@ -5,7 +5,7 @@ description: "Represents signed rational number."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/rawsrational/
 is_root: false
-weight: 330
+weight: 340
 ---
 
 
@@ -25,8 +25,6 @@ The RawSRational type exposes the following members:
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/equals/#other) | Indicates whether the current object is equal to another object of the same type. |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/equals/#obj) | Indicates whether the current object is equal to another object of the same type. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/equals_object/) |  |
-| [equals_raw_s_rational](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/equals_raw_s_rational/) |  |
 | [equals_static](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/equals_static/#rational-other) | Compares a pair of [`RawSRational`](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/) objects. |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/get_hash_code/) | Returns a hash code for this instance. |
 | [to_string](/metadata/python-net/groupdocs.metadata.formats.image/rawsrational/to_string/) | Returns a string that represents this instance. |

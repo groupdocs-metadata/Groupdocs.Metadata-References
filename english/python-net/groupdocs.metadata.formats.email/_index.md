@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.email."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/
 is_root: false
-weight: 100
+weight: 110
 ---
 
 

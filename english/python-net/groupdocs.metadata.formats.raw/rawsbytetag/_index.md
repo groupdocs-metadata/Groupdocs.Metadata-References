@@ -5,7 +5,7 @@ description: "Represents a Raw SByte tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawsbytetag/
 is_root: false
-weight: 780
+weight: 800
 ---
 
 
@@ -24,7 +24,6 @@ The RawSByteTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawsbytetag/equals/#obj) | Determines whether the current [`RawSByteTag`](/metadata/python-net/groupdocs.metadata.formats.raw/rawsbytetag/) equals another object. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawsbytetag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawsbytetag/get_hash_code/) | Gets the hash code for the tag. |
 
 ### Properties

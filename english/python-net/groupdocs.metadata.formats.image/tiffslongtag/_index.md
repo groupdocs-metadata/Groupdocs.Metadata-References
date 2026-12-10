@@ -5,7 +5,7 @@ description: "Represents a TIFF SLong tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffslongtag/
 is_root: false
-weight: 470
+weight: 480
 ---
 
 

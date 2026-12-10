@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.image."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/
 is_root: false
-weight: 130
+weight: 140
 ---
 
 
@@ -14,12 +14,15 @@ Types under `groupdocs.metadata.formats.image`.
 ### Classes
 | Class | Description |
 | :- | :- |
+| [`AvifRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/avifrootpackage/) | Represents a native metadata package in an Avif image file. |
 | [`BmpHeaderPackage`](/metadata/python-net/groupdocs.metadata.formats.image/bmpheaderpackage/) | Represents BMP header info. |
 | [`BmpRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/bmprootpackage/) | Represents the root package intended to work with metadata in a BMP image. |
 | [`DicomPackage`](/metadata/python-net/groupdocs.metadata.formats.image/dicompackage/) | Represents native DICOM metadata. |
 | [`DicomRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/dicomrootpackage/) | Represents the root package intended to work with metadata in a DICOM image. |
+| [`DjVuRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/djvurootpackage/) | Represents the root package intended to work with metadata in an DjVu image. |
 | [`DngPackage`](/metadata/python-net/groupdocs.metadata.formats.image/dngpackage/) | Represents native DNG metadata. |
 | [`DngRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/dngrootpackage/) | Represents the root package intended to work with metadata in a DNG image. |
+| [`EmfRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/emfrootpackage/) | Represents the root package intended to work with metadata in an EMF image. |
 | [`GifImageTypePackage`](/metadata/python-net/groupdocs.metadata.formats.image/gifimagetypepackage/) | Represents a metadata package containing GIF-specific file format information. |
 | [`GifRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/gifrootpackage/) | Represents the root package intended to work with metadata in a GIF image. |
 | [`HeifRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/heifrootpackage/) | Represents the root package intended to work with metadata in a HEIF image. |
@@ -61,12 +64,11 @@ Types under `groupdocs.metadata.formats.image`.
 | [`TiffTag`](/metadata/python-net/groupdocs.metadata.formats.image/tifftag/) | Represents a TIFF tag. |
 | [`TiffUndefinedTag`](/metadata/python-net/groupdocs.metadata.formats.image/tiffundefinedtag/) | Represents a TIFF tag with the Undefined type. |
 | [`WebPRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/webprootpackage/) | Represents the root package allowing working with metadata in a WEBP image. |
+| [`WmfRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/wmfrootpackage/) | Represents the root package intended to work with metadata in a WMF image. |
 
 ### Enumerations
 | Enum | Description |
 | :- | :- |
-| [`DjVuRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/djvurootpackage/) | Represents the root package intended to work with metadata in an DjVu image. |
-| [`EmfRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/emfrootpackage/) | Represents the root package intended to work with metadata in an EMF image. |
 | [`ImageResourceID`](/metadata/python-net/groupdocs.metadata.formats.image/imageresourceid/) |  |
 | [`PngCompressionMethod`](/metadata/python-net/groupdocs.metadata.formats.image/pngcompressionmethod/) |  |
 | [`PsdColorMode`](/metadata/python-net/groupdocs.metadata.formats.image/psdcolormode/) |  |
@@ -74,4 +76,3 @@ Types under `groupdocs.metadata.formats.image`.
 | [`PsdLayerFlags`](/metadata/python-net/groupdocs.metadata.formats.image/psdlayerflags/) |  |
 | [`TiffTagID`](/metadata/python-net/groupdocs.metadata.formats.image/tifftagid/) |  |
 | [`TiffTagType`](/metadata/python-net/groupdocs.metadata.formats.image/tifftagtype/) |  |
-| [`WmfRootPackage`](/metadata/python-net/groupdocs.metadata.formats.image/wmfrootpackage/) | Represents the root package intended to work with metadata in a WMF image. |

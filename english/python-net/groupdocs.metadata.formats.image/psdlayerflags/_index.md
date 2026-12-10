@@ -5,7 +5,7 @@ description: "PsdLayerFlags enum — GroupDocs.Metadata for Python via .NET API 
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/psdlayerflags/
 is_root: false
-weight: 290
+weight: 300
 ---
 
 

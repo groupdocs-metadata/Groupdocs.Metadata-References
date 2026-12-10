@@ -20,11 +20,11 @@ The ZIP entry flags.
 - Bit 04: enhanced deflation.
 - Bit 05: compressed patched data.
 - Bit 06: strong encryption.
-- Bits 07‑10: unused.
+- Bit 07-10: unused.
 - Bit 11: language encoding.
 - Bit 12: reserved.
 - Bit 13: mask header values.
-- Bits 14‑15: reserved.
+- Bit 14-15: reserved.
 
 ### Definition:
 ```python

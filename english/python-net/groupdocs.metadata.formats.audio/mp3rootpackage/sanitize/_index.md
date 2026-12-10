@@ -11,26 +11,25 @@ weight: 1020
 
 ## sanitize
 
-Removes writable metadata properties from the package. The operation is recursive and also affects all nested packages.
+Removes writable metadata properties from the package.
 
 ```python
 def sanitize(self):
     ...
 ```
 
-**Returns:** int: The number of affected properties.
+**Returns:** The number of affected properties.
 
 ### Example
 
 ```python
-from groupdocs.metadata import Metadata
+    from groupdocs.metadata import Metadata
 
-def sanitize_file(input_path: str, output_path: str):
-    with Metadata(input_path) as metadata:
-        affected = metadata.sanitize()
-        print(f"Removed {affected} properties")
-        metadata.save(output_path)
-```
+    with Metadata("input.mp3") as metadata:
+        removed = metadata.sanitize()
+        print(f"Removed {removed} properties")
+        metadata.save("output.mp3")
+    ```
 
 ### See Also
 * class [`MP3RootPackage`](/metadata/python-net/groupdocs.metadata.formats.audio/mp3rootpackage/)

@@ -5,7 +5,7 @@ description: "Writes a trace log message, providing generally useful information
 type: docs
 url: /python-net/groupdocs.metadata.logging/consolelogger/trace/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 
@@ -21,6 +21,15 @@ def trace(self, message):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | message | `str` | The error message. |
+
+### Aliases
+
+These names call `trace` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `trace_file` | `trace_file(message)` |
+| `trace_string` | `trace_string(message)` |
 
 ### See Also
 * class [`ConsoleLogger`](/metadata/python-net/groupdocs.metadata.logging/consolelogger/)

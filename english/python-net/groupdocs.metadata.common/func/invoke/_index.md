@@ -5,7 +5,7 @@ description: "Func.invoke method — GroupDocs.Metadata for Python via .NET."
 type: docs
 url: /python-net/groupdocs.metadata.common/func/invoke/
 is_root: false
-weight: 1040
+weight: 1030
 ---
 
 

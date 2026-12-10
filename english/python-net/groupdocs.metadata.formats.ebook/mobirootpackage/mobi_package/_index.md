@@ -13,10 +13,6 @@ weight: 2010
 
 The Mobi metadata package.
 
-Learn more:
-
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Mobi+E-Books
-
 ### Definition:
 ```python
 @property

@@ -1,7 +1,7 @@
 ---
 title: display_unit property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The way the MatroskaVideoTrack.displaywidth and MatroskaVideoTrack.displayheight are interpreted."
+description: "The way the MatroskaVideoTrack.display_width and MatroskaVideoTrack.display_height are interpreted."
 type: docs
 url: /python-net/groupdocs.metadata.formats.video/matroskavideotrack/display_unit/
 is_root: false

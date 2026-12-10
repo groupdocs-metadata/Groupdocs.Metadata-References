@@ -1,7 +1,7 @@
 ---
 title: format property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The format string for the current XMP date value."
+description: "The XMP date format string for the current value."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp/xmpdate/format/
 is_root: false
@@ -11,7 +11,7 @@ weight: 2010
 
 ## format property
 
-The format string for the current XMP date value.
+The XMP date format string for the current value.
 
 ### Definition:
 ```python

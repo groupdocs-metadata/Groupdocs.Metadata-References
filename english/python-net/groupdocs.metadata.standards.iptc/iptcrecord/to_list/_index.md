@@ -5,7 +5,7 @@ description: "Creates a list from the package."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecord/to_list/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 

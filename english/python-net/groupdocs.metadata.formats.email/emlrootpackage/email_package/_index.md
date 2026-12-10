@@ -13,9 +13,6 @@ weight: 2010
 
 The EML metadata package.
 
-Learn more:
-- Working with saved Emails (https://docs.groupdocs.com/display/metadatanet/Working+with+saved+Emails)
-
 ### Definition:
 ```python
 @property

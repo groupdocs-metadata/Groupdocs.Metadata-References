@@ -5,7 +5,7 @@ description: "Represents a Raw Double tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawdoubletag/
 is_root: false
-weight: 670
+weight: 690
 ---
 
 
@@ -24,7 +24,6 @@ The RawDoubleTag type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [equals](/metadata/python-net/groupdocs.metadata.formats.raw/rawdoubletag/equals/#obj) | Equals method. |
-| [equals_object](/metadata/python-net/groupdocs.metadata.formats.raw/rawdoubletag/equals_object/) |  |
 | [get_hash_code](/metadata/python-net/groupdocs.metadata.formats.raw/rawdoubletag/get_hash_code/) | Computes the hash code for the raw double tag. |
 
 ### Properties

@@ -5,7 +5,7 @@ description: "ExifTagID enum — GroupDocs.Metadata for Python via .NET API refe
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/exiftagid/
 is_root: false
-weight: 580
+weight: 600
 ---
 
 

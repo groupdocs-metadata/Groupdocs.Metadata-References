@@ -5,7 +5,7 @@ description: "Creates a list from the package."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/rawdictionarybasepackage/to_list/
 is_root: false
-weight: 1080
+weight: 1050
 ---
 
 

@@ -5,15 +5,13 @@ description: "Removes writable metadata properties from the package."
 type: docs
 url: /python-net/groupdocs.metadata.formats.document/presentationinspectionpackage/sanitize/
 is_root: false
-weight: 1050
+weight: 1040
 ---
 
 
 ## sanitize
 
-Removes writable metadata properties from the package.
-
-The operation is recursive so it affects all nested packages as well.
+Removes writable metadata properties from the package. The operation is recursive so it affects all nested packages as well.
 
 ```python
 def sanitize(self):
@@ -25,10 +23,13 @@ def sanitize(self):
 ### Example
 
 ```python
-    with Metadata(input_path) as metadata:
-        affected = metadata.sanitize()
-        metadata.save(output_path)
-    ```
+from groupdocs.metadata import Metadata
+
+with Metadata(input_path) as metadata:
+    affected = metadata.sanitize()
+    metadata.save(output_path)
+    print(f"Removed {affected} properties")
+```
 
 ### See Also
 * class [`PresentationInspectionPackage`](/metadata/python-net/groupdocs.metadata.formats.document/presentationinspectionpackage/)

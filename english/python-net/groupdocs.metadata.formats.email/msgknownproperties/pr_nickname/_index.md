@@ -1,7 +1,7 @@
 ---
 title: PR_NICKNAME field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_NICKNAME — GroupDocs.Metadata for Python via .NET."
+description: "The PR_NICKNAME MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_nickname/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7530
 
 
 ## PR_NICKNAME field
+
+The PR_NICKNAME MAPI property.
 
 ### Value
 `978255903`

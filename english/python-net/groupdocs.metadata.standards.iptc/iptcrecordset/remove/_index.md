@@ -5,7 +5,7 @@ description: "Removes the dataSet with the specified record and dataSet number."
 type: docs
 url: /python-net/groupdocs.metadata.standards.iptc/iptcrecordset/remove/
 is_root: false
-weight: 1070
+weight: 1050
 ---
 
 
@@ -39,6 +39,14 @@ def remove(self, record_number):
 | record_number | `int` | The record number. |
 
 **Returns:** bool: True if the specified IPTC record is found and removed; otherwise, False.
+
+### Aliases
+
+These names call `remove` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_byte` | `remove_byte(record_number, data_set_number)`<br>`remove_byte(record_number)` |
 
 ### See Also
 * class [`IptcRecordSet`](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/)

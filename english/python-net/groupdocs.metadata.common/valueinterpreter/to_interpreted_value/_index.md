@@ -24,5 +24,13 @@ def to_interpreted_value(self, original_value):
 
 **Returns:** The interpreted value.
 
+### Aliases
+
+These names call `to_interpreted_value` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `to_interpreted_value_property_value` | `to_interpreted_value_property_value(original_value)` |
+
 ### See Also
 * class [`ValueInterpreter`](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/)

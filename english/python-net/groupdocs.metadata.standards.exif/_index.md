@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.standards.exif."
 type: docs
 url: /python-net/groupdocs.metadata.standards.exif/
 is_root: false
-weight: 260
+weight: 250
 ---
 
 

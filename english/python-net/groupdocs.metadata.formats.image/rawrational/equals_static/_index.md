@@ -5,7 +5,7 @@ description: "Compares a pair of RawRational numbers."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/rawrational/equals_static/
 is_root: false
-weight: 1040
+weight: 1020
 ---
 
 

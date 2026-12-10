@@ -5,7 +5,7 @@ description: "Sets the resource title in a single language."
 type: docs
 url: /python-net/groupdocs.metadata.standards.xmp.schemes/xmpdublincorepackage/set_title/
 is_root: false
-weight: 1310
+weight: 1120
 ---
 
 
@@ -23,6 +23,15 @@ def set_title(self, title):
 | title | `str` | The title to set. |
 
 **Returns:** None.
+
+### Aliases
+
+These names call `set_title` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_title_file` | `set_title_file(title)` |
+| `set_title_string` | `set_title_string(title)` |
 
 ### See Also
 * class [`XmpDublinCorePackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpdublincorepackage/)

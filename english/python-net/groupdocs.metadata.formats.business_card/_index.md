@@ -1,11 +1,11 @@
 ---
 title: groupdocs.metadata.formats.business_card
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Types under groupdocs.metadata.formats.businesscard."
+description: "Types under groupdocs.metadata.formats.business_card."
 type: docs
 url: /python-net/groupdocs.metadata.formats.business_card/
 is_root: false
-weight: 60
+weight: 70
 ---
 
 
@@ -15,6 +15,7 @@ Types under `groupdocs.metadata.formats.business_card`.
 | Class | Description |
 | :- | :- |
 | [`VCardAgentRecord`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardagentrecord/) | Represents vCard Agent record metadata class. |
+| [`VCardBasePackage`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardbasepackage/) | Represents the base VCard metadata class. |
 | [`VCardBinaryRecord`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardbinaryrecord/) | Represents vCard binary record metadata class. |
 | [`VCardCalendarRecordset`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardcalendarrecordset/) | Represents a set of Calendar vCard records. |
 | [`VCardCard`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardcard/) | Represents a single card extracted from a VCard file. |
@@ -29,6 +30,7 @@ Types under `groupdocs.metadata.formats.business_card`.
 | [`VCardOrganizationalRecordset`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardorganizationalrecordset/) | Represents a set of Organizational vCard records. |
 | [`VCardPackage`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardpackage/) | Represents VCF (Virtual Contact File) electronic business card format metadata. |
 | [`VCardRecord`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardrecord/) | Represents abstract vCard record metadata class. |
+| [`VCardRecordset`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardrecordset/) | Represents a base vCard record union class. |
 | [`VCardRootPackage`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardrootpackage/) | Represents the root package allowing working with metadata in a VCard file. |
 | [`VCardSecurityRecordset`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardsecurityrecordset/) | Represents a set of security vCard records concerned with communication pathways or access to the vCard. |
 | [`VCardTextRecord`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardtextrecord/) | Represents vCard text record metadata class. |
@@ -36,6 +38,4 @@ Types under `groupdocs.metadata.formats.business_card`.
 ### Enumerations
 | Enum | Description |
 | :- | :- |
-| [`VCardBasePackage`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardbasepackage/) | Represents the base VCard metadata class. |
 | [`VCardContentType`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardcontenttype/) |  |
-| [`VCardRecordset`](/metadata/python-net/groupdocs.metadata.formats.business_card/vcardrecordset/) | Represents a base vCard record union class. |

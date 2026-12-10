@@ -13,10 +13,6 @@ weight: 2020
 
 The Image Resource metadata package.
 
-Learn more
-
-- [Working with metadata in PSD images](https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+PSD+images)
-
 ### Definition:
 ```python
 @property

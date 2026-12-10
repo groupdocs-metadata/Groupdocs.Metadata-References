@@ -22,5 +22,13 @@ def accept_value(self, value_acceptor):
 | :- | :- | :- |
 | value_acceptor | `ValueAcceptor` | An acceptor that extracts the value. |
 
+### Aliases
+
+These names call `accept_value` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `accept_value_value_acceptor` | `accept_value_value_acceptor(value_acceptor)` |
+
 ### See Also
 * class [`PropertyValue`](/metadata/python-net/groupdocs.metadata.common/propertyvalue/)

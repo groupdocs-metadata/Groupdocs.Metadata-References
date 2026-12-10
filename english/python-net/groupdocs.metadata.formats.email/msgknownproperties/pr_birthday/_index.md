@@ -1,7 +1,7 @@
 ---
 title: PR_BIRTHDAY field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_BIRTHDAY — GroupDocs.Metadata for Python via .NET."
+description: "The PR_BIRTHDAY MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_birthday/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7400
 
 
 ## PR_BIRTHDAY field
+
+The PR_BIRTHDAY MAPI property.
 
 ### Value
 `977403968`

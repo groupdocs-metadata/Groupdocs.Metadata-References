@@ -1,7 +1,7 @@
 ---
 title: wb_rggb_levels_auto property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The WBRGGBLevelsAuto."
+description: "The WB_RGGBLevelsAuto."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2colorbalancepackage/wb_rggb_levels_auto/
 is_root: false

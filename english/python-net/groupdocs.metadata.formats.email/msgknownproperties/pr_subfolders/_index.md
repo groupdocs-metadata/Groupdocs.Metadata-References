@@ -1,7 +1,7 @@
 ---
 title: PR_SUBFOLDERS field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_SUBFOLDERS — GroupDocs.Metadata for Python via .NET."
+description: "The PR_SUBFOLDERS MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_subfolders/
 is_root: false
@@ -10,6 +10,8 @@ weight: 6330
 
 
 ## PR_SUBFOLDERS field
+
+The PR_SUBFOLDERS MAPI property.
 
 ### Value
 `906625035`

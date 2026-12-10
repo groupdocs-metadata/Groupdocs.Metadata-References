@@ -24,5 +24,14 @@ def get(self, header):
 
 **Returns:** The header value as a str if the package contains the specified header; otherwise, None.
 
+### Aliases
+
+These names call `get` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_file` | `get_file(header)` |
+| `get_string` | `get_string(header)` |
+
 ### See Also
 * class [`EmailHeaderPackage`](/metadata/python-net/groupdocs.metadata.formats.email/emailheaderpackage/)

@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.gis."
 type: docs
 url: /python-net/groupdocs.metadata.formats.gis/
 is_root: false
-weight: 120
+weight: 130
 ---
 
 

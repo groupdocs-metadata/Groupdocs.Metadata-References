@@ -13,9 +13,6 @@ weight: 230
 
 Represents a native metadata package in a presentation.
 
-Learn more:
-- Working with metadata in Presentations (https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+Presentations)
-
 The PresentationPackage type exposes the following members:
 
 ### Methods
@@ -26,32 +23,19 @@ The PresentationPackage type exposes the following members:
 | [set](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/set/#property_name-value) | Adds or replaces the metadata property with the specified name. |
 | [set](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/set/#property_name-value) | Adds or replaces the metadata property with the specified name. |
 | [set](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/set/#property_name-value) | Adds or replaces the metadata property with the specified name. |
-| [set_file](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/set_file/) |  |
-| [set_string](/metadata/python-net/groupdocs.metadata.formats.document/presentationpackage/set_string/) |  |
-| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate. The operation is recursive so it affects all nested packages as well. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [add_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [clear](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/clear/) | Removes all writable metadata properties from the package. (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
 | [clear_built_in_properties](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/clear_built_in_properties/) | Removes all built-in metadata properties. (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
 | [clear_custom_properties](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/clear_custom_properties/) | Removes all custom metadata properties. (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
 | [contains](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains/) | Returns True if the package contains a metadata property with the specified name; otherwise, False. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_file](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_file/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_string](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_string/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds metadata properties that satisfy the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds the metadata properties satisfying the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [get](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [get_enumerator](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_enumerator/) | Returns an enumerator that iterates through the collection. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [get_file](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_file/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [get_string](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_string/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [remove](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/remove/) | Removes a writable metadata property by the specified name. (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
-| [remove_file](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/remove_file/) |  (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
 | [remove_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties/) | Removes metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [remove_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [remove_string](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/remove_string/) |  (inherited from [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)) |
-| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package recursively, affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [set_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties/) | Sets known metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [set_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [update_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties/) | Updates known metadata properties that satisfy the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [update_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 
 ### Properties
 | Property | Description |
@@ -88,18 +72,19 @@ The PresentationPackage type exposes the following members:
 
 ```python
 from datetime import datetime
-from groupdocs.metadata import Metadata, PresentationRootPackage, Constants
+from groupdocs.metadata import Metadata
+from groupdocs.metadata.formats.document import PresentationRootPackage
 
-with Metadata(Constants.InputPptx) as metadata:
-    root = metadata.get_root_package(PresentationRootPackage)
+with Metadata("input.pptx") as metadata:
+    root = metadata.get_root_package()
 
-    root.DocumentProperties.Author = "test author"
-    root.DocumentProperties.CreatedTime = datetime.now()
-    root.DocumentProperties.Company = "GroupDocs"
-    root.DocumentProperties.Category = "test category"
-    root.DocumentProperties.Keywords = "metadata, built-in, update"
+    root.document_properties.author = "test author"
+    root.document_properties.created_time = datetime.now()
+    root.document_properties.company = "GroupDocs"
+    root.document_properties.category = "test category"
+    root.document_properties.keywords = "metadata, built-in, update"
 
-    metadata.save(Constants.OutputPptx)
+    metadata.save("output.pptx")
 ```
 
 ### See Also

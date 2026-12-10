@@ -1,7 +1,7 @@
 ---
 title: wb_rggb_levels_daylight property
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "The WBRGGBLevelsDaylight."
+description: "The WB_RGGBLevelsDaylight."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2colorbalancepackage/wb_rggb_levels_daylight/
 is_root: false

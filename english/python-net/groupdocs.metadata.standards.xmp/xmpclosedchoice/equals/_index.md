@@ -20,16 +20,25 @@ def equals(self, obj):
 | :- | :- | :- |
 | obj | `Any` |  |
 
-## equals {#other}
+## equals {#obj}
 
 ```python
-def equals(self, other):
+def equals(self, obj):
     ...
 ```
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| other | `XmpClosedChoice`1` |  |
+| obj | `XmpClosedChoice`1` |  |
+
+### Aliases
+
+These names call `equals` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `equals_object` | `equals_object(obj)` |
+| `equals_xmp_closed_choice` | `equals_xmp_closed_choice(obj)` |
 
 ### See Also
 * class [`XmpClosedChoice`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmpclosedchoice/)

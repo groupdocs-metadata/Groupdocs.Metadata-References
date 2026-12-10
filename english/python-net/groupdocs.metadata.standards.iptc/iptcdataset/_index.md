@@ -14,7 +14,7 @@ weight: 40
 Represents an IPTC DataSet (metadata property).
 
 Learn more:
-- Working with IPTC IIM metadata: https://docs.groupdocs.com/display/metadatanet/Working+with+IPTC+IIM+metadata
+- Working with IPTC IIM metadata: https://docs.groupdocs.com/metadata/python-net/working-with-iptc-iim-metadata/
 
 The IptcDataSet type exposes the following members:
 

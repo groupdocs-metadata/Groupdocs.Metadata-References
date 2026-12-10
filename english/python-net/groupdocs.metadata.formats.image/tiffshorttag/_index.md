@@ -5,7 +5,7 @@ description: "Represents a TIFF Short tag."
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/tiffshorttag/
 is_root: false
-weight: 510
+weight: 520
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 title: PR_SCHDINFO_DELEGATE_NAMES_W field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_SCHDINFO_DELEGATE_NAMES_W — GroupDocs.Metadata for Python via .NET."
+description: "The PR_SCHDINFO_DELEGATE_NAMES_W MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_schdinfo_delegate_names_w/
 is_root: false
@@ -10,6 +10,8 @@ weight: 11070
 
 
 ## PR_SCHDINFO_DELEGATE_NAMES_W field
+
+The PR_SCHDINFO_DELEGATE_NAMES_W MAPI property.
 
 ### Value
 `1749684255`

@@ -1,7 +1,7 @@
 ---
 title: PR_TELEX_NUMBER field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_TELEX_NUMBER — GroupDocs.Metadata for Python via .NET."
+description: "The PR_TELEX_NUMBER MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_telex_number/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7320
 
 
 ## PR_TELEX_NUMBER field
+
+The PR_TELEX_NUMBER MAPI property.
 
 ### Value
 `975962143`

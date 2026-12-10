@@ -13,10 +13,6 @@ weight: 2010
 
 The FLV header package.
 
-Learn more
-
-- Working with metadata in FLV files: https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+FLV+files
-
 ### Definition:
 ```python
 @property

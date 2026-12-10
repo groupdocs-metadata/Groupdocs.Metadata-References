@@ -1,7 +1,7 @@
 ---
 title: WB_GRBG_LEVELS_FLASH field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBGRBGLevelsFlash."
+description: "Indicates the WB_GRBGLevelsFlash."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfoindex/wb_grbg_levels_flash/
 is_root: false

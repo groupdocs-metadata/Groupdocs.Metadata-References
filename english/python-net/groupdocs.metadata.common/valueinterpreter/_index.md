@@ -19,9 +19,7 @@ The ValueInterpreter type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [to_interpreted_value](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/to_interpreted_value/#original_value) | Interprets the provided property value. |
-| [to_interpreted_value_property_value](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/to_interpreted_value_property_value/) |  |
 | [to_source_value](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/to_source_value/#interpreted_value) | Converts an interpreted value back to its original form. |
-| [to_source_value_property_value](/metadata/python-net/groupdocs.metadata.common/valueinterpreter/to_source_value_property_value/) |  |
 
 ### Properties
 | Property | Description |

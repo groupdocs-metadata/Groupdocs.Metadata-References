@@ -1,7 +1,7 @@
 ---
 title: PR_RTF_SYNC_BODY_COUNT field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_RTF_SYNC_BODY_COUNT — GroupDocs.Metadata for Python via .NET."
+description: "The PR_RTF_SYNC_BODY_COUNT MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_rtf_sync_body_count/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5260
 
 
 ## PR_RTF_SYNC_BODY_COUNT field
+
+The PR_RTF_SYNC_BODY_COUNT MAPI property.
 
 ### Value
 `268894211`

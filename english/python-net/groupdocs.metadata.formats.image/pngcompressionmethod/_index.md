@@ -5,7 +5,7 @@ description: "PngCompressionMethod enum — GroupDocs.Metadata for Python via .N
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/pngcompressionmethod/
 is_root: false
-weight: 210
+weight: 220
 ---
 
 

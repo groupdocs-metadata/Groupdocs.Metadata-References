@@ -24,5 +24,13 @@ def get_string(self, tag):
 
 **Returns:** The value of the property as a `str`. Returns `None` if the property does not exist.
 
+### Aliases
+
+These names call `get_string` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `get_string_msg_known_properties` | `get_string_msg_known_properties(tag)` |
+
 ### See Also
 * class [`MsgRootPackage`](/metadata/python-net/groupdocs.metadata.formats.email/msgrootpackage/)

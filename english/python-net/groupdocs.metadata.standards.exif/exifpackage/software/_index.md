@@ -13,8 +13,6 @@ weight: 2120
 
 The name and version of the software or firmware of the camera or image input device used to generate the image.
 
-Can be read or assigned.
-
 ### Definition:
 ```python
 @property

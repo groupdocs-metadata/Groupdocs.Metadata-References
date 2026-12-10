@@ -37,5 +37,14 @@ def set(self, name, value):
 | name | `str` | XMP metadata property name. |
 | value | `XmpArray` | XMP metadata property value. |
 
+### Aliases
+
+These names call `set` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `set_file` | `set_file(name, value)`<br>`set_file(name, value)` |
+| `set_string` | `set_string(name, value)`<br>`set_string(name, value)` |
+
 ### See Also
 * class [`XmpIptcExtensionPackage`](/metadata/python-net/groupdocs.metadata.standards.xmp.schemes/xmpiptcextensionpackage/)

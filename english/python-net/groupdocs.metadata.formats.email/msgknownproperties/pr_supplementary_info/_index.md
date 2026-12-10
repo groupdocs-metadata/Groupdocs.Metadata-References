@@ -1,7 +1,7 @@
 ---
 title: PR_SUPPLEMENTARY_INFO field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_SUPPLEMENTARY_INFO — GroupDocs.Metadata for Python via .NET."
+description: "The PR_SUPPLEMENTARY_INFO MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_supplementary_info/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4520
 
 
 ## PR_SUPPLEMENTARY_INFO field
+
+The PR_SUPPLEMENTARY_INFO MAPI property.
 
 ### Value
 `203096095`

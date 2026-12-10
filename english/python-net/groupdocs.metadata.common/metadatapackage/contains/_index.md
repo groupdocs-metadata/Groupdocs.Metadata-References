@@ -5,7 +5,7 @@ description: "Returns True if the package contains a metadata property with the 
 type: docs
 url: /python-net/groupdocs.metadata.common/metadatapackage/contains/
 is_root: false
-weight: 1030
+weight: 1020
 ---
 
 
@@ -23,6 +23,15 @@ def contains(self, property_name):
 | property_name | `str` | The name of the property to locate in the package. |
 
 **Returns:** bool: True if the package contains a property with the specified name; otherwise, False.
+
+### Aliases
+
+These names call `contains` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `contains_file` | `contains_file(property_name)` |
+| `contains_string` | `contains_string(property_name)` |
 
 ### See Also
 * class [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)

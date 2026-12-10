@@ -24,14 +24,6 @@ def __init__(self, header, trailer, xmp_meta):
 | trailer | `XmpTrailerPI` | XMP trailer processing instruction. |
 | xmp_meta | `XmpMeta` | Instance of `XmpMeta`. |
 
-### Example
-
-```python
-    from groupdocs.metadata.standards.xmp import XmpPacketWrapper
-
-    packet = XmpPacketWrapper()
-    ```
-
 ## __init__
 
 Initializes a new instance of the [`XmpPacketWrapper`](/metadata/python-net/groupdocs.metadata.standards.xmp/xmppacketwrapper/) class.

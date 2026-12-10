@@ -5,7 +5,7 @@ description: "Creates a list from the package."
 type: docs
 url: /python-net/groupdocs.metadata.formats.audio/id3v2tag/to_list/
 is_root: false
-weight: 1140
+weight: 1070
 ---
 
 

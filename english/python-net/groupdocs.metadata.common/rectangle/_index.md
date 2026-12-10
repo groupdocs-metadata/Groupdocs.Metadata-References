@@ -36,7 +36,7 @@ The Rectangle type exposes the following members:
 | [top](/metadata/python-net/groupdocs.metadata.common/rectangle/top/) | The y-coordinate that is the sum of the Y and Height property values of the rectangle. |
 | [width](/metadata/python-net/groupdocs.metadata.common/rectangle/width/) | The width of the rectangle. |
 | [x](/metadata/python-net/groupdocs.metadata.common/rectangle/x/) | The x value. |
-| [y](/metadata/python-net/groupdocs.metadata.common/rectangle/y/) | The y. |
+| [y](/metadata/python-net/groupdocs.metadata.common/rectangle/y/) | The y coordinate of the rectangle. |
 
 ### Fields
 | Field | Description |

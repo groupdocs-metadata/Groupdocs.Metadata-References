@@ -37,7 +37,6 @@ The PropertyValue type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [accept_value](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value/#value_acceptor) | Extracts the property value using a custom [`ValueAcceptor`](/metadata/python-net/groupdocs.metadata.common/valueacceptor/). |
-| [accept_value_value_acceptor](/metadata/python-net/groupdocs.metadata.common/propertyvalue/accept_value_value_acceptor/) |  |
 | [to_array](/metadata/python-net/groupdocs.metadata.common/propertyvalue/to_array/) |  |
 | [to_class](/metadata/python-net/groupdocs.metadata.common/propertyvalue/to_class/) |  |
 | [to_string](/metadata/python-net/groupdocs.metadata.common/propertyvalue/to_string/) | Returns a string that represents the property value. |

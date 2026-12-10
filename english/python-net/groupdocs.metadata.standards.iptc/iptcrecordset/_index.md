@@ -14,7 +14,7 @@ weight: 80
 Represents a collection of IPTC records.
 
 Learn more:
-- [Working with IPTC IIM metadata](https://docs.groupdocs.com/display/metadatanet/Working+with+IPTC+IIM+metadata)
+- [Working with IPTC IIM metadata](https://docs.groupdocs.com/metadata/python-net/working-with-iptc-iim-metadata/)
 
 The IptcRecordSet type exposes the following members:
 
@@ -28,35 +28,22 @@ The IptcRecordSet type exposes the following members:
 | Method | Description |
 | :- | :- |
 | [add](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/add/#data_set) | Adds the specified data_set to the appropriate record. |
-| [add_iptc_data_set](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/add_iptc_data_set/) |  |
 | [append](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/append/) |  |
 | [clear](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/clear/) | Removes all records from the collection. |
 | [get](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/get/) |  |
-| [get_byte](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/get_byte/) |  |
 | [remove](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/remove/#record_number-data_set_number) | Removes the dataSet with the specified record and dataSet number. |
 | [remove](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/remove/#record_number) | Removes the record with the specified record number. |
-| [remove_byte](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/remove_byte/) |  |
 | [set](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/set/#data_set) | Adds or updates the specified data_set in the appropriate record. |
-| [set_iptc_data_set](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/set_iptc_data_set/) |  |
 | [to_data_set_list](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/to_data_set_list/) | Creates a list of dataSets from the package. |
 | [to_list](/metadata/python-net/groupdocs.metadata.standards.iptc/iptcrecordset/to_list/) | Creates a list from the package. |
-| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate. The operation is recursive so it affects all nested packages as well. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [add_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [add_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/add_properties/) | Adds known metadata properties satisfying the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [contains](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains/) | Returns True if the package contains a metadata property with the specified name; otherwise, False. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_file](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_file/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [contains_string](/metadata/python-net/groupdocs.metadata.common/metadatapackage/contains_string/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds metadata properties that satisfy the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [find_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [find_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/find_properties/) | Finds the metadata properties satisfying the specified predicate, searching recursively through all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [get_enumerator](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_enumerator/) | Returns an enumerator that iterates through the collection. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [get_file](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_file/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [get_string](/metadata/python-net/groupdocs.metadata.common/metadatapackage/get_string/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [remove_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties/) | Removes metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [remove_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/remove_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
+| [sanitize](/metadata/python-net/groupdocs.metadata.common/metadatapackage/sanitize/) | Removes writable metadata properties from the package recursively, affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [set_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties/) | Sets known metadata properties satisfying the specified predicate. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [set_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/set_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 | [update_properties](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties/) | Updates known metadata properties that satisfy the specified predicate, recursively affecting all nested packages. (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
-| [update_properties_func](/metadata/python-net/groupdocs.metadata.common/metadatapackage/update_properties_func/) |  (inherited from [`MetadataPackage`](/metadata/python-net/groupdocs.metadata.common/metadatapackage/)) |
 
 ### Properties
 | Property | Description |

@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.formats.ebook."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/
 is_root: false
-weight: 90
+weight: 100
 ---
 
 

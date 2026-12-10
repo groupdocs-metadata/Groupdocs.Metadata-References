@@ -13,8 +13,6 @@ weight: 2050
 
 The description of colors (RGBG, RGBE, GMCY, or GBTG).
 
-The cdesc.
-
 ### Definition:
 ```python
 @property

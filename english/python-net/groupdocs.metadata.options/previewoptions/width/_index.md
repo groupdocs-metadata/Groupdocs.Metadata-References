@@ -5,7 +5,7 @@ description: "The page preview width."
 type: docs
 url: /python-net/groupdocs.metadata.options/previewoptions/width/
 is_root: false
-weight: 2100
+weight: 2120
 ---
 
 

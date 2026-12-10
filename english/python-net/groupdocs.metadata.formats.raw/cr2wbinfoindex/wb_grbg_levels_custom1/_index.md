@@ -1,7 +1,7 @@
 ---
 title: WB_GRBG_LEVELS_CUSTOM1 field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Indicates the WBGRBGLevelsCustom1."
+description: "Indicates the WB_GRBGLevelsCustom1."
 type: docs
 url: /python-net/groupdocs.metadata.formats.raw/cr2wbinfoindex/wb_grbg_levels_custom1/
 is_root: false

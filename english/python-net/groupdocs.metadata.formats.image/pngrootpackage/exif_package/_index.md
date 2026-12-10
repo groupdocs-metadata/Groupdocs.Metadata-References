@@ -13,7 +13,7 @@ weight: 2010
 
 The EXIF metadata package.
 
-- Learn more: https://docs.groupdocs.com/display/metadatanet/Working+with+EXIF+metadata
+- Learn more: https://docs.groupdocs.com/metadata/python-net/working-with-exif-metadata/
 
 ### Definition:
 ```python

@@ -15,7 +15,7 @@ The XMP metadata package.
 
 Learn more
 
-- Working with XMP metadata: https://docs.groupdocs.com/display/metadatanet/Working+with+XMP+metadata
+- Working with XMP metadata: https://docs.groupdocs.com/metadata/python-net/working-with-xmp-metadata/
 
 ### Definition:
 ```python

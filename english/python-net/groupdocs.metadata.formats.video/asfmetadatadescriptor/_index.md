@@ -13,10 +13,6 @@ weight: 100
 
 Represents an ASF metadata descriptor.
 
-Learn more
-
-- Working with Metadata in ASF Files: https://docs.groupdocs.com/display/metadatanet/Working+with+Metadata+in+ASF+Files
-
 The AsfMetadataDescriptor type exposes the following members:
 
 ### Properties

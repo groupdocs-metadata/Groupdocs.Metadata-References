@@ -24,5 +24,14 @@ def remove(self, property_name):
 
 **Returns:** bool: True if the property is found and deleted; otherwise False.
 
+### Aliases
+
+These names call `remove` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `remove_file` | `remove_file(property_name)` |
+| `remove_string` | `remove_string(property_name)` |
+
 ### See Also
 * class [`DocumentPackage`](/metadata/python-net/groupdocs.metadata.formats.document/documentpackage/)

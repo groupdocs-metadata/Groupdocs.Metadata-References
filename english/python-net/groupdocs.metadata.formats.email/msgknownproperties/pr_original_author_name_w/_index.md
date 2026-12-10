@@ -1,7 +1,7 @@
 ---
 title: PR_ORIGINAL_AUTHOR_NAME_W field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_ORIGINAL_AUTHOR_NAME_W — GroupDocs.Metadata for Python via .NET."
+description: "The PR_ORIGINAL_AUTHOR_NAME_W MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_original_author_name_w/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3760
 
 
 ## PR_ORIGINAL_AUTHOR_NAME_W field
+
+The PR_ORIGINAL_AUTHOR_NAME_W MAPI property.
 
 ### Value
 `5046303`

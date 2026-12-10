@@ -1,7 +1,7 @@
 ---
 title: PR_TRANSFER_ENABLED field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_TRANSFER_ENABLED — GroupDocs.Metadata for Python via .NET."
+description: "The PR_TRANSFER_ENABLED MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_transfer_enabled/
 is_root: false
@@ -10,6 +10,8 @@ weight: 9440
 
 
 ## PR_TRANSFER_ENABLED field
+
+The PR_TRANSFER_ENABLED MAPI property.
 
 ### Value
 `1714028555`

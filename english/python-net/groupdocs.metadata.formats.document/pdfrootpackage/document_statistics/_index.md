@@ -13,9 +13,6 @@ weight: 2010
 
 The document statistics package.
 
-Learn more
-- https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+PDF+documents
-
 ### Definition:
 ```python
 @property

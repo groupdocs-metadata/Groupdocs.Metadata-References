@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_GATEWAY_ROUTING_TREE field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_GATEWAY_ROUTING_TREE — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_GATEWAY_ROUTING_TREE MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_gateway_routing_tree/
 is_root: false
@@ -10,6 +10,8 @@ weight: 13460
 
 
 ## PR_EMS_AB_GATEWAY_ROUTING_TREE field
+
+The PR_EMS_AB_GATEWAY_ROUTING_TREE MAPI property.
 
 ### Value
 `2159214850`

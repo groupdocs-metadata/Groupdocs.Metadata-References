@@ -1,7 +1,7 @@
 ---
 title: HOME_HEALTH field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Fb2Genre.HOME_HEALTH — GroupDocs.Metadata for Python via .NET."
+description: "Health and home."
 type: docs
 url: /python-net/groupdocs.metadata.formats.ebook/fb2genre/home_health/
 is_root: false
@@ -10,6 +10,8 @@ weight: 4040
 
 
 ## HOME_HEALTH field
+
+Health and home.
 
 ### Value
 `103`

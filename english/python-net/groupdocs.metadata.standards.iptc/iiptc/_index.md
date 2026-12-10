@@ -14,7 +14,7 @@ weight: 10
 Represents base operations intended to work with IPTC metadata.
 
 Learn more
-- https://docs.groupdocs.com/display/metadatanet/Working+with+IPTC+IIM+metadata
+- https://docs.groupdocs.com/metadata/python-net/working-with-iptc-iim-metadata/
 
 The IIptc type exposes the following members:
 
@@ -26,7 +26,7 @@ The IIptc type exposes the following members:
 ### Example
 
 ```csharp
-using (Metadata metadata = new Metadata(Constants.JpegWithIptc))
+using (Metadata metadata = new Metadata("iptc.jpg"))
 {
     IIptc root = metadata.GetRootPackage() as IIptc;
     if (root != null && root.IptcPackage != null)

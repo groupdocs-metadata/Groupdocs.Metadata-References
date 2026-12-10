@@ -1,7 +1,7 @@
 ---
 title: PR_INTERNET_APPROVED field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_INTERNET_APPROVED — GroupDocs.Metadata for Python via .NET."
+description: "The PR_INTERNET_APPROVED MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_internet_approved/
 is_root: false
@@ -10,6 +10,8 @@ weight: 5370
 
 
 ## PR_INTERNET_APPROVED field
+
+The PR_INTERNET_APPROVED MAPI property.
 
 ### Value
 `271581214`

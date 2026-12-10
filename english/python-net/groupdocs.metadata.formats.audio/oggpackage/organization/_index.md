@@ -11,9 +11,7 @@ weight: 2120
 
 ## organization property
 
-The name of the organization producing the track (i.e. the 'record label').
-
-Organization value.
+The name of the organization producing the track (i.e. the record label). Organization value.
 
 ### Definition:
 ```python

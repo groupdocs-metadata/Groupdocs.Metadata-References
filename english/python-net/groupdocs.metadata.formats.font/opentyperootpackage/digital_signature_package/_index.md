@@ -13,10 +13,6 @@ weight: 2010
 
 The digital signature metadata package.
 
-Learn more
-
-- [Working with OpenType fonts](https://docs.groupdocs.com/display/metadatanet/Working+with+OpenType+fonts)
-
 ### Definition:
 ```python
 @property

@@ -1,27 +1,27 @@
 ---
 title: get_document_info method
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "Gets common information about the loaded document."
+description: "Retrieves common information about the loaded document."
 type: docs
 url: /python-net/groupdocs.metadata/metadata/get_document_info/
 is_root: false
-weight: 1100
+weight: 1060
 ---
 
 
 ## get_document_info
 
-Gets common information about the loaded document.
+Retrieves common information about the loaded document.
 
 Learn more:
-- Get document info (https://docs.groupdocs.com/display/metadatanet/Get+document+info)
+- https://docs.groupdocs.com/metadata/python-net/get-document-info/
 
 ```python
 def get_document_info(self):
     ...
 ```
 
-**Returns:** GroupDocs.Metadata.IDocumentInfo: An object representing common document information.
+**Returns:** An object representing common document information.
 
 ### Example
 

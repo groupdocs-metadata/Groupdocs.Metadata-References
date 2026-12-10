@@ -13,10 +13,6 @@ weight: 2010
 
 The XZ metadata package.
 
-Learn more
-
-- [Working with XZ archives](https://docs.groupdocs.com/display/metadatanet/Working+with+XZ+archives)
-
 ### Definition:
 ```python
 @property

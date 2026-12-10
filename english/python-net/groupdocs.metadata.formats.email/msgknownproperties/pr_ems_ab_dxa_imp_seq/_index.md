@@ -1,7 +1,7 @@
 ---
 title: PR_EMS_AB_DXA_IMP_SEQ field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_EMS_AB_DXA_IMP_SEQ — GroupDocs.Metadata for Python via .NET."
+description: "The PR_EMS_AB_DXA_IMP_SEQ MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_ems_ab_dxa_imp_seq/
 is_root: false
@@ -10,6 +10,8 @@ weight: 12920
 
 
 ## PR_EMS_AB_DXA_IMP_SEQ field
+
+The PR_EMS_AB_DXA_IMP_SEQ MAPI property.
 
 ### Value
 `2156068894`

@@ -5,7 +5,7 @@ description: "PropertyValue.to_class method — GroupDocs.Metadata for Python vi
 type: docs
 url: /python-net/groupdocs.metadata.common/propertyvalue/to_class/
 is_root: false
-weight: 1040
+weight: 1030
 ---
 
 

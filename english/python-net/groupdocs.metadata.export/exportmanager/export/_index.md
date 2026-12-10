@@ -24,17 +24,6 @@ def export(self, file_path, format, export_options):
 | format | `ExportFormat` | The format of the output file. |
 | export_options | `ExportOptions` | Additional options to use when exporting a document. |
 
-### Example
-
-```python
-from groupdocs.metadata import Metadata
-from groupdocs.metadata.export import ExportManager, ExportFormat
-
-with Metadata("input.pdf") as metadata:
-    properties = list(metadata.find_properties(lambda p: True))
-    ExportManager(properties).export("export.xlsx", ExportFormat.XLSX)
-```
-
 ## export {#document-format-export_options}
 
 Exports the metadata properties to a stream.
@@ -49,19 +38,6 @@ def export(self, document, format, export_options):
 | document | `io.RawIOBase` | The full name of the output file. |
 | format | `ExportFormat` | The format of the output file. |
 | export_options | `ExportOptions` | Additional options to use when exporting a document. |
-
-### Example
-
-```python
-from groupdocs.metadata import Metadata
-from groupdocs.metadata.export import ExportManager, ExportFormat
-
-def exporting_metadata_properties():
-    with Metadata("input.pdf") as metadata:
-        properties = list(metadata.find_properties(lambda p: True))
-        ExportManager(properties).export("export.xlsx", ExportFormat.XLSX)
-        print(f"Exported {len(properties)} properties to export.xlsx")
-```
 
 ## export {#file_path-format}
 
@@ -114,6 +90,17 @@ with Metadata("input.pdf") as metadata:
     properties = list(metadata.find_properties(lambda p: True))
     ExportManager(properties).export("export.xlsx", ExportFormat.XLSX)
 ```
+
+### Aliases
+
+These names call `export` too, limited to the overloads listed.
+
+| Alias | Accepts |
+| :- | :- |
+| `export_file` | `export_file(file_path, format, export_options)`<br>`export_file(file_path, format)` |
+| `export_string` | `export_string(file_path, format, export_options)`<br>`export_string(file_path, format)` |
+| `export_stream` | `export_stream(document, format, export_options)`<br>`export_stream(document, format)` |
+| `export_streams` | `export_streams(document, format, export_options)`<br>`export_streams(document, format)` |
 
 ### See Also
 * class [`ExportManager`](/metadata/python-net/groupdocs.metadata.export/exportmanager/)

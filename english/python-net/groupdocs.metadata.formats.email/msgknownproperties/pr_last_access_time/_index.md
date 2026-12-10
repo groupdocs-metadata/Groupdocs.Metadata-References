@@ -1,7 +1,7 @@
 ---
 title: PR_LAST_ACCESS_TIME field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_LAST_ACCESS_TIME — GroupDocs.Metadata for Python via .NET."
+description: "The PR_LAST_ACCESS_TIME MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_last_access_time/
 is_root: false
@@ -10,6 +10,8 @@ weight: 10520
 
 
 ## PR_LAST_ACCESS_TIME field
+
+The PR_LAST_ACCESS_TIME MAPI property.
 
 ### Value
 `1722351680`

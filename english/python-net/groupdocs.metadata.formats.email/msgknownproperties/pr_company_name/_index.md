@@ -1,7 +1,7 @@
 ---
 title: PR_COMPANY_NAME field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_COMPANY_NAME — GroupDocs.Metadata for Python via .NET."
+description: "The PR_COMPANY_NAME MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_company_name/
 is_root: false
@@ -10,6 +10,8 @@ weight: 7090
 
 
 ## PR_COMPANY_NAME field
+
+The PR_COMPANY_NAME MAPI property.
 
 ### Value
 `974520351`

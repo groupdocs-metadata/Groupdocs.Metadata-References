@@ -1,7 +1,7 @@
 ---
 title: PR_REPORT_TAG field
 second_title: GroupDocs.Metadata for Python via .NET API References
-description: "MsgKnownProperties.PR_REPORT_TAG — GroupDocs.Metadata for Python via .NET."
+description: "The PR_REPORT_TAG MAPI property."
 type: docs
 url: /python-net/groupdocs.metadata.formats.email/msgknownproperties/pr_report_tag/
 is_root: false
@@ -10,6 +10,8 @@ weight: 3480
 
 
 ## PR_REPORT_TAG field
+
+The PR_REPORT_TAG MAPI property.
 
 ### Value
 `3211522`

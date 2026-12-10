@@ -13,10 +13,6 @@ weight: 2010
 
 The AVI header package.
 
-Learn more
-
-- Working with metadata in AVI files: https://docs.groupdocs.com/display/metadatanet/Working+with+metadata+in+AVI+files
-
 ### Definition:
 ```python
 @property

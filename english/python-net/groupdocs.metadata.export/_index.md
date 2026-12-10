@@ -5,7 +5,7 @@ description: "Types under groupdocs.metadata.export."
 type: docs
 url: /python-net/groupdocs.metadata.export/
 is_root: false
-weight: 30
+weight: 40
 ---
 
 

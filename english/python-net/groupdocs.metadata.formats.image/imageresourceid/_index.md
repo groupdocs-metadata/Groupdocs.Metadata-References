@@ -5,7 +5,7 @@ description: "ImageResourceID enum — GroupDocs.Metadata for Python via .NET AP
 type: docs
 url: /python-net/groupdocs.metadata.formats.image/imageresourceid/
 is_root: false
-weight: 130
+weight: 140
 ---
 
 
