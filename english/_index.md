@@ -2,7 +2,7 @@
 title: "GroupDocs.Metadata"
 linktitle: "GroupDocs.Metadata"
 description: "GroupDocs.Metadata API reference for .NET, Java, Node.js, and Python — Read, edit, and remove metadata across 110+ documents, images, audio, and video formats."
-keywords: "GroupDocs.Metadata, metadata API, API reference, .NET, Java, Python, document processing"
+keywords: "GroupDocs.Metadata, metadata API, API reference, .NET, Java, Node.js, Python, document processing"
 additionalTitle: "GroupDocs API References"
 type: docs
 layout: family
@@ -12,32 +12,32 @@ lead: "Read, edit, and remove metadata across 110+ documents, images, audio, and
 
 platforms:
   - name: ".NET"
-    version: "26.8.0"
-    versionUrl: "https://www.nuget.org/packages/groupdocs.metadata/26.6.0"
+    version: "26.11.0"
+    versionUrl: "https://www.nuget.org/packages/groupdocs.metadata/26.11.0"
     key: net
     ref: "/net/"
     install: "dotnet add package GroupDocs.Metadata"
   - name: "Java"
-    version: "26.1.0"
-    versionUrl: "https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-metadata/26.1/"
+    version: "26.11.0"
+    versionUrl: "https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-metadata/26.11/"
     key: java
     ref: "/java/"
     install: "com.groupdocs:groupdocs-metadata"
   - name: "Node.js"
-    version: "26.2.0"
-    versionUrl: "https://www.npmjs.com/package/@groupdocs/groupdocs.metadata/v/26.2.0"
+    version: "26.7.1"
+    versionUrl: "https://www.npmjs.com/package/@groupdocs/groupdocs.metadata/v/26.7.1"
     key: nodejs
     ref: "/nodejs-java/"
   - name: "Python via .NET"
-    version: "26.5.0"
-    versionUrl: "https://pypi.org/project/groupdocs-metadata-net/26.5.0/"
+    version: "26.12.0"
+    versionUrl: "https://pypi.org/project/groupdocs-metadata-net/26.12.0/"
     key: python
     ref: "/python-net/"
     install: "pip install groupdocs-metadata-net"
 
 formats: ["Documents", "Images", "Audio", "Video", "PDF"]
-formatsCount: "115+"
-formatsNote: "…with 110+ across documents, images, audio, and video."
+formatsCount: "110+"
+formatsNote: "...and more document, image, audio, and video formats."
 
 capabilities:
   - "Read, edit & remove metadata"
@@ -45,7 +45,7 @@ capabilities:
   - "Built-in & custom properties"
   - "Search & clean metadata"
   - "Inspect file structure"
-  - "115+ supported formats"
+  - "110+ supported formats"
 popular:
   - name: "Metadata"
     kind: "Class"
